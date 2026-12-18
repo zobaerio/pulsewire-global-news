@@ -1,0 +1,33 @@
+name: Hourly PulseWire news
+on:
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hourly-news
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch Google Trends + Google News, rebuild site data
+        run: |
+          python3 scripts/fetch_news.py
+          python3 build.py
+      - name: Commit new stories (Vercel auto-deploys)
+        run: |
+          git config user.name "PulseWire Bot"
+          git config user.email "actions@github.com"
+          git add data/articles.json
+          if git diff --cached --quiet; then
+            echo "No new stories this hour"
+          else
+            git commit -m "Hourly news update $(date -u +%FT%TZ)"
+            git push
+          fi
