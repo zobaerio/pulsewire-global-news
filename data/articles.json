@@ -1,58 +1,348 @@
 {
-  "updated": "2026-12-18T10:27:56-05:00",
+  "updated": "2026-12-18T15:27:03-05:00",
   "trending": [
     {
-      "term": "uconn vs fl atlantic",
-      "geo": "USA",
-      "bucket": "5000+"
-    },
-    {
-      "term": "bb stock",
+      "term": "west brom vs sheffield united",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "basketball games",
+      "term": "bayern munich",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "uc football",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "keelon russell",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "pltr",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "egot",
+      "term": "alabama score",
       "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "sydney sweeney",
+      "term": "fau basketball",
       "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "disney +",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "péninsule de crimée",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "blackberry stock",
-      "geo": "Canada",
       "bucket": "500+"
     },
     {
-      "term": "games",
+      "term": "astartes 2",
       "geo": "Canada",
-      "bucket": "1000+"
+      "bucket": "100+"
+    },
+    {
+      "term": "thomas castellanos",
+      "geo": "Canada",
+      "bucket": "200+"
+    },
+    {
+      "term": "world juniors",
+      "geo": "Canada",
+      "bucket": "100+"
+    },
+    {
+      "term": "lecce – inter",
+      "geo": "Canada",
+      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "the-friday-five-the-latest-child-care-and-early-learning-news",
+      "title": "The Friday Five: The Latest Child Care and Early Learning News",
+      "dek": "The Friday Five: The Latest Child Care and Early Learning News First Five Years Fund",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:01-05:00",
+      "source_name": "First Five Years Fund",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPazJLS1VLU1NGTmxEang5RGFhSHd1TGcxc3V5emZqX2M3UUk2alRSXy00a2J1UV84WE9zSWxZSG9qUzlhckliUW5VUXZ5eXNpWm04UW5qdjFWNzdq?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "The Friday Five: The Latest Child Care and Early Learning News First Five Years Fund"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by First Five Years Fund so readers can verify every detail.",
+      "body": [
+        "The Friday Five: The Latest Child Care and Early Learning News First Five Years Fund",
+        "The report comes from First Five Years Fund. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "us-issues-iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade",
+      "title": "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade",
+      "dek": "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade U.S. News & World Report",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:01-05:00",
+      "source_name": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaWE0dlljUnJYZ0xHSTkweDhGMUxXZXczanJyX0pGSWo3eXRqSlM5MTQ1YUZvM1htZ0p1aUtuOWFQQTNwUWVTQ3FxSXB0b1NJaWFXLVRvRkJXdWFUXzhwdURiSkp2TGVHVzdjNTJWUzZvRmVkbW56VzQzbG1LVW9LanhtMHhyUEFKODUwMHl2Z3lHcTBIVXVYUjhzRlhBUnliYmhaM3kxTDN3czZyX1gtN2dhMnNqMUFGNk9XSnFPeEg5UDQ5SGkwcFpqLWxTVEtzcWxZc3dULU1fQQ?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade U.S. News & World Report"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by U.S. News & World Report so readers can verify every detail.",
+      "body": [
+        "US Issues Iran-Related Sanctions Targeting Petroleum and Petrochemical Products Trade U.S. News & World Report",
+        "The report comes from U.S. News & World Report. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ai-s-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidia-s-scandal",
+      "title": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal",
+      "dek": "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal Baltimore Sun",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:02-05:00",
+      "source_name": "Baltimore Sun",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczB5b29QWll6bThJZjdyTEI5NVROMmhid2lEdW5MVExzcGZ0aUtJVjEyRXBRLUtWeW1TZVBhR2hyZmFmQmZ1eFNvUEc4Wmh3SXBEY2tkNVd3NXZOM19iRl9mMHJjbzJ1SzBhZnpDMEszUmo3V3E1dWllXzhhekp1RmZsTW56Mmo5UkptaUVOam1DNHpmb0VPYklReWtyRENDSGs2Mkl6Q19UU0FId0xBeVZkRVFHcTJaWXN4YVlnd3JkZV83a2c?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal Baltimore Sun"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Baltimore Sun so readers can verify every detail.",
+      "body": [
+        "AI’s turbulent 2026: Rogue agents, an intensifying US-China tech race and Nvidia’s scandal Baltimore Sun",
+        "The report comes from Baltimore Sun. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "tsmc-announces-plan-to-build-and-operate-an-advanced-semiconductor-fab-in-texas",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+      "dek": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas HPCwire",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:02-05:00",
+      "source_name": "HPCwire",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkQ0TkVIclB2WmVNNmhEUWRaV2hHNXRfY0NKNlE4aG9mby1rWHZ3X3FBRmJreDNHTEhLY3JvRkJ4OExJcjhDdUYyU003bTlNTy1YblJZNVlFMmVXNWc0X0N0cmJ0U0drSGdoMlZBWGJFUGUzV1VPT2dpYUhSYy1oeXhTTzMzVjNpWmxWd0lkLVNrUDdGeWctclZpd1k5cmo4Y3BhNC1JTm12aXpxS0ZBZHIyY2pjQXpCZnlyMkxKQQ?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas HPCwire"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by HPCwire so readers can verify every detail.",
+      "body": [
+        "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas HPCwire",
+        "The report comes from HPCwire. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "what-we-underestimated-about-the-strength-of-ai-s-buildout",
+      "title": "What we underestimated about the strength of AI's buildout",
+      "dek": "What we underestimated about the strength of AI's buildout Axios",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:02-05:00",
+      "source_name": "Axios",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qUFEyUTdCcldtWXRFb25TX3oyZ3VOeXdVbTlSMURPaXhZU3pKWFdDS0ZUVE1GaDVGWENnZlpLSGNSRHlOT3FpNkRoLUtjMWszOGIwTlJ1RHk3TmJlckVKQVhBSmNNR0hxS1ZqNFRFbXk0Rnd5TWc?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "What we underestimated about the strength of AI's buildout Axios"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Axios so readers can verify every detail.",
+      "body": [
+        "What we underestimated about the strength of AI's buildout Axios",
+        "The report comes from Axios. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "bay-area-california-both-add-jobs-in-november-but-hiring-pace-slows",
+      "title": "Bay Area, California both add jobs in November, but hiring pace slows",
+      "dek": "Bay Area, California both add jobs in November, but hiring pace slows East Bay Times",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:02-05:00",
+      "source_name": "East Bay Times",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLU43MjQ5NlBjajhBb2lMNi1IdUZXYVFkMmxXRk1MWlhVMXNSWnRtNWozWThsRUZsd211c1NNSEF5c2dWTEMtWlpCWHU5c1FzbElNRzJDbGhNVmdKWVN3UGw5ZlE2UFY0V1Biem1nS2lwLXZ5cl9KLWJkQnVVc2xqREpabjJFVlBPNG5aMnNJdXlNTG5lTXFmMWc1QWsxSEVCcDhlVUhsSW9CQnVxVU56SnpHc3E?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "Bay Area, California both add jobs in November, but hiring pace slows East Bay Times"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by East Bay Times so readers can verify every detail.",
+      "body": [
+        "Bay Area, California both add jobs in November, but hiring pace slows East Bay Times",
+        "The report comes from East Bay Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "best-texas-prediction-markets-apps-platforms-ranked-december-2026",
+      "title": "Best Texas prediction markets, apps & platforms ranked (December 2026)",
+      "dek": "Best Texas prediction markets, apps & platforms ranked (December 2026) El Paso Times",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:03-05:00",
+      "source_name": "El Paso Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdnFidGRKWWVhS1N3UkdESnJWMmRkZl82Ym1LQnpiTkZUQUs3MFFUbU5tTmw2bG9IdUpxMUYxN0VwV2Zjbkotb1ppSThjRkx5TXNJTURZdVRqZHV2d3AtQlhaNFR0NHozR2RiaHk0TmgxVkN4eTk2eFk2aWtTb00tbHZUNF9iNS13MFJzc0xESWtTWTdlMERRQ21TZzR4WXNTZlBjR0JGWE95dw?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "Best Texas prediction markets, apps & platforms ranked (December 2026) El Paso Times"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by El Paso Times so readers can verify every detail.",
+      "body": [
+        "Best Texas prediction markets, apps & platforms ranked (December 2026) El Paso Times",
+        "The report comes from El Paso Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "commanders-gm-delivers-unfortunate-update-on-wr-brandon-aiyuk",
+      "title": "Commanders GM Delivers Unfortunate Update on WR Brandon Aiyuk",
+      "dek": "Commanders GM Delivers Unfortunate Update on WR Brandon Aiyuk Heavy.com",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:03-05:00",
+      "source_name": "Heavy.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObElRdk55X1AyMk1ObTF0NlJLVUJHWUNIemgxRi11UjNXdF8xN2NQX0pQSWRvd2p1Y1FUY0dDZnp0YnJaM3NmYjk3b0JfUGw2OHhvVFY4NjBUaFl2NkhKRFZDbU9EbXFKeDZnZjRJQjB4V3YxTDRxX2NQek96dUFBSVpXNy1oWFU1ejdKMnZvazNEN0pwX0J3UTVpWlBodjhTWjNhb0hsNEU3RlRGZEJQR0ZEMA?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "Commanders GM Delivers Unfortunate Update on WR Brandon Aiyuk Heavy.com"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Heavy.com so readers can verify every detail.",
+      "body": [
+        "Commanders GM Delivers Unfortunate Update on WR Brandon Aiyuk Heavy.com",
+        "The report comes from Heavy.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "breaking-canada-extends-pause-on-group-sponsorship-of-refugees-through-2027",
+      "title": "BREAKING: Canada extends pause on group sponsorship of refugees through 2027",
+      "dek": "BREAKING: Canada extends pause on group sponsorship of refugees through 2027 CIC News",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:03-05:00",
+      "source_name": "CIC News",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHBJaHFvVDZtY09DYkI3ZGJXUUJ3QWNENXNOOWlVd1dmSlNpcktvRlZXaTZZU2I4MDdLSlRLNDlpN2p0MDlYNlFhWFJHdmpneHdkVEZXMkJPd1NuUzUtZVNVMkJpQlJhM1pHS2t0eEl1T1ZkREVfZkxOUml0clZYMHpOQXFFdkNFbkF4d0tUNUlxajF0ZU1PdjlaZWpqZm5RRkJEaWhOZHJzcXNxZzJGZNIBtgFBVV95cUxOaWtrbXFlU3RJbk5KZ09ZekVxdUEzZUlrSDdfNGlDRUYway0yQXhQSm1xcmdrR0FESFFlVEZEVjVYbTJFQXp6QnhWcTI4WGJZLTlVZk1RdFVpSlpwdHlSOXFlMEs2anBzdmVRbEtmWUFvT1JhSmZHRllKSEpuempQOGJTS1ZMd3ZtdjFIYm5TNGN5dGFYZVc1SHBsZ2VJQXZaa2Rid1FQcExCMVg3Sk5xZ2JGSG1xQQ?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "BREAKING: Canada extends pause on group sponsorship of refugees through 2027 CIC News"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by CIC News so readers can verify every detail.",
+      "body": [
+        "BREAKING: Canada extends pause on group sponsorship of refugees through 2027 CIC News",
+        "The report comes from CIC News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "canada-s-top-court-cites-racial-profiling-in-forbidding-arbitrary-police-stops",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "dek": "Canada’s top court cites racial profiling in forbidding arbitrary police stops The Guardian",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T15:27:03-05:00",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVkyQVZ4OGhqOWc3OENERFdIV0lWZTdqU3dJU0xxaXJsT0RoMXdSUG9BaFRyOEtBRlhBR0lNNFpPa1lwaGEwM0dvRXdoREN1UmFwb3dndTNCbTdYZ3gxNE92VUU4d2ZSVUdhck83NWdZbnFjc0VTanNJVTFTSE9zcndveFBiZDl3ZlE?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "Canada’s top court cites racial profiling in forbidding arbitrary police stops The Guardian"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by The Guardian so readers can verify every detail.",
+      "body": [
+        "Canada’s top court cites racial profiling in forbidding arbitrary police stops The Guardian",
+        "The report comes from The Guardian. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "iran-war-is-one-taco-too-far-mcgeever",
       "title": "Iran War is One ‘TACO’ Too Far: McGeever",
