@@ -416,7 +416,7 @@ STATIC_PAGES=[
 CSS="""
 :root{--navy:#0a1f44;--navy2:#122c5c;--red:#c8102e;--ink:#14181f;--muted:#5b6472;--line:#dfe3ea;--bg:#fff;--soft:#f4f6fa;--card:#fff}
 [data-theme=dark]{--ink:#eef1f6;--muted:#a7b0bf;--line:#2a3446;--bg:#0c1220;--soft:#131c2e;--card:#111a2c}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;overflow-x:clip;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}.sr{position:absolute;left:-9999px}.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--navy);color:#fff;padding:8px;z-index:9}
 .topbar{background:var(--navy);color:#dbe4f5;font-size:.85rem}.topbar-in{display:flex;gap:14px;align-items:center;min-height:44px;flex-wrap:wrap}
 .topbar a{color:#dbe4f5;text-decoration:none;padding:10px 4px}.countries{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
