@@ -1,1 +1,18 @@
-{"adsense_client_id":"","adsense_slots":{"in_article":"","in_feed":"","leaderboard":"","rail":""},"base_url":"https://pulsewire-global-news.vercel.app","bing_verification":"","google_analytics_id":"","language":"en","locale":"en_US","search_console_verification":"","site_name":"PulseWire Global","tagline":"The stories America is searching for — updated every hour."}
+{
+  "adsense_client_id": "",
+  "adsense_slots": {
+    "in_article": "",
+    "in_feed": "",
+    "leaderboard": "",
+    "rail": ""
+  },
+  "base_url": "https://pulsewire-global-news.vercel.app",
+  "bing_verification": "",
+  "google_analytics_id": "",
+  "language": "en",
+  "locale": "en_US",
+  "search_console_verification": "",
+  "site_name": "PulseWire Global",
+  "tagline": "The stories America is searching for \u2014 updated every hour.",
+  "show_ads": false
+}

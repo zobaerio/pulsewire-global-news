@@ -37,6 +37,7 @@ def dims(a): return DIMS.get(a["image"],(1200,675))
 
 ADS_ID = cfg.get("adsense_client_id","").strip()
 def ad_slot(name, label="Advertisement"):
+    if not cfg.get("show_ads", False): return ""  # owner: ads later, when site is complete
     slot_id = (cfg.get("adsense_slots") or {}).get(name,"")
     if ADS_ID and slot_id:
         return (f'<aside class="ad ad-{name}" aria-label="Advertisement"><span class="ad-label">{label}</span>'
