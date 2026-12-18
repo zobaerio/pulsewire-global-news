@@ -66,7 +66,8 @@ WEBSITE = {"@type":"WebSite","@id":BASE+"/#website","url":BASE+"/","name":SITE,"
 def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", extra_ld=None, noindex=False, keywords=""):
     url = BASE + path
     ld = [ORG, WEBSITE] + (extra_ld or [])
-    ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(ADS_ID)}" crossorigin="anonymous"></script>' if ADS_ID else ""
+    ads = (f'<meta name="google-adsense-account" content="{esc(ADS_ID)}">'
+           + (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={esc(ADS_ID)}" crossorigin="anonymous"></script>' if cfg.get("show_ads") else "")) if ADS_ID else ""
     ga = ""
     if cfg.get("google_analytics_id"):
         gid = esc(cfg["google_analytics_id"])
