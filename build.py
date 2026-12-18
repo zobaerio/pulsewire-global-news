@@ -36,8 +36,29 @@ except Exception:
 def dims(a): return DIMS.get(a["image"],(1200,675))
 
 ADS_ID = cfg.get("adsense_client_id","").strip()
+ADST = cfg.get("adsterra") or {}
+def adsterra_slot(name, label="Advertisement"):
+    if not cfg.get("show_adsterra") or not ADST: return ""
+    if name == "leaderboard":
+        code = (f"<script>atOptions={{'key':'{ADST['banner_728_key']}','format':'iframe','height':90,'width':728,'params':{{}}}};</script>"
+                f'<script data-cfasync="false" src="{ADST["banner_728_src"]}"></script>')
+        return f'<aside class="ad ad-leaderboard ad-wide" aria-label="Advertisement"><span class="ad-label">{label}</span>{code}</aside>'
+    if name in ("rail", "in_article"):
+        code = (f"<script>atOptions={{'key':'{ADST['banner_300_key']}','format':'iframe','height':250,'width':300,'params':{{}}}};</script>"
+                f'<script data-cfasync="false" src="{ADST["banner_300_src"]}"></script>')
+        return f'<aside class="ad ad-{name}" aria-label="Advertisement"><span class="ad-label">{label}</span>{code}</aside>'
+    if name == "in_feed":
+        code = (f'<script async fetchpriority="high" data-cfasync="false" src="{ADST["native"]}"></script>'
+                f'<div id="{ADST["native_container"]}"></div>')
+        return f'<aside class="ad ad-in_feed" aria-label="Advertisement"><span class="ad-label">{label}</span>{code}</aside>'
+    return ""
+def social_bar():
+    if not cfg.get("show_adsterra") or not ADST.get("social_bar"): return ""
+    return f'<script data-cfasync="false" src="{ADST["social_bar"]}"></script>'
 def ad_slot(name, label="Advertisement"):
-    if not cfg.get("show_ads", False): return ""  # owner: ads later, when site is complete
+    a = adsterra_slot(name, label)
+    if a: return a
+    if not cfg.get("show_ads", False): return ""  # AdSense: owner said later, when site is complete
     slot_id = (cfg.get("adsense_slots") or {}).get(name,"")
     if ADS_ID and slot_id:
         return (f'<aside class="ad ad-{name}" aria-label="Advertisement"><span class="ad-label">{label}</span>'
@@ -139,7 +160,7 @@ def footer():
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
 </div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
-<script src="/assets/app.js" defer></script>
+<script src="/assets/app.js" defer></script>{social_bar()}
 </body></html>"""
 
 def card(a, eager=False):
@@ -412,7 +433,7 @@ a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}.sr{position
 .ticker{background:var(--soft);border-bottom:1px solid var(--line);overflow:hidden}.ticker-in{display:flex;gap:12px;align-items:center;min-height:44px}
 .ticker strong{color:var(--red);text-transform:uppercase;font-size:.8rem;letter-spacing:.08em}.ticker-track{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ticker-track a{text-decoration:none}.ticker-track a:hover{text-decoration:underline}
-.ad{margin:16px 0;text-align:center}.ad-label{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ad{margin:16px 0;text-align:center;overflow:hidden}.ad iframe{max-width:100%}.ad-wide{display:none}@media(min-width:780px){.ad-wide{display:block}}.ad-label{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 .house-ad{display:block;border:1px dashed var(--line);border-radius:12px;padding:18px;text-decoration:none;background:var(--soft)}
 .house-ad strong{display:block;font-family:Georgia,serif;font-size:1.2rem;color:var(--navy)}[data-theme=dark] .house-ad strong{color:#fff}
 .house-ad span{color:var(--muted)}
