@@ -1,0 +1,494 @@
+{
+  "updated": "2026-12-18T09:00:00-05:00",
+  "trending": [
+    {
+      "term": "49ers vs Chargers",
+      "geo": "USA",
+      "bucket": "500K+"
+    },
+    {
+      "term": "Real Madrid Copa del Rey",
+      "geo": "USA",
+      "bucket": "200K+"
+    },
+    {
+      "term": "Congress veto override",
+      "geo": "USA",
+      "bucket": "200K+"
+    },
+    {
+      "term": "weather",
+      "geo": "USA",
+      "bucket": "100K+"
+    },
+    {
+      "term": "digital disruption checklist",
+      "geo": "USA",
+      "bucket": "10K+"
+    },
+    {
+      "term": "canada cyberattacks checklist",
+      "geo": "Canada",
+      "bucket": "5K+"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "senate-overrides-trump-veto-epstein-files-act",
+      "title": "Senate Overrides Trump Veto of Epstein Files Act in 98-1 Vote",
+      "dek": "The Senate voted 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, hours after the House voted 415-5, enacting the bill into law.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Congress",
+        "Senate",
+        "Epstein files",
+        "Trump",
+        "Washington"
+      ],
+      "published": "2026-12-18T08:30:00-05:00",
+      "source_name": "NewKerala (USA news summary)",
+      "source_url": "https://www.newkerala.com/usa-news.php",
+      "image": "capitol.jpg",
+      "alt": "The United States Capitol building in Washington, D.C. under a blue sky",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "https://matadornetwork.com/read/latino-womens-history-museums-smithsonian/",
+      "keywords": "Senate veto override, Epstein Files Transparency Act, Congress vote 98-1",
+      "key_points": [
+        "Senate override vote: 98-1",
+        "House override vote: 415-5",
+        "The bill becomes law despite the presidential veto"
+      ],
+      "why": "A veto override needs two-thirds of both chambers, so margins this large show near-unanimous congressional support and limit the president's ability to block the disclosure law.",
+      "body": [
+        "The United States Senate has voted 98-1 to override President Donald Trump's veto of the Epstein Files Transparency Act II, according to reports from Washington on Friday. The vote came only hours after the House of Representatives voted 415-5 to reject the same veto.",
+        "With both chambers clearing the two-thirds threshold required by the Constitution, the measure is enacted into law without the president's signature. Such lopsided override margins are rare in modern Congresses and underline how broadly the disclosure bill was supported across party lines.",
+        "The law concerns the release of investigative files related to Jeffrey Epstein. Readers can follow the original reporting and subsequent official releases through the source link below, and PulseWire will update this story as agencies publish implementation details."
+      ]
+    },
+    {
+      "slug": "house-passes-chinese-connected-car-ban-bill",
+      "title": "House Votes 405-7 to Bar Chinese Connected Cars From U.S. Market",
+      "dek": "The Connected Vehicle Security Act of 2026 passed the House 405-7 and goes to the President, with restrictions set to begin January 1, 2027.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "China",
+        "connected cars",
+        "Congress",
+        "auto industry",
+        "technology"
+      ],
+      "published": "2026-12-18T08:10:00-05:00",
+      "source_name": "NewKerala (USA news summary)",
+      "source_url": "https://www.newkerala.com/usa-news.php",
+      "image": "connected-car.jpg",
+      "alt": "A modern electric sedan driving on a city street lined with office buildings",
+      "caption": "File photo: A connected electric car on a city street. Illustrative photo, not a vehicle named in the bill.",
+      "credit_url": "https://www.bike-ev.com/reviews/best-electric-cars-for-city-driving-2026/",
+      "keywords": "Chinese cars ban, Connected Vehicle Security Act 2026, House vote 405-7",
+      "key_points": [
+        "House vote: 405-7",
+        "Restrictions would begin January 1, 2027",
+        "Bill now goes to the President"
+      ],
+      "why": "Connected cars collect location, camera and driver data, so lawmakers are treating vehicle software and hardware as a national-security issue, not only a trade issue.",
+      "body": [
+        "The U.S. House of Representatives voted 405-7 to pass the Connected Vehicle Security Act of 2026, sending the measure to President Donald Trump. The bill would bar Chinese-made and Chinese-connected vehicles and related technology from the American market, with restrictions beginning January 1, 2027.",
+        "Supporters frame the legislation around data security: modern connected cars carry cameras, microphones, location tracking and over-the-air software links, which lawmakers argue could be exploited by a foreign government.",
+        "If signed, the law would reshape which vehicles and components can be sold in the United States and would be watched closely by automakers in China, Japan, Canada and Europe. PulseWire will update this report if the White House announces a signing decision."
+      ]
+    },
+    {
+      "slug": "state-department-systems-offline-security-incident",
+      "title": "State Department Takes Systems Offline After Potential Security Incident",
+      "dek": "The U.S. State Department took some computer systems offline after detecting a potential cybersecurity incident, according to an internal memo reviewed by Reuters.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "State Department",
+        "cybersecurity",
+        "Reuters",
+        "Washington"
+      ],
+      "published": "2026-12-18T07:50:00-05:00",
+      "source_name": "Times Now, citing Reuters",
+      "source_url": "https://www.timesnownews.com/world/us/amp",
+      "image": "state-dept.jpg",
+      "alt": "The Department of State building in Washington, D.C. with its entrance sign",
+      "caption": "File photo: The U.S. Department of State building in Washington.",
+      "credit_url": "https://usfinancepost.com/top-state-department-officials-asked-by-trump-administration-to-leave/",
+      "keywords": "State Department offline, cybersecurity incident, Reuters",
+      "key_points": [
+        "Some State Department systems taken offline",
+        "Trigger: a potential security incident",
+        "Reported from an internal memo reviewed by Reuters"
+      ],
+      "why": "The State Department runs diplomatic communications worldwide, so even a precautionary shutdown can affect embassies, visas and crisis response.",
+      "body": [
+        "The U.S. State Department has taken some of its computer systems offline after detecting a potential security incident, according to an internal memo reviewed by Reuters and reported Friday.",
+        "Taking systems offline is a standard containment step when officials suspect an intrusion, because it can stop an attacker moving deeper into a network while investigators check what was accessed. The reports did not say which systems were affected or whether any data was taken.",
+        "PulseWire is treating this as a developing story. No attribution for the incident has been reported in the source material, and this article will be corrected or updated as official statements are published."
+      ]
+    },
+    {
+      "slug": "luigi-mangione-federal-sentencing-friday",
+      "title": "Luigi Mangione Due for Federal Sentencing in UnitedHealthcare CEO Killing",
+      "dek": "Luigi Mangione is due to be sentenced in federal court on Friday and could face life in prison over the fatal shooting of health insurance executive Brian Thompson.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "courts",
+        "New York",
+        "health insurance",
+        "crime"
+      ],
+      "published": "2026-12-18T07:30:00-05:00",
+      "source_name": "Reuters U.S. domestic news summary",
+      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
+      "image": "nyc-court.jpg",
+      "alt": "A neoclassical federal courthouse facade in Lower Manhattan, New York",
+      "caption": "File photo: A federal courthouse in Lower Manhattan. Illustrative photo.",
+      "credit_url": "https://www.shutterstock.com/image-photo/698265133",
+      "keywords": "Luigi Mangione sentencing, Brian Thompson, UnitedHealthcare",
+      "key_points": [
+        "Federal sentencing scheduled Friday",
+        "A life sentence is possible",
+        "Case followed the Manhattan sidewalk shooting of Brian Thompson"
+      ],
+      "why": "The case became a national flashpoint over anger at health-insurance practices, so the sentence will be read far beyond the courtroom.",
+      "body": [
+        "Luigi Mangione is due to be sentenced in federal court on Friday and could be sent to prison for life for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk, Reuters reported.",
+        "The killing of the UnitedHealthcare chief executive became one of the most polarizing crime cases in recent years, underscoring public frustration with health-insurance industry practices even as officials condemned the violence.",
+        "PulseWire will update this story with the sentence once the court announces it. Until then, details of any sentence length beyond the reported possibility of life imprisonment should be treated as unconfirmed."
+      ]
+    },
+    {
+      "slug": "us-jobless-claims-fall-to-181000",
+      "title": "U.S. Jobless Claims Fall by 14,000 to 181,000",
+      "dek": "Initial U.S. jobless claims fell by 14,000 to 181,000 in the week ended December 12, while continuing claims rose by 30,000 to 1.683 million.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "jobs",
+        "economy",
+        "Labor Department",
+        "unemployment"
+      ],
+      "published": "2026-12-18T07:10:00-05:00",
+      "source_name": "NewKerala, citing the Labor Department",
+      "source_url": "https://www.newkerala.com/usa-news.php",
+      "image": "jobs.jpg",
+      "alt": "A Help Wanted sign taped inside a storefront window",
+      "caption": "File photo: A Help Wanted sign in a shop window.",
+      "credit_url": "https://www.pymnts.com/tag/stimulus/page/3/",
+      "keywords": "jobless claims 181000, unemployment claims December 2026, US economy",
+      "key_points": [
+        "Initial claims: 181,000, down 14,000",
+        "Week ended December 12",
+        "Continuing claims rose 30,000 to 1.683 million"
+      ],
+      "why": "Weekly claims are one of the fastest signals of layoffs, and a low reading suggests employers are still holding on to workers.",
+      "body": [
+        "The number of Americans filing new claims for unemployment benefits fell by 14,000 to 181,000 in the week ended December 12, the Labor Department said, according to Friday's reports.",
+        "Continuing claims, which count people still receiving benefits after an initial week, moved the other way, rising by 30,000 to 1.683 million. Together the two figures suggest layoffs remain low even if some jobseekers are taking longer to find new work.",
+        "Economists watch this series closely because it arrives weekly, far faster than the monthly jobs report. PulseWire will place the next release in context when the Labor Department publishes it."
+      ]
+    },
+    {
+      "slug": "new-york-city-amazon-delivery-safety-rules",
+      "title": "New York City Approves Safety Rules for Amazon Package Deliveries",
+      "dek": "New York City lawmakers approved licensing rules targeting Amazon's use of subcontracted package couriers, a move that could reshape how the retailer delivers in the city.",
+      "category": "Local",
+      "country": "USA",
+      "tags": [
+        "New York City",
+        "Amazon",
+        "delivery",
+        "local news"
+      ],
+      "published": "2026-12-18T06:50:00-05:00",
+      "source_name": "Reuters U.S. domestic news summary",
+      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
+      "image": "delivery.jpg",
+      "alt": "A delivery worker unloading packages from a van on a New York City street",
+      "caption": "File photo: A courier unloading packages in New York City.",
+      "credit_url": "https://www.bollettinoadapt.it/appalti-e-tecnologie-nella-logistica-la-nuova-proposta-di-regolazione-dellultimo-miglio-a-new-york/",
+      "keywords": "NYC Amazon delivery rules, package couriers, New York City Council",
+      "key_points": [
+        "City lawmakers approved new licensing rules",
+        "Rules target subcontracted package couriers",
+        "Amazon's delivery model could be upended in NYC"
+      ],
+      "why": "New York is one of the densest delivery markets in America, so its courier rules could become a template for other big cities.",
+      "body": [
+        "New York City lawmakers approved new licensing rules in a Thursday vote targeting Amazon's use of subcontracted package couriers, Reuters reported. The measure is aimed at safety and accountability in the last-mile delivery network.",
+        "Amazon relies heavily on third-party delivery partners in dense cities. Licensing those operations gives the city a direct lever over vehicle, training and reporting standards instead of relying only on the retailer's own policies.",
+        "Business groups and labor advocates will watch implementation closely, because rules written for New York often influence debates in Chicago, Los Angeles and other large U.S. cities."
+      ]
+    },
+    {
+      "slug": "netflix-wins-us-world-cup-rights-2030-2034",
+      "title": "Netflix Wins U.S. Rights for 2030 and 2034 World Cup",
+      "dek": "Netflix has won the English- and Spanish-language rights in the United States for the 2030 and 2034 World Cup tournaments, FIFA confirmed.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "Netflix",
+        "World Cup",
+        "FIFA",
+        "soccer",
+        "streaming"
+      ],
+      "published": "2026-12-18T06:30:00-05:00",
+      "source_name": "Reuters U.S. domestic news summary, citing FIFA",
+      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
+      "image": "worldcup.jpg",
+      "alt": "A packed soccer stadium under floodlights at night with fans in the stands",
+      "caption": "File photo: Fans at a night match in a packed stadium. Illustrative photo.",
+      "credit_url": "https://www.vecteezy.com/free-photos/football-stadium-illumination?page=2",
+      "keywords": "Netflix World Cup rights, FIFA 2030 2034, US soccer TV rights",
+      "key_points": [
+        "Netflix wins U.S. rights for 2030 and 2034",
+        "Covers English and Spanish language",
+        "FIFA confirmed the deal"
+      ],
+      "why": "The World Cup moving to a streamer in the U.S. is a landmark shift in how Americans watch the biggest event in soccer.",
+      "body": [
+        "Netflix has won the English- and Spanish-language rights in the United States for the 2030 and 2034 World Cup tournaments, FIFA and the streaming company confirmed, according to Reuters.",
+        "The deal puts the world's most-watched sporting event on a subscription streaming platform in the U.S. market, rather than traditional broadcast and cable networks that have carried past tournaments.",
+        "For fans, the practical questions will be price, picture quality and whether matches are included in existing plans. PulseWire will update this story as Netflix publishes viewing details."
+      ]
+    },
+    {
+      "slug": "canada-cyberattack-checklist-trending-google",
+      "title": "Canada's Cyberattack Checklist Is Trending on Google in Canada and the U.S.",
+      "dek": "Searches for a Canada cyberattacks checklist reached 5K+ in Canada, while a related digital disruption checklist drew 10K+ searches in the United States.",
+      "category": "Tech",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "cybersecurity",
+        "Google Trends",
+        "preparedness"
+      ],
+      "published": "2026-12-18T06:10:00-05:00",
+      "source_name": "Google Trends Morning Brief (Trends boards, Dec 18)",
+      "source_url": "https://blog.punkslack.com/google-trends-morning-brief-2026-12-18/",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline and the CN Tower across the water under a blue sky",
+      "caption": "File photo: Toronto, Canada, and the CN Tower.",
+      "credit_url": "https://www.guideoftheworld.net/canada.asp",
+      "keywords": "Canada cyberattacks checklist, Google Trends Canada, digital disruption",
+      "key_points": [
+        "Canada: 5K+ searches for the checklist",
+        "United States: 10K+ related searches",
+        "Figures are Google Trends volume buckets, not exact counts"
+      ],
+      "why": "When preparedness searches spike in two countries at once, it usually means people are reacting to a warning, an outage or a widely shared advisory.",
+      "body": [
+        "Canada's top story trend on Friday was preparedness, not pop culture. Searches for a Canada cyberattacks checklist were running at more than 5,000 in Canada, and the same material pulled more than 10,000 searches in the United States under a digital disruption checklist query, according to the Google Trends boards read on December 18.",
+        "Google publishes search volume in buckets such as 5K+ and 10K+, so those figures are ranges rather than exact counts. PulseWire reports them exactly as buckets to avoid overstating precision.",
+        "The cross-border interest shows how closely Canadian and American audiences follow each other's security guidance. Readers should rely on official government advisories for any steps they take at home or at work."
+      ]
+    },
+    {
+      "slug": "49ers-chargers-tops-google-trends-usa",
+      "title": "49ers vs Chargers Tops U.S. Google Trends With 500K+ Searches",
+      "dek": "The 49ers' Thursday-night win over the Chargers drove 500K+ searches in the United States, ahead of Real Madrid and the Congress veto fight.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "NFL",
+        "49ers",
+        "Chargers",
+        "Google Trends"
+      ],
+      "published": "2026-12-18T05:50:00-05:00",
+      "source_name": "Google Trends Morning Brief (U.S. Trends board, Dec 18)",
+      "source_url": "https://blog.punkslack.com/google-trends-morning-brief-2026-12-18/",
+      "image": "football.jpg",
+      "alt": "A packed American football stadium at night under floodlights",
+      "caption": "File photo: An American football stadium at night. Illustrative photo.",
+      "credit_url": "https://www.weddenopnfl.com/",
+      "keywords": "49ers Chargers, Google Trends NFL, Thursday night football",
+      "key_points": [
+        "49ers-Chargers: 500K+ U.S. searches",
+        "Real Madrid Copa del Rey: 200K+",
+        "Congress veto override: 200K+"
+      ],
+      "why": "Search volume is a live measure of what America is actually talking about, and on Friday the scoreboard beat politics.",
+      "body": [
+        "American search interest on Friday was led by sport. The San Francisco 49ers' Thursday-night win over the Los Angeles Chargers generated more than 500,000 searches in the United States, according to the Google Trends board read on December 18.",
+        "Behind it came Real Madrid's Copa del Rey match at more than 200,000 searches, and Congress overriding a presidential veto on the Epstein files bill, also above 200,000. Google reports these figures in volume buckets, not exact counts.",
+        "PulseWire tracks these boards every hour to decide which stories readers are actively looking for, then verifies the underlying news before publishing."
+      ]
+    },
+    {
+      "slug": "australia-japan-ai-6g-telecom-summit",
+      "title": "Australia, Japan, Canada and U.S. Meet on AI, 6G and Network Security",
+      "dek": "Australia's major carriers are travelling to Japan for a closed-door meeting with Canada, the UK, the U.S. and Japan on AI, 6G standards and countering network security risks.",
+      "category": "Tech",
+      "country": "Australia",
+      "tags": [
+        "Australia",
+        "Japan",
+        "Canada",
+        "6G",
+        "AI",
+        "telecom"
+      ],
+      "published": "2026-12-18T05:30:00-05:00",
+      "source_name": "ChannelNews Australia",
+      "source_url": "https://www.channelnews.com.au/australian-government-carriers-head-to-japan-for-high-level-summit-on-ai-6g-and-chinas-expanding-security-attacks-on-networks/",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo skyline at sunset with the Tokyo Tower",
+      "caption": "File photo: Tokyo, Japan, at sunset.",
+      "credit_url": "https://www.worldatlas.com/",
+      "keywords": "GCOT Japan meeting, AI 6G summit, Australia carriers Telstra Optus",
+      "key_points": [
+        "Telstra, Optus and TPG Vodafone travelling to Japan",
+        "Partners: Canada, UK, U.S. and Japan",
+        "Agenda: AI, 6G standards and network security"
+      ],
+      "why": "The countries that set 6G and AI network standards together will shape which vendors and rules the next decade of mobile networks follow.",
+      "body": [
+        "Australia's major carriers Telstra, Optus and TPG Vodafone are set to travel to Japan for a closed-door meeting with counterparts from Canada, the United Kingdom, the United States and Japan, alongside government officials, ChannelNews Australia reported.",
+        "The gathering, held under the Global Coalition on Telecommunications, is described as the first in-person meeting of the group. Talks are expected to cover artificial intelligence, emerging 6G standards and strategies to counter security risks in Western networks, including concerns about Chinese networking hardware.",
+        "Participants include Japan's communications ministry, Canada's innovation department and the U.S. National Telecommunications and Information Administration, underlining that this is a government-level standards discussion, not only an industry conference."
+      ]
+    },
+    {
+      "slug": "nvidia-chips-smuggled-senate-testimony-asia-tech",
+      "title": "Nvidia Chips 'Are Being Smuggled,' Jensen Huang Tells Senate",
+      "dek": "Nvidia chief Jensen Huang told a Senate hearing that chips are being smuggled, while in Japan Renesas plans to turn a shuttered Sharp LCD plant into AI server chip capacity.",
+      "category": "Tech",
+      "country": "Japan",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Japan",
+        "China",
+        "semiconductors",
+        "AI"
+      ],
+      "published": "2026-12-18T05:10:00-05:00",
+      "source_name": "Nikkei Asia",
+      "source_url": "https://asia.nikkei.com/?n_cid=NARAN1002",
+      "image": "chip.jpg",
+      "alt": "Close-up of a computer chip on a circuit board",
+      "caption": "File photo: A semiconductor chip on a circuit board. Illustrative photo.",
+      "credit_url": "https://www.shutterstock.com/image-photo/1470459002",
+      "keywords": "Nvidia chips smuggled, Jensen Huang Senate, Renesas Sharp AI chips",
+      "key_points": [
+        "Huang testified chips are being smuggled",
+        "Renesas to buy shuttered Sharp LCD plant",
+        "Plant would make chips for AI servers"
+      ],
+      "why": "AI chip controls sit at the centre of U.S.-China technology competition, and Japan's factory moves show allies building capacity at home.",
+      "body": [
+        "Nvidia chief executive Jensen Huang told a Senate hearing that the company's chips are being smuggled, Nikkei Asia reported in its Asia technology coverage this week. The testimony keeps export controls on advanced AI processors in the political spotlight in Washington.",
+        "In Japan, Renesas is set to buy a shuttered Sharp LCD plant to make chips for AI servers, another sign of Japanese industry converting older display capacity into semiconductor production as AI demand grows.",
+        "Together the two stories show both sides of the AI chip race: governments trying to control where the most powerful processors go, and manufacturers racing to build more supply. PulseWire labels this an Asia tech briefing rather than breaking news."
+      ]
+    },
+    {
+      "slug": "ford-recalls-343122-mustangs-airbag-defect",
+      "title": "Ford Recalls 343,122 Mustangs Over Passenger Airbag Door Defect",
+      "dek": "Ford is recalling 343,122 Mustangs over a passenger airbag door defect, reported early Friday morning Eastern Time.",
+      "category": "Local",
+      "country": "USA",
+      "tags": [
+        "Ford",
+        "Mustang",
+        "recall",
+        "auto safety"
+      ],
+      "published": "2026-12-18T04:50:00-05:00",
+      "source_name": "NewsPlain U.S. news",
+      "source_url": "https://newsplainapp.com/category/u-s",
+      "image": "mustang.jpg",
+      "alt": "An orange Ford Mustang driving on a winding road",
+      "caption": "File photo: A Ford Mustang on the road. Illustrative photo, not a recalled vehicle.",
+      "credit_url": "https://www.ford.hu/szemelyautok-szemelyszallitok/ford-performance",
+      "keywords": "Ford Mustang recall 343122, airbag door defect",
+      "key_points": [
+        "343,122 Mustangs recalled",
+        "Issue: passenger airbag door defect",
+        "Reported Dec 18, 5:43 AM ET"
+      ],
+      "why": "Airbag recalls matter because a defect can change how the bag deploys in a crash, so owners should check their VIN promptly.",
+      "body": [
+        "Ford is recalling 343,122 Mustangs over a passenger airbag door defect, according to U.S. news reports published early Friday at 5:43 a.m. Eastern Time.",
+        "Recall notices of this size usually mean dealers will inspect and repair affected cars at no charge to owners once parts and instructions are ready. The source report did not list model years, so owners should check their vehicle identification number through official Ford or safety-regulator recall tools rather than relying on headlines.",
+        "PulseWire will update this article if Ford or regulators publish model-year details and repair timing."
+      ]
+    },
+    {
+      "slug": "weather-top-google-search-usa-cold-snow",
+      "title": "'Weather' Is America's Top Google Search as Cold and Snow Return",
+      "dek": "Weather was the top trending Google search in the United States with a 100,000+ bucket, as cold and snow return in forecasts.",
+      "category": "Weather",
+      "country": "USA",
+      "tags": [
+        "weather",
+        "snow",
+        "Google Trends",
+        "winter"
+      ],
+      "published": "2026-12-18T04:30:00-05:00",
+      "source_name": "What's Most Searched (Google Trends tracker)",
+      "source_url": "https://whatsmostsearched.com/us/trending/",
+      "image": "snow.jpg",
+      "alt": "A snow-covered residential street during falling snow",
+      "caption": "File photo: Snow falling on a residential street. Illustrative photo.",
+      "credit_url": "http://www.natureworldnews.com/articles/60640/20240213/winter-storm-disrupts-travel-cancels-over-1-000-flights.htm",
+      "keywords": "weather Google search, snow forecast USA, winter storm",
+      "key_points": [
+        "'Weather' ranked No. 1 in U.S. trending searches",
+        "Volume bucket: 100,000+",
+        "Cold and snow returning in forecasts"
+      ],
+      "why": "When weather beats sport and politics in search, people are planning travel, school and work around the forecast.",
+      "body": [
+        "The single most searched trending term in the United States was simply weather, with Google Trends marking its approximate traffic at more than 100,000 searches, according to trend tracking updated on December 18.",
+        "Forecast coverage linked the spike to cold and snow returning, the kind of pattern that sends people checking hourly forecasts before commutes, flights and weekend plans. Google reports volume in buckets, so 100,000+ is a range, not an exact count.",
+        "PulseWire's weather coverage focuses on what readers are searching for and on official warnings. For safety decisions, always follow National Weather Service alerts for your exact location."
+      ]
+    },
+    {
+      "slug": "senate-passes-maps-act-drug-supply-chains",
+      "title": "Senate Passes MAPS Act to Map U.S. Drug Supply Chains",
+      "dek": "The Senate passed the MAPS Act by unanimous consent, requiring health officials to list essential medicines and assess risks from foreign suppliers including China and India.",
+      "category": "USA",
+      "country": "China",
+      "tags": [
+        "Senate",
+        "medicines",
+        "supply chain",
+        "China",
+        "India",
+        "health"
+      ],
+      "published": "2026-12-18T04:10:00-05:00",
+      "source_name": "NewKerala (USA news summary)",
+      "source_url": "https://www.newkerala.com/usa-news.php",
+      "image": "medicine.jpg",
+      "alt": "Pharmacy shelves stocked with medicine bottles",
+      "caption": "File photo: Medicine bottles on pharmacy shelves.",
+      "credit_url": "",
+      "keywords": "MAPS Act Senate, drug supply chain, essential medicines HHS",
+      "key_points": [
+        "Passed by unanimous consent",
+        "HHS must list essential medicines",
+        "Foreign supplier risks, including China and India, to be assessed"
+      ],
+      "why": "Many essential medicines depend on overseas ingredients, so mapping the supply chain is the first step to avoiding shortages.",
+      "body": [
+        "The U.S. Senate passed the MAPS Act by unanimous consent, requiring the Department of Health and Human Services to list essential medicines and assess risks from foreign suppliers, including China and India, reports said Friday.",
+        "Unanimous consent means no senator objected, a sign the measure drew broad support. The bill focuses on visibility: knowing which critical drugs depend on which overseas sources before a disruption becomes a shortage.",
+        "The legislation sits alongside wider U.S. efforts to secure supply chains for semiconductors, vehicles and medicines. PulseWire will follow the bill's next steps and any HHS list publication."
+      ]
+    }
+  ]
+}
