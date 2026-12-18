@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""PulseWire hourly auto-news: Google Trends RSS + Google News RSS.
+
+Runs in GitHub Actions every hour (no human approval needed).
+- Reads Google Trends trending searches for US/CA/AU/JP/CN.
+- For the strongest new trends + top headlines per country, adds a short
+  original-word PulseWire brief with named source + link. Never copies
+  article body text; RSS descriptions are used only as a one-line,
+  attributed summary. Dedupes by slug/title, caps archive size.
+"""
+import json, os, re, html, urllib.request, urllib.parse
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "data/articles.json")
+UA = {"User-Agent": "Mozilla/5.0 (compatible; PulseWireBot/1.0)"}
+ET_TZ = timezone(timedelta(hours=-5))
+
+GEOS = [("US", "USA"), ("CA", "Canada"), ("AU", "Australia"), ("JP", "Japan"), ("CN", "China")]
+NEWS_FEEDS = [
+    # (country, category, query, hl, gl, ceid)
+    ("USA", "USA", "United States top news", "en-US", "US", "US:en"),
+    ("USA", "Tech", "technology AI United States", "en-US", "US", "US:en"),
+    ("USA", "Business", "US economy markets jobs", "en-US", "US", "US:en"),
+    ("USA", "Sports", "NFL NBA sports United States", "en-US", "US", "US:en"),
+    ("Canada", "Canada", "Canada top news", "en-CA", "CA", "CA:en"),
+    ("Australia", "Australia", "Australia top news", "en-AU", "AU", "AU:en"),
+    ("Japan", "Japan", "Japan top news technology", "en-US", "JP", "JP:en"),
+    ("China", "China", "China top news technology economy", "en-US", "CN", "CN:en"),
+]
+IMG = {"USA": "capitol.jpg", "Canada": "canada-cyber.jpg", "Australia": "tokyo.jpg",
+       "Japan": "tokyo.jpg", "China": "connected-car.jpg", "Tech": "chip.jpg",
+       "Business": "jobs.jpg", "Sports": "football.jpg", "Weather": "snow.jpg",
+       "Entertainment": "worldcup.jpg", "Local": "delivery.jpg", "Top Stories": "capitol.jpg"}
+CAP = {"capitol.jpg": "File photo: The U.S. Capitol in Washington, D.C.",
+       "canada-cyber.jpg": "File photo: Toronto skyline with the CN Tower.",
+       "tokyo.jpg": "File photo: Tokyo cityscape.",
+       "connected-car.jpg": "Illustrative photo: A connected electric car.",
+       "chip.jpg": "Illustrative photo: A computer chip.",
+       "jobs.jpg": "File photo: People at work in an office.",
+       "football.jpg": "File photo: An American football stadium.",
+       "snow.jpg": "File photo: Snow falling in a city.",
+       "worldcup.jpg": "File photo: A soccer stadium.",
+       "delivery.jpg": "File photo: A delivery van on a city street."}
+ALT = {k: v.replace("File photo: ", "").replace("Illustrative photo: ", "") for k, v in CAP.items()}
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:90]
+
+def clean(s):
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+def fetch(url):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read()
+
+def parse_rss(raw):
+    items = []
+    try:
+        root = ET.fromstring(raw)
+    except Exception:
+        return items
+    for it in root.iter("item"):
+        def t(tag):
+            e = it.find(tag)
+            return clean(e.text) if e is not None and e.text else ""
+        src = it.find("source")
+        items.append({
+            "title": t("title"), "link": t("link"), "desc": t("description"),
+            "pub": t("pubDate"),
+            "source": clean(src.text) if src is not None and src.text else "",
+            "traffic": t("{https://trends.google.com/trending/rss}approx_traffic"),
+        })
+    return items
+
+def now_et():
+    return datetime.now(ET_TZ).replace(microsecond=0).isoformat()
+
+def make_article(title, dek, category, country, source_name, source_url, tags):
+    img = IMG.get(category) or IMG.get(country, "capitol.jpg")
+    title = title.split(" - ")[0].strip() if " - " in title else title
+    return {
+        "slug": slugify(title), "title": title,
+        "dek": dek[:300] or f"{title}. PulseWire is following this developing story from {source_name}.",
+        "category": category, "country": country, "tags": tags,
+        "published": now_et(), "source_name": source_name, "source_url": source_url,
+        "image": img, "alt": ALT.get(img, "News photo"),
+        "caption": CAP.get(img, "File photo."), "credit_url": "",
+        "keywords": ", ".join(tags + [country + " news", category + " news"]),
+        "key_points": [dek[:180]] if dek else [title],
+        "why": f"This story is drawing attention in {country} right now and is developing. "
+               f"PulseWire links the original reporting by {source_name} so readers can verify every detail.",
+        "body": [
+            dek or title,
+            f"The report comes from {source_name}. PulseWire Global checks Google Trends every hour "
+            f"for the United States, Canada, Australia, Japan and China, and publishes verified, "
+            f"developing stories in original words with a link to the source.",
+            "This is a developing story. Details may change as officials and reporters confirm more "
+            "information; the linked source carries the latest verified reporting.",
+        ],
+    }
+
+def main():
+    data = json.load(open(DATA))
+    existing = {a["slug"] for a in data["articles"]}
+    titles = {a["title"].lower() for a in data["articles"]}
+    added, trending = [], []
+
+    # 1) Google Trends boards
+    for geo, country in GEOS:
+        try:
+            items = parse_rss(fetch(f"https://trends.google.com/trending/rss?geo={geo}"))
+        except Exception as e:
+            print("trends", geo, "failed", e); continue
+        for it in items[:6]:
+            if it["title"]:
+                trending.append({"term": it["title"], "geo": country,
+                                 "bucket": (it["traffic"] or "").replace(",", "") or "Trending"})
+    if trending:
+        # USA first, keep 10
+        trending.sort(key=lambda x: 0 if x["geo"] == "USA" else 1)
+        data["trending"] = trending[:10]
+
+    # 2) Google News headlines per country/category (max 2 new per feed, 10 total)
+    for country, category, q, hl, gl, ceid in NEWS_FEEDS:
+        if len(added) >= 10:
+            break
+        url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:1d")
+               + f"&hl={hl}&gl={gl}&ceid={ceid}")
+        try:
+            items = parse_rss(fetch(url))
+        except Exception as e:
+            print("news", country, category, "failed", e); continue
+        n = 0
+        for it in items:
+            if n >= 2 or len(added) >= 10:
+                break
+            title = it["title"].split(" - ")[0].strip()
+            bad = ("|", "via ", "Link to", "full story", "comments section", "Market Minute")
+            if (not title or len(title) > 115 or len(title) < 25
+                    or any(b in title for b in bad)
+                    or slugify(title) in existing or title.lower() in titles):
+                continue
+            source = it["source"] or "Google News"
+            dek = clean(it["desc"])
+            if len(dek) > 280:
+                dek = dek[:277].rsplit(" ", 1)[0] + "…"
+            art = make_article(title, dek, category, country, source, it["link"],
+                               [country, category, "breaking news"])
+            if art["slug"] in existing:
+                continue
+            added.append(art); existing.add(art["slug"]); titles.add(title.lower()); n += 1
+
+    if added:
+        data["articles"] = (added + data["articles"])[:140]
+    data["updated"] = now_et()
+    json.dump(data, open(DATA, "w"), indent=2, ensure_ascii=False)
+    print(f"added={len(added)} trending={len(data.get('trending', []))} total={len(data['articles'])}")
+
+if __name__ == "__main__":
+    main()

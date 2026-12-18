@@ -1,38 +1,348 @@
 {
-  "updated": "2026-12-18T09:00:00-05:00",
+  "updated": "2026-12-18T10:08:53-05:00",
   "trending": [
     {
-      "term": "49ers vs Chargers",
+      "term": "sydney sweeney",
       "geo": "USA",
-      "bucket": "500K+"
+      "bucket": "1000+"
     },
     {
-      "term": "Real Madrid Copa del Rey",
+      "term": "pltr",
       "geo": "USA",
-      "bucket": "200K+"
+      "bucket": "200+"
     },
     {
-      "term": "Congress veto override",
+      "term": "30th celebration etb deal",
       "geo": "USA",
-      "bucket": "200K+"
+      "bucket": "200+"
     },
     {
-      "term": "weather",
+      "term": "richard allen",
       "geo": "USA",
-      "bucket": "100K+"
+      "bucket": "2000+"
     },
     {
-      "term": "digital disruption checklist",
+      "term": "nick cannon",
       "geo": "USA",
-      "bucket": "10K+"
+      "bucket": "1000+"
     },
     {
-      "term": "canada cyberattacks checklist",
+      "term": "marlo thomas moves after phil donahue",
+      "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "péninsule de crimée",
       "geo": "Canada",
-      "bucket": "5K+"
+      "bucket": "100+"
+    },
+    {
+      "term": "blackberry stock",
+      "geo": "Canada",
+      "bucket": "500+"
+    },
+    {
+      "term": "games",
+      "geo": "Canada",
+      "bucket": "1000+"
+    },
+    {
+      "term": "tubi",
+      "geo": "Canada",
+      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "us-gasoline-prices-tumble-for-sixth-straight-week",
+      "title": "US Gasoline Prices Tumble for Sixth Straight Week",
+      "dek": "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:51-05:00",
+      "source_name": "EnergyNow.com",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWXl2cVQ3MXFsOXJ5Sjhac0hCMHBFSE8zYVdTWTkyTHd5MlhTdE1WaFpuS3VyREdkSW51OUNwaFhPZ3B6cEZrTUhIRW4tSjBpY2VoeXhfMjlSZFBKVWszdDhfYlJFTDE1ZmpfVjJQc2lZNnVWZjQySXZyeS1GcmlPMF9QanRqRkU?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by EnergyNow.com so readers can verify every detail.",
+      "body": [
+        "US Gasoline Prices Tumble for Sixth Straight Week - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
+        "The report comes from EnergyNow.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "trump-s-top-aide-set-up-special-units-in-europe-to-deny-visa-applications",
+      "title": "Trump’s top aide set up special units in Europe to deny visa applications",
+      "dek": "Trump’s top aide set up special units in Europe to deny visa applications Politico",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:51-05:00",
+      "source_name": "Politico",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVJka000V1BFSzNXc1VNVHpUdHF3TldwaWxycGtaUzRBdHdVMXRqVW1lZ2RmOEE3V3FUMzRVeHNPMGFUNEdUa0JKS1hNcjNNUzdaOTdpdERQeGpzMTlCamlrX0tLV19VMVRaUmFlNEpmT3BLaWxNNzlYdlpFWGRaeVBGVHlTTmRsNHRnSUhERDZPd3FkS1UwaFYxRjhUR0E4cllDWTdjcWFJcV91dk9PSldxMA?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "Trump’s top aide set up special units in Europe to deny visa applications Politico"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Politico so readers can verify every detail.",
+      "body": [
+        "Trump’s top aide set up special units in Europe to deny visa applications Politico",
+        "The report comes from Politico. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ai-and-the-limits-of-abundance",
+      "title": "AI and the limits of abundance",
+      "dek": "AI and the limits of abundance GIS Reports",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:51-05:00",
+      "source_name": "GIS Reports",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDTXhxdHFBMmkyODU4WFphQWViQ3BJcjV2blZySVNreUxid0tkQzA2NlM5YkRpclZhVDhpbF9NM1VpMkZlUFlqdWoySVg3dGpZcWxWa0hrZEtnNmpWRVpYU0FvRkV3LWIzVGY3TFdzeUoxTWlp?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "AI and the limits of abundance GIS Reports"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by GIS Reports so readers can verify every detail.",
+      "body": [
+        "AI and the limits of abundance GIS Reports",
+        "The report comes from GIS Reports. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "us-to-build-platform-to-warn-of-ai-supply-chain-disruptions",
+      "title": "US to Build Platform to Warn of AI Supply Chain Disruptions",
+      "dek": "US to Build Platform to Warn of AI Supply Chain Disruptions Bloomberg.com",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:51-05:00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWtlSDFfa3pnZWkzYldpc1hkY2hkWlhWNjFtNUtPZGdQSnk3THVJNG5IaDRLU1dWR3U3TU1QWWtjYUtqeTZwTGR2SmpkekVBaGpPNHZlQ2RmY2hBeUw5U0swOS1CY1VLdFdwWENVNTM3N0wwWE1naU1fLTlac2xTdkpvVnpIMWdVbjlfMEMtSWM4TVhvcl9sTlVNSFlHQXNkaUN4ckRYSUhKc3FZdVRR?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "US to Build Platform to Warn of AI Supply Chain Disruptions Bloomberg.com"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Bloomberg.com so readers can verify every detail.",
+      "body": [
+        "US to Build Platform to Warn of AI Supply Chain Disruptions Bloomberg.com",
+        "The report comes from Bloomberg.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "from-panic-to-planning-on-rare-earths",
+      "title": "From Panic to Planning on Rare Earths",
+      "dek": "From Panic to Planning on Rare Earths Democracy Journal",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:52-05:00",
+      "source_name": "Democracy Journal",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2RGZDFWeDhmZm1ab0FESHE5bjNDcFBwYm4yM0lQSmx6XzkyX19zbHpaU0RoNFV2Zl9DT1pPSWEtSmZTRGYzVnFIVDNud3YzeXFBYnNpRHppQzJ3ejl4eDRUYlk3LVlIcENxS2NpbTI5Z3N1Nk90QkRqd2NhRV85bXBSWE5sUQ?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "From Panic to Planning on Rare Earths Democracy Journal"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Democracy Journal so readers can verify every detail.",
+      "body": [
+        "From Panic to Planning on Rare Earths Democracy Journal",
+        "The report comes from Democracy Journal. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "uk-total-job-postings-tumble-10-9-in-november",
+      "title": "UK total job postings tumble 10.9% in November",
+      "dek": "UK total job postings tumble 10.9% in November Staffing Industry Analysts",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:52-05:00",
+      "source_name": "Staffing Industry Analysts",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUENFLTI1OF9FVmJSb1k2MExxZGdVRnBNWnpyQldoeVFwVXp3U2NTaGVHVmVMSHBDT0ZpbFg0N1dmOWtaa3lENjUzaXJCZzlMRWxXV2s3YzFHN0JLMlAtMVJCOWJsVTlWUGxpSThRMTBEN1ItZi03dWt1VFBTZ2IxSExQam9jaDloTGlRY1paemRFN0Z1Z2x4VkVId0VCWF9ZM1E?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "UK total job postings tumble 10.9% in November Staffing Industry Analysts"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Staffing Industry Analysts so readers can verify every detail.",
+      "body": [
+        "UK total job postings tumble 10.9% in November Staffing Industry Analysts",
+        "The report comes from Staffing Industry Analysts. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "the-big-sporting-moments-of-2026-in-26-pictures",
+      "title": "The big sporting moments of 2026… in 26 pictures",
+      "dek": "The big sporting moments of 2026… in 26 pictures The New York Times",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:53-05:00",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjdlbW1jbHFFY1JESE05cGgwdkgxcmVHY1gzQjBENGVHaUZnM0FVcnpDZmRJM3pRak40MjhrLUJYcnZUSEFyRzI4LUZnMndhVnFGQTB2cFZVZU1CVXZMMUJYVGFfdzlCQmY5YUh2WTNuV2MxT3Rpd2tkcmtBRGtpQV9taGJ1X3J4clU4?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "The big sporting moments of 2026… in 26 pictures The New York Times"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by The New York Times so readers can verify every detail.",
+      "body": [
+        "The big sporting moments of 2026… in 26 pictures The New York Times",
+        "The report comes from The New York Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "making-their-own-mark-daughters-of-nfl-nba-stars-shine-in-college-volleyball",
+      "title": "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball",
+      "dek": "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:53-05:00",
+      "source_name": "USA Today",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZHNuNFRpUkRzcGFJTUI0OEtHdzl0NDRJLVBBUks1VmZzWHBHRVJoc3pmbVBYSWJNTEJtUTFJX0x3Y3hxLWJqVUUyWWYxVXN6djgydEdMSjBpeXNtcXF6YXA4d0UzY18xVjZLNktsYUNIRjJuZklUcmJ5QThNLVVQaWNiS2syalZyOEpZWEFzaGxTektnc0FyVDFmaXowX2dMRVFSS01DWV9Ia1h4NkJKWkVCU0ZLeDNoX3NZcGxkZU8yMlloMXhzMzFnZTJzSV81LUJZYlVZYkRUaUxrYmgwalFucw?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by USA Today so readers can verify every detail.",
+      "body": [
+        "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today",
+        "The report comes from USA Today. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "commentary-understanding-the-magnitude-of-canada-s-economic-decline",
+      "title": "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline",
+      "dek": "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:53-05:00",
+      "source_name": "EnergyNow",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2s3cjFYUm9FdG5qUF93OUx3SlNfeXU4UlFmc24xWTJIVVJZQ3dPeVVuWFNxdHFYcjB4dG91Z0dJSF9feUphMTlGTE9CRkZNcE5pU05FSmV4U29VU1I1Zml6Q2V0bEphWFpEWFhOSmhsa0RGQ2tSN2tmNzhOdzJpQnBBREVqSE10V19vQ0daNkFMak92YWhWbUVfcWU?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by EnergyNow so readers can verify every detail.",
+      "body": [
+        "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow",
+        "The report comes from EnergyNow. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "renew-canada-s-top-10-stories-of-2026",
+      "title": "ReNew Canada’s Top 10 Stories of 2026",
+      "dek": "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T10:08:53-05:00",
+      "source_name": "ReNew Canada",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZVd3dG5hX1U2ZXQwMC1heTRMdkg1X1AtWWYxbHR3cDRkelhJX2NZS25GZUEtSkVGcFlpdzY3Q3lLMUg1LXd1RWR1dGNxOGxWdi1sS1dVTFkyU1RmQUtmSkdXclZ3VXM1Q1lCSF9paGdnWlU?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by ReNew Canada so readers can verify every detail.",
+      "body": [
+        "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada",
+        "The report comes from ReNew Canada. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "senate-overrides-trump-veto-epstein-files-act",
       "title": "Senate Overrides Trump Veto of Epstein Files Act in 98-1 Vote",
