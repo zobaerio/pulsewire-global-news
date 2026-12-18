@@ -11,7 +11,7 @@
   "google_analytics_id": "",
   "language": "en",
   "locale": "en_US",
-  "search_console_verification": "",
+  "search_console_verification": "0P2r2U0lb3blDT_xKdDgjzgfgAQkLwJeLRMpHIZonB8",
   "site_name": "PulseWire Global",
   "tagline": "The stories America is searching for \u2014 updated every hour.",
   "show_ads": false,
@@ -24,5 +24,6 @@
     "banner_728_src": "https://bauval.org/22/c911ff55add2b11c530373b501008840",
     "banner_300_key": "605336fe6ad04c851d9939ed4fb6d398",
     "banner_300_src": "https://bauval.org/22/605336fe6ad04c851d9939ed4fb6d398"
-  }
+  },
+  "indexnow_key": "f7eaa29ea6c88925d646f02dd03d5370"
 }

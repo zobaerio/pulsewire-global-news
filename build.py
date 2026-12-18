@@ -106,6 +106,8 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 {('<meta name="keywords" content="'+esc(keywords)+'">') if keywords else ''}
 <meta name="robots" content="{'noindex,follow' if noindex else 'index,follow,max-image-preview:large,max-snippet:-1'}">
 <link rel="canonical" href="{esc(url)}">
+<link rel="alternate" hreflang="en-us" href="{esc(url)}">
+<link rel="alternate" hreflang="x-default" href="{esc(url)}">
 <link rel="alternate" type="application/rss+xml" title="{esc(SITE)} RSS" href="/rss.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="{typ}">
@@ -241,7 +243,7 @@ def build():
 </main>"""
     page("/", f"{SITE} — U.S. News, World News, Tech, Business and Sports Updated Hourly",
          "PulseWire Global brings hourly U.S. news plus Canada, Australia, Japan and China coverage: politics, tech, business, sports, local news and weather, rewritten in original words with named sources.",
-         home_body, keywords="US news, breaking news, world news, Google Trends, Canada news, Australia news, Japan news, China news")
+         home_body, extra_ld=[{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+art_url(a),"name":a["title"]} for i,a in enumerate(ART[:10])]}], keywords="US news, breaking news, world news, Google Trends, Canada news, Australia news, Japan news, China news")
 
     # articles
     for a in ART:
@@ -259,7 +261,7 @@ def build():
             "author":{"@type":"Organization","name":SITE+" Newsroom","url":BASE+"/about/"},
             "publisher":{"@id":BASE+"/#organization"},"mainEntityOfPage":BASE+art_url(a),
             "articleSection":a["category"],"keywords":a.get("keywords",""),"inLanguage":"en-US",
-            "isAccessibleForFree":True,"citation":a["source_url"]}
+            "isAccessibleForFree":True,"citation":a["source_url"],"thumbnailUrl":BASE+img_url(a),"wordCount":sum(len(p.split()) for p in a["body"]),"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".dek",".keypoints"]}}
         body = f"""<main id="main" class="wrap article-wrap"><article class="story">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> › <span>{esc(a['country'])}</span></nav>
 <p class="kicker">{esc(a['category'])} · {esc(a['country'])} news</p>
@@ -379,6 +381,7 @@ def write_feeds():
 ## Latest headlines
 {headlines}
 """)
+    if cfg.get("indexnow_key"): write(cfg["indexnow_key"]+".txt", cfg["indexnow_key"]+"\n")
     # ads.txt
     if ADS_ID:
         pub = ADS_ID.replace("ca-","")

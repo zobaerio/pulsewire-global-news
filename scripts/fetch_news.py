@@ -158,6 +158,19 @@ def main():
         data["articles"] = (added + data["articles"])[:140]
     data["updated"] = now_et()
     json.dump(data, open(DATA, "w"), indent=2, ensure_ascii=False)
+    if added:
+        try:
+            cfg=json.load(open(os.path.join(ROOT,"config.json")))
+            key=cfg.get("indexnow_key","")
+            if key:
+                payload=json.dumps({"host":"pulsewire-global-news.vercel.app","key":key,
+                    "keyLocation":f"https://pulsewire-global-news.vercel.app/{key}.txt",
+                    "urlList":[f"https://pulsewire-global-news.vercel.app/news/{a['slug']}/" for a in added]+["https://pulsewire-global-news.vercel.app/"]}).encode()
+                req=urllib.request.Request("https://api.indexnow.org/indexnow",data=payload,headers={"Content-Type":"application/json"})
+                urllib.request.urlopen(req,timeout=15)
+                print("indexnow pinged", len(added))
+        except Exception as e:
+            print("indexnow failed", e)
     print(f"added={len(added)} trending={len(data.get('trending', []))} total={len(data['articles'])}")
 
 if __name__ == "__main__":
