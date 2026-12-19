@@ -1,58 +1,363 @@
 {
-  "updated": "2026-12-19T10:08:33-05:00",
+  "updated": "2026-12-19T14:10:37-05:00",
   "trending": [
     {
-      "term": "augsburg vs paderborn",
+      "term": "roma vs juventus",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "providence basketball",
+      "term": "st bonaventure basketball",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "free weekend games december 2026",
+      "term": "barcelona vs real sociedad",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "judge",
+      "term": "malik willis",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "strait of hormuz",
       "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "freida pinto",
+      "term": "kiyan anthony",
       "geo": "USA",
-      "bucket": "2000+"
-    },
-    {
-      "term": "wrexham vs qpr",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "wrexham vs qpr",
-      "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "storm diane",
+      "term": "the new york times",
       "geo": "Canada",
-      "bucket": "500+"
+      "bucket": "100+"
     },
     {
-      "term": "bournemouth vs coventry",
+      "term": "club africain",
       "geo": "Canada",
-      "bucket": "200+"
+      "bucket": "100+"
     },
     {
-      "term": "leeds vs fulham",
+      "term": "nfl today",
+      "geo": "Canada",
+      "bucket": "100+"
+    },
+    {
+      "term": "rob lowe",
       "geo": "Canada",
       "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "trump-s-50-tariffs-on-canada-take-effect-as-carney-vows-to-retaliate",
+      "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate",
+      "dek": "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "Trump",
+        "tariffs",
+        "Business",
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "Trump, tariffs, Business, USA, USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by ABC News - Breaking News, Latest News and Videos — the original reporting is linked at the end of this story.",
+        "Filed under Business · USA news, updated hourly as the story develops."
+      ],
+      "why": "Trump is in focus for readers in USA right now. PulseWire links the original reporting by ABC News - Breaking News, Latest News and Videos so every detail can be checked at the source.",
+      "body": [
+        "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from ABC News - Breaking News, Latest News and Videos. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "the-case-against-banning-ai-chips-to-china",
+      "title": "The Case Against Banning AI Chips to China",
+      "dek": "The latest on computer chips: The Atlantic reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "computer chips",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "The Atlantic",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "computer chips, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on computer chips: The Atlantic reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Atlantic — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "computer chips is in focus for readers in USA right now. PulseWire links the original reporting by The Atlantic so every detail can be checked at the source.",
+      "body": [
+        "The latest on computer chips: The Atlantic reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Atlantic. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "saturday-sports-college-football-playoff-kickoff-nba-expands-to-seattle-las-vegas",
+      "title": "Saturday Sports: College Football Playoff kickoff; NBA expands to Seattle, Las Vegas",
+      "dek": "The latest on NBA: NPR reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "NBA",
+        "football",
+        "Sports",
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "NPR",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZmd1VlZtVjNQcDh0d1hSQmpTdmkwVHNoSTlMQ3ZTaFl6X25reVo4ckIwVzNFSDMzUzUtQmFsUFA2XzEwMFlrV3ZxM2Q4VVVlamllQWlUczlUb2xyWG44T1ZqV3ltZWh0SXJxSEkxZWdEZklsUkM4ci1fUUJsaTVwZzJoSHc0NzM4TVZsZkhramFXM21hekE1R2JRX3hCRzRPcDBnR2dmTzMxVW1jbkNReVlXdzZlMWVEbE82aWxqNWJjbmdB?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "NBA, football, Sports, USA, USA news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on NBA: NPR reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by NPR — the original reporting is linked at the end of this story.",
+        "Filed under Sports · USA news, updated hourly as the story develops."
+      ],
+      "why": "NBA is in focus for readers in USA right now. PulseWire links the original reporting by NPR so every detail can be checked at the source.",
+      "body": [
+        "The latest on NBA: NPR reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from NPR. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "from-buried-streets-to-flooded-basements-ontario-s-wildest-weather-of-2026",
+      "title": "From buried streets to flooded basements: Ontario's wildest weather of 2026",
+      "dek": "The latest on flooding: Inside Halton reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Weather",
+      "country": "Canada",
+      "tags": [
+        "flooding",
+        "Weather",
+        "Canada"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "Inside Halton",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR0pzcFl4bmV0elFjeE9RYmR3TzJ0Z2RiMHhfLTRidEJWSXR1LXRpSTFPaDFBa2p0QUtLcEk0R1pTQ0phdFAzYllTcVZRVzVHQnpZNnFOMHdHMTZ5OXAyTUxCWlI5aHdfQzROMnFETG14MVo0Uk43LTBwYjd3ZlAwOFd3MXQzNmN4a2xDLUZoMXY5UkVqVGlfZ3FpdThSVFFVVHBuRndKNE04LTRablhrQ1VYQkdwZnpkVmMw?oc=5",
+      "image": "snow.jpg",
+      "alt": "Snow falling in a city.",
+      "caption": "File photo: Snow falling in a city.",
+      "credit_url": "",
+      "keywords": "flooding, Weather, Canada, Canada news, Weather news, PulseWire Global",
+      "key_points": [
+        "The latest on flooding: Inside Halton reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Inside Halton — the original reporting is linked at the end of this story.",
+        "Filed under Weather · Canada news, updated hourly as the story develops."
+      ],
+      "why": "flooding is in focus for readers in Canada right now. PulseWire links the original reporting by Inside Halton so every detail can be checked at the source.",
+      "body": [
+        "The latest on flooding: Inside Halton reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Inside Halton. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "christmas-day-to-bring-australia-hot-weather-showers-and-monsoonal-conditions-depending-on",
+      "title": "Christmas Day to bring Australia hot weather, showers and monsoonal conditions – depending on where you live",
+      "dek": "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Australia",
+      "country": "Australia",
+      "tags": [
+        "Australia"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNzBRS0RTUjFFVVl1Z0J5TFJLOExJZFdieFJ4bm4xOUp6OFItVWJsdTI2VnM1b1ExQWRTckpIa21QSXZZb0JKTmFvYnplelJFbGRhaXM3OFloSnlyRjFVa3I2VlZkelB1MDhJWGNEcGIxVE1LbGxCeWp0eE1feTVPQ1U0eHgzNTFfcFpTNUtKU0tYZ3FEdmxZdEVDNmI4aDZXOU53NGtmMUQ2REVTTkNJV3RjWFJhV0tqY2dkSDVWVGZncUtTd2FvSVZEVEMzczlXYUM5QnJPTQ?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Australia, Australia news, PulseWire Global",
+      "key_points": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Guardian — the original reporting is linked at the end of this story.",
+        "Filed under Australia · Australia news, updated hourly as the story develops."
+      ],
+      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by The Guardian so every detail can be checked at the source.",
+      "body": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Guardian. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows",
+      "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+      "dek": "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Japan",
+      "country": "Japan",
+      "tags": [
+        "Nvidia",
+        "Japan"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "朝日新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fTmdHTWN1SGhPOU5wMmt6MUNFYmxCdmNsUkwyNlRzVnBOTzBCVmpydXcwZ0VwaW5jbm1aUzNQdDlndzYzYnBaaWw3RmNCTFl3cGFmX0t2cDJKVGNhN1E?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Nvidia, Japan, Japan news, PulseWire Global",
+      "key_points": [
+        "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by 朝日新聞 — the original reporting is linked at the end of this story.",
+        "Filed under Japan · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Nvidia is in focus for readers in Japan right now. PulseWire links the original reporting by 朝日新聞 so every detail can be checked at the source.",
+      "body": [
+        "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from 朝日新聞. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "trump-administration-tethers-political-and-economic-fortunes-to-nvidia",
+      "title": "Trump administration tethers political and economic fortunes to Nvidia",
+      "dek": "The latest on Trump: Washington Examiner reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "China",
+      "country": "China",
+      "tags": [
+        "Trump",
+        "Nvidia",
+        "China"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "Washington Examiner",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjFzdGY2VXNydHRBUnBfd0Q4UVotdTByNFV2VG5SMEV6V3l1am1YQXQzTEJRWlNDUVd1S3RvdUdFX1h4c3NFWHdKcXhVQWh4OVA4QmFpek9SSWJjTTlZa3lhbWJIdFN3VmlyTGltOUt4dDM4eWdHRkVpQmNHb1o4NjRRMlRuclVhMmpILV9CZzJqYlB5ZmIzWWYxQTYtXzV2TjV4eXRnR1pGclNZY2dCYkZrcHRUZHk3?oc=5",
+      "image": "connected-car.jpg",
+      "alt": "A connected electric car.",
+      "caption": "Illustrative photo: A connected electric car.",
+      "credit_url": "",
+      "keywords": "Trump, Nvidia, China, China news, PulseWire Global",
+      "key_points": [
+        "The latest on Trump: Washington Examiner reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Washington Examiner — the original reporting is linked at the end of this story.",
+        "Filed under China · China news, updated hourly as the story develops."
+      ],
+      "why": "Trump is in focus for readers in China right now. PulseWire links the original reporting by Washington Examiner so every detail can be checked at the source.",
+      "body": [
+        "The latest on Trump: Washington Examiner reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Washington Examiner. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "detroit-tops-list-of-cities-spending-the-most-on-healthcare",
+      "title": "Detroit tops list of cities spending the most on healthcare",
+      "dek": "The latest on USA: MLive.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "MLive.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWEN2NXBHUDdlTEtEbjUybmhRRmlraTZJQzMwSEROUTRDVDdMVkZFelN3ZDBtbGF0MXA4LXhPelpydDNiTzJycEdMb3lPUjF4NVBpN3dXREdVQ0VyQ1JENTRpM19hUXAxVGRuM3RjalNDZTVNMHl0Z2VaUnhDT0V1NTBKWGdaMW9XcE8yQlV0VlA5UzBWZ3c?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: MLive.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by MLive.com — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by MLive.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: MLive.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from MLive.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "carolinas-rank-among-top-growing-states-as-international-migration-to-us-hits-historic-low",
+      "title": "Carolinas rank among top growing states as international migration to US hits historic low",
+      "dek": "The latest on USA: FOX Carolina News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "FOX Carolina News",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWFXcjBfRDJtbFhYbDdFSWtQcXhTc1hYVnhjZU0yQVpSYTN0TmxyYTZSUV9yZGEwNjBxbUVETnluTFp0UjBFUW9jREJBa1A4RmNPUnRJQ0s4alZ2MnQ5cmR5TWV1VngwMkgtLVpibVV1Si1RTVFwdWdXcjB0VW1GbDM1ZjFxa2o5ZVNzbkFKYkIwc29aOFJiRTJnZXE2V1N3M3dvUEdPYkVnT05JLTZtSzVmRmhoQW1CZmlPbDI3ZzgxZw?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: FOX Carolina News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by FOX Carolina News — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by FOX Carolina News so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: FOX Carolina News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from FOX Carolina News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "taiwan-to-probe-firms-sanctioned-by-us-over-chip-diversion",
+      "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Diversion",
+      "dek": "The latest on computer chips: Bloomberg.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "computer chips",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-19T14:10:37-05:00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "computer chips, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on computer chips: Bloomberg.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Bloomberg.com — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "computer chips is in focus for readers in USA right now. PulseWire links the original reporting by Bloomberg.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on computer chips: Bloomberg.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Bloomberg.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "here-s-a-list-of-the-individuals-including-james-comey-targeted-by-the-trump-administratio",
       "title": "Here's a list of the individuals, including James Comey, targeted by the Trump administration",
