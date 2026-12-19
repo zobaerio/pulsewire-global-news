@@ -130,22 +130,28 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 def header(active=""):
     nav = "".join(f'<a href="/category/{slugify(c)}/"{" class=active" if c==active else ""}>{esc(c)}</a>' for c in CATEGORIES)
     countries = "".join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)
-    ticker = " &nbsp;•&nbsp; ".join(f'<a href="{art_url(a)}">{esc(a["title"])}</a>' for a in ART[:8])
+    ticker_items = "".join(f'<a href="{art_url(a)}">{esc(a["title"])}</a><span class="ticker-dot" aria-hidden="true">●</span>' for a in ART[:8])
+    today = datetime.now(timezone(timedelta(hours=-5))).strftime("%A, %B %d, %Y")
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="topbar"><div class="wrap topbar-in">
-<span id="et-clock" aria-label="Eastern Time">Eastern Time</span>
-<span class="topbar-note">Updated hourly from Google Trends</span>
-<nav class="countries" aria-label="Editions">{countries}</nav>
+<span class="topbar-date">{today}</span>
+<span class="topbar-live"><span class="live-dot" aria-hidden="true"></span><span id="et-clock" aria-label="Eastern Time">Eastern Time</span></span>
+<nav class="countries" aria-label="Editions"><span class="editions-label">Editions</span>{countries}</nav>
 <button id="theme-btn" type="button" aria-label="Toggle dark mode">Dark</button>
 </div></div>
-<header class="masthead"><div class="wrap">
+<header class="masthead"><div class="wrap masthead-in">
+<div class="masthead-side masthead-left"><p class="masthead-note">Updated every hour<br>from Google Trends</p></div>
+<div class="masthead-center">
 <a class="brand" href="/" aria-label="{esc(SITE)} home"><span class="brand-mark">PW</span><span class="brand-name">PulseWire <em>Global</em></span></a>
-<p class="tagline">{esc(cfg['tagline'])}</p>
-<form class="search" action="/search/" method="get" role="search"><label class="sr" for="q">Search news</label><input id="q" name="q" type="search" placeholder="Search news, topics, places"><button type="submit">Search</button></form>
+<p class="tagline">{esc(cfg['tagline'])}</p></div>
+<div class="masthead-side masthead-right">
+<form class="search" action="/search/" method="get" role="search"><label class="sr" for="q">Search news</label><input id="q" name="q" type="search" placeholder="Search news"><button type="submit" aria-label="Search">Search</button></form>
+<a class="epaper-link" href="/e-paper/">Today's E-Paper</a></div>
 </div></header>
 <nav class="mainnav" aria-label="Categories"><div class="wrap nav-in">{nav}<a href="/e-paper/">E-Paper</a><a href="/saved/">Saved</a></div></nav>
-<div class="ticker" aria-label="Breaking news"><div class="wrap ticker-in"><strong>Latest</strong><div class="ticker-track">{ticker}</div></div></div>
+<div class="ticker" aria-label="Latest headlines"><div class="wrap ticker-in"><strong class="ticker-label">Latest</strong>
+<div class="ticker-viewport"><div class="ticker-track">{ticker_items}{ticker_items}</div></div></div></div>
 <div class="wrap">{ad_slot('leaderboard')}</div>
 """
 
@@ -161,28 +167,63 @@ def footer():
 <li><a href="/contact/">Contact</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
-</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
+</div><div class="wrap foot-editions"><span>Editions:</span>{''.join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)}</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
 <script src="/assets/app.js" defer></script>{social_bar()}
 </body></html>"""
+
+
+def rel_time(a):
+    try:
+        delta = datetime.now(timezone.utc) - dt(a).astimezone(timezone.utc)
+        mins = int(delta.total_seconds() // 60)
+        if mins < 2: return "Just now"
+        if mins < 60: return f"{mins} min ago"
+        hrs = mins // 60
+        if hrs < 24: return f"{hrs} hour{'s' if hrs != 1 else ''} ago"
+        if hrs < 48: return "Yesterday"
+    except Exception:
+        pass
+    return fmt_date(a)
+
+def meta_line(a):
+    return f'<p class="meta"><span class="meta-time">{esc(rel_time(a))}</span> · {esc(fmt_time(a))} · Source: {esc(a["source_name"])}</p>'
+
+def small_card(a):
+    return f"""<article class="small-card"><a class="small-thumb" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" loading="lazy" decoding="async"></a>
+<div><p class="kicker"><a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a></p>
+<h3><a href="{art_url(a)}">{esc(a['title'])}</a></h3>{meta_line(a)}</div></article>"""
+
+def list_item(a):
+    return f"""<article class="list-item"><p class="kicker"><a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> · {esc(a['country'])}</p>
+<h3><a href="{art_url(a)}">{esc(a['title'])}</a></h3>{meta_line(a)}</article>"""
+
+def section_block(title, href, items):
+    items = items[:4]
+    if not items: return ""
+    lead, rest = items[0], items[1:]
+    return f"""<section class="section-block" aria-label="{esc(title)} news">
+<div class="section-head"><h2><a href="{href}">{esc(title)}</a></h2><a class="section-more" href="{href}">More {esc(title)} news <span aria-hidden="true">›</span></a></div>
+<div class="section-grid">{card(lead)}<div class="section-list">{''.join(list_item(a) for a in rest)}</div></div></section>"""
+
 
 def card(a, eager=False):
     w,h = dims(a)
     return f"""<article class="card">
-<a class="card-img" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" width="{w}" height="{h}" loading="{'eager' if eager else 'lazy'}" decoding="async"></a>
+<a class="card-img" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" width="{w}" height="{h}" loading="{'eager' if eager else 'lazy'}" decoding="async"><span class="card-badge">{esc(a['category'])}</span></a>
 <div class="card-body"><p class="kicker"><a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> · {esc(a['country'])}</p>
-<h3><a href="{art_url(a)}">{esc(a['title'])}</a></h3><p>{esc(a['dek'])}</p>
-<p class="meta"><time datetime="{esc(a['published'])}">{fmt_date(a)} · {fmt_time(a)}</time> · Source: {esc(a['source_name'])}</p></div></article>"""
+<h3><a href="{art_url(a)}">{esc(a['title'])}</a></h3><p class="card-dek">{esc(a['dek'])}</p>
+{meta_line(a)}</div></article>"""
 
 def trending_rail():
-    items = "".join(f'<li><span class="trend-term">{esc(t["term"])}</span><span class="trend-meta">{esc(t["geo"])} · {esc(t["bucket"])} searches</span></li>' for t in TRENDING)
-    return f"""<aside class="rail" aria-label="Trending on Google"><h2>Trending on Google</h2>
-<p class="rail-note">Google Trends volume buckets, checked hourly. Buckets are ranges, not exact counts.</p><ol class="trends">{items}</ol>
+    items = "".join(f'<li><span class="trend-num">{i+1}</span><span class="trend-body"><span class="trend-term">{esc(t["term"].title())}</span><span class="trend-meta">{esc(t["geo"])} · {esc(t["bucket"])} searches</span></span></li>' for i,t in enumerate(TRENDING[:8]))
+    return f"""<aside class="rail" aria-label="Trending on Google"><div class="rail-head"><h2>Trending on Google</h2></div>
+<p class="rail-note">What America is searching for, checked hourly. Volumes are Google buckets — ranges, not exact counts.</p><ol class="trends">{items}</ol>
 {ad_slot('rail')}
-<div class="newsplan"><h2>News Plan</h2><ul>
+<div class="newsplan"><h2>How PulseWire works</h2><ul>
 <li>Hourly Google Trends scan: USA, Canada, Australia, Japan, China</li>
-<li>Publish slots: 7 AM, 9 AM, 12 PM, 3 PM, 6 PM, 9 PM ET</li>
 <li>Every story: original words, named source, source link</li>
-<li>Facebook auto-post: connect a Page to enable</li></ul></div></aside>"""
+<li>No invented quotes, numbers or photos</li></ul>
+<p><a href="/editorial-policy/">Read our editorial policy ›</a></p></div></aside>"""
 
 def write(path, content):
     full = os.path.join(DIST, path.lstrip("/"))
@@ -226,20 +267,35 @@ def build():
 
     lead = ART[0]; rest = ART[1:]
     lw,lh = dims(lead)
+    def by_cat(c): return [a for a in ART if a["category"]==c or a["country"]==c]
+    world = [a for a in ART if a["country"] in ("Canada","Australia","Japan","China")]
+    why_band = "".join(f'<article class="why-card"><p class="kicker">{esc(a["category"])} · Why it matters</p><h3><a href="{art_url(a)}">{esc(a["title"])}</a></h3><p>{esc(a["why"])}</p></article>' for a in ART[1:4])
     home_body = f"""<main id="main" class="wrap">
-<section class="hero-grid"><article class="lead">
-<p class="kicker"><a href="/category/{slugify(lead['category'])}/">{esc(lead['category'])}</a> · Top story</p>
+<section class="hero-grid">
+<article class="lead">
+<p class="kicker lead-kicker"><span class="live-dot" aria-hidden="true"></span><a href="/category/{slugify(lead['category'])}/">{esc(lead['category'])}</a> · Top story</p>
 <h1><a href="{art_url(lead)}">{esc(lead['title'])}</a></h1><p class="dek">{esc(lead['dek'])}</p>
 <figure><a href="{art_url(lead)}"><img src="{img_url(lead)}" alt="{esc(lead['alt'])}" width="{lw}" height="{lh}" fetchpriority="high"></a>
 <figcaption>{esc(lead['caption'])}</figcaption></figure>
-<p class="meta"><time datetime="{esc(lead['published'])}">{fmt_date(lead)} · {fmt_time(lead)}</time> · Source: {esc(lead['source_name'])}</p>
-</article>{trending_rail()}</section>
-<section aria-label="Latest news"><h2 class="section-title">Latest U.S. and world news</h2>
-<div class="grid">{''.join(card(a) for a in rest[:5])}</div>{ad_slot('in_feed')}
-<div class="grid">{''.join(card(a) for a in rest[5:])}</div></section>
-<section class="explain"><h2>How PulseWire Global works</h2>
-<p>PulseWire Global checks Google Trends every hour for the United States first, then Canada, Australia, Japan and China. When a story is verified from a named source, AI rewrites it in original words, links the source, and publishes it at times U.S. readers are active. We do not copy article text, invent quotes, or present file photos as photos of an event.</p>
-<p><a href="/editorial-policy/">Read our editorial policy</a> · <a href="/faq/">Frequently asked questions</a> · <a href="/e-paper/">Today's e-paper</a></p></section>
+{meta_line(lead)}
+</article>
+<div class="hero-stack" aria-label="More top stories"><h2 class="stack-title">Top stories</h2>{''.join(small_card(a) for a in rest[:4])}</div>
+{trending_rail()}
+</section>
+<section class="latest-band" aria-label="Latest headlines">
+<div class="section-head"><h2>Latest headlines</h2><a class="section-more" href="/category/top-stories/">All top stories <span aria-hidden="true">›</span></a></div>
+<div class="latest-grid">{''.join(list_item(a) for a in rest[4:10])}</div></section>
+{ad_slot('in_feed')}
+{section_block("USA", "/category/usa/", by_cat("USA"))}
+{section_block("Tech", "/category/tech/", by_cat("Tech"))}
+<section class="why-band" aria-label="Why it matters"><div class="section-head"><h2>Why it matters</h2></div>
+<div class="why-grid">{why_band}</div></section>
+{section_block("Business", "/category/business/", by_cat("Business"))}
+{section_block("Sports", "/category/sports/", by_cat("Sports"))}
+{section_block("Canada & World", "/country/global/", world)}
+<section class="explain"><div><h2>How PulseWire Global works</h2>
+<p>PulseWire Global checks Google Trends every hour for the United States first, then Canada, Australia, Japan and China. When a story is verified from a named source, AI rewrites it in original words, links the source, and publishes it at times U.S. readers are active. We do not copy article text, invent quotes, or present file photos as photos of an event.</p></div>
+<div class="explain-links"><a href="/editorial-policy/">Editorial policy</a><a href="/faq/">Frequently asked questions</a><a href="/e-paper/">Today's e-paper</a><a href="/rss.xml">RSS feed</a></div></section>
 </main>"""
     page("/", f"{SITE} — U.S. News, World News, Tech, Business and Sports Updated Hourly",
          "PulseWire Global brings hourly U.S. news plus Canada, Australia, Japan and China coverage: politics, tech, business, sports, local news and weather, rewritten in original words with named sources.",
@@ -266,7 +322,7 @@ def build():
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> › <span>{esc(a['country'])}</span></nav>
 <p class="kicker">{esc(a['category'])} · {esc(a['country'])} news</p>
 <h1>{esc(a['title'])}</h1><p class="dek">{esc(a['dek'])}</p>
-<p class="byline">By {esc(SITE)} Newsroom · <time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time></p>
+<div class="byline-row"><span class="byline-avatar" aria-hidden="true">PW</span><p class="byline">By <strong>{esc(SITE)} Newsroom</strong><br><time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time> · {esc(rel_time(a))}</p></div>
 <div class="story-tools"><button type="button" id="listen-btn">Listen to this story</button>
 <button type="button" id="bookmark-btn" data-slug="{esc(a['slug'])}" data-title="{esc(a['title'])}">Save story</button>
 <button type="button" id="share-btn">Share</button></div>
@@ -277,7 +333,7 @@ def build():
 <section class="why"><h2>Why it matters</h2><p>{esc(a['why'])}</p></section>
 <p class="source">Source: <a href="{esc(a['source_url'])}" rel="noopener">{esc(a['source_name'])}</a>. This story was AI-written from the named source and rewritten in original words. Read the original reporting at the source link.</p>
 <ul class="tags">{tags}</ul>
-</article><section aria-label="Related stories"><h2 class="section-title">Related stories</h2>
+</article><section aria-label="Related stories"><div class="section-head related-head"><h2>Related stories</h2></div>
 <div class="grid">{''.join(card(x) for x in related)}</div></section></main>"""
         page(art_url(a), f"{a['title']} | {SITE}", a["dek"], body, image=img_url(a), typ="article",
              keywords=a.get("keywords",""), active=a["category"],
@@ -285,9 +341,17 @@ def build():
 
     # category + country pages
     def listing(path, title, desc, items, active="", seo_title=None):
-        cards = "".join(card(a) for a in items) if items else "<p>No stories in this section yet. New verified stories are added hourly — check the <a href='/'>homepage</a> for the latest.</p>"
-        body = f"""<main id="main" class="wrap"><h1>{esc(title)}</h1><p class="dek">{esc(desc)}</p>
-{ad_slot('leaderboard')}<div class="grid">{cards}</div>{trending_rail()}</main>"""
+        if items:
+            lead_l, rest_l = items[0], items[1:]
+            lw2,lh2 = dims(lead_l)
+            content = f"""<article class="listing-lead"><figure><a href="{art_url(lead_l)}"><img src="{img_url(lead_l)}" alt="{esc(lead_l['alt'])}" width="{lw2}" height="{lh2}" fetchpriority="high"></a>
+<figcaption>{esc(lead_l['caption'])}</figcaption></figure><div><p class="kicker">{esc(lead_l['category'])} · {esc(lead_l['country'])}</p>
+<h2><a href="{art_url(lead_l)}">{esc(lead_l['title'])}</a></h2><p class="dek">{esc(lead_l['dek'])}</p>{meta_line(lead_l)}</div></article>
+<div class="listing-grid"><div class="grid grid-2">{''.join(card(a) for a in rest_l)}</div>{trending_rail()}</div>"""
+        else:
+            content = "<p class='empty-note'>No stories in this section yet. New verified stories are added hourly — check the <a href='/'>homepage</a> for the latest.</p>"
+        body = f"""<main id="main" class="wrap"><div class="section-hero"><p class="kicker">PulseWire Global</p><h1>{esc(title)}</h1><p class="dek">{esc(desc)}</p></div>
+{ad_slot('leaderboard')}{content}</main>"""
         page(path, seo_title or f"{title} | {SITE}", desc, body, active=active,
              extra_ld=[breadcrumb([("Home","/"),(title,path)])])
     for c in CATEGORIES:
@@ -417,61 +481,268 @@ STATIC_PAGES=[
 ]
 
 CSS="""
-:root{--navy:#0a1f44;--navy2:#122c5c;--red:#c8102e;--ink:#14181f;--muted:#5b6472;--line:#dfe3ea;--bg:#fff;--soft:#f4f6fa;--card:#fff}
-[data-theme=dark]{--ink:#eef1f6;--muted:#a7b0bf;--line:#2a3446;--bg:#0c1220;--soft:#131c2e;--card:#111a2c}
-*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}body{margin:0;overflow-x:clip;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
-a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 16px}.sr{position:absolute;left:-9999px}.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--navy);color:#fff;padding:8px;z-index:9}
-.topbar{background:var(--navy);color:#dbe4f5;font-size:.85rem}.topbar-in{display:flex;gap:14px;align-items:center;min-height:44px;flex-wrap:wrap}
-.topbar a{color:#dbe4f5;text-decoration:none;padding:10px 4px}.countries{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-#theme-btn{min-height:44px;background:transparent;border:1px solid #47608f;color:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
-.masthead{border-bottom:3px solid var(--red);padding:18px 0 12px}.masthead .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brand-mark{background:var(--navy);color:#fff;font-weight:800;border-radius:10px;padding:10px 12px;letter-spacing:.5px}
-.brand-name{font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:800;color:var(--navy)}[data-theme=dark] .brand-name{color:#fff}
-.brand-name em{color:var(--red);font-style:normal}.tagline{color:var(--muted);margin:0;flex:1;min-width:200px}
-.search{display:flex;gap:8px}.search input{min-height:44px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-width:0}
-.search button,.story-tools button,#newsletter button,.epaper button{min-height:44px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer}
-.mainnav{background:var(--navy);position:sticky;top:0;z-index:5}.nav-in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-.mainnav a{color:#fff;text-decoration:none;padding:12px 10px;white-space:nowrap;font-weight:600;min-height:44px;display:flex;align-items:center}
-.mainnav a.active{background:var(--red)}
-.ticker{background:var(--soft);border-bottom:1px solid var(--line);overflow:hidden}.ticker-in{display:flex;gap:12px;align-items:center;min-height:44px}
-.ticker strong{color:var(--red);text-transform:uppercase;font-size:.8rem;letter-spacing:.08em}.ticker-track{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ticker-track a{text-decoration:none}.ticker-track a:hover{text-decoration:underline}
-.ad{margin:16px 0;text-align:center;overflow:hidden}.ad iframe{max-width:100%}.ad-wide{display:none}@media(min-width:780px){.ad-wide{display:block}}.ad-label{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+:root{--navy:#0a1f44;--navy2:#122c5c;--red:#c8102e;--red-dark:#a30d26;--ink:#14181f;--muted:#5b6472;--line:#dfe3ea;--bg:#fff;--soft:#f4f6fa;--card:#fff;--gold:#c9a227;--shadow:0 2px 10px rgba(10,31,68,.08)}
+[data-theme=dark]{--ink:#eef1f6;--muted:#a7b0bf;--line:#2a3446;--bg:#0c1220;--soft:#131c2e;--card:#111a2c;--shadow:0 2px 10px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;overflow-x:clip;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.sr{position:absolute;left:-9999px}.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:var(--navy);color:#fff;padding:8px;z-index:99}
+img{max-width:100%}
+/* top bar */
+.topbar{background:var(--navy);color:#dbe4f5;font-size:.82rem}
+.topbar-in{display:flex;gap:16px;align-items:center;min-height:42px;flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
+.topbar-date{font-weight:600;color:#fff;white-space:nowrap}
+.topbar-live{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#ff3b57;display:inline-block;flex:none;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,59,87,.55)}70%{box-shadow:0 0 0 7px rgba(255,59,87,0)}100%{box-shadow:0 0 0 0 rgba(255,59,87,0)}}
+.countries{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap;align-items:center}
+.editions-label{text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;color:#93a7cc;margin-right:4px}
+.topbar a{color:#dbe4f5;text-decoration:none;padding:8px 7px;border-radius:6px}
+.topbar a:hover{background:rgba(255,255,255,.12);color:#fff}
+#theme-btn{min-height:38px;background:transparent;border:1px solid #47608f;color:#fff;border-radius:999px;padding:5px 14px;cursor:pointer;font-weight:600}
+#theme-btn:hover{background:rgba(255,255,255,.12)}
+/* masthead */
+.masthead{border-bottom:1px solid var(--line);padding:20px 0 16px;background:var(--bg)}
+.masthead-in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.masthead-note{color:var(--muted);font-size:.85rem;line-height:1.45;margin:0;border-left:3px solid var(--red);padding-left:10px}
+.masthead-center{text-align:center}
+.brand{display:inline-flex;align-items:center;gap:13px;text-decoration:none}
+.brand-mark{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;font-weight:800;border-radius:10px;padding:11px 13px;letter-spacing:.5px;font-size:1.05rem;box-shadow:var(--shadow)}
+.brand-name{font-family:Georgia,"Times New Roman",serif;font-size:2.6rem;font-weight:800;color:var(--navy);letter-spacing:-.5px;line-height:1}
+[data-theme=dark] .brand-name{color:#fff}
+.brand-name em{color:var(--red);font-style:normal}
+.tagline{color:var(--muted);margin:7px 0 0;font-size:.95rem}
+.masthead-right{display:flex;flex-direction:column;align-items:flex-end;gap:9px}
+.search{display:flex;gap:0}
+.search input{min-height:44px;padding:10px 14px;border:1px solid var(--line);border-right:0;border-radius:999px 0 0 999px;background:var(--card);color:var(--ink);min-width:0;width:180px;font-size:.95rem}
+.search input:focus{outline:2px solid var(--red);outline-offset:-1px}
+.search button{min-height:44px;background:var(--red);color:#fff;border:0;border-radius:0 999px 999px 0;padding:10px 18px;font-weight:700;cursor:pointer}
+.search button:hover{background:var(--red-dark)}
+.epaper-link{font-size:.88rem;font-weight:700;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold);padding-bottom:2px}
+[data-theme=dark] .epaper-link{color:#fff}
+/* nav */
+.mainnav{background:var(--navy);position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(10,31,68,.25)}
+.nav-in{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav-in::-webkit-scrollbar{display:none}
+.mainnav a{color:#e8eefb;text-decoration:none;padding:13px 12px;white-space:nowrap;font-weight:700;font-size:.9rem;text-transform:uppercase;letter-spacing:.04em;min-height:48px;display:flex;align-items:center;border-bottom:3px solid transparent}
+.mainnav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.mainnav a.active{background:var(--red);color:#fff;border-bottom-color:var(--gold)}
+/* ticker */
+.ticker{background:var(--soft);border-bottom:1px solid var(--line);overflow:hidden}
+.ticker-in{display:flex;gap:14px;align-items:center;min-height:46px}
+.ticker-label{background:var(--red);color:#fff;text-transform:uppercase;font-size:.75rem;letter-spacing:.1em;padding:5px 12px;border-radius:4px;flex:none}
+.ticker-viewport{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.ticker-track{display:inline-flex;gap:18px;white-space:nowrap;animation:ticker 55s linear infinite;padding:6px 0}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-track{animation:none}.live-dot{animation:none}}
+.ticker-track a{text-decoration:none;font-weight:600;font-size:.92rem}
+.ticker-track a:hover{color:var(--red);text-decoration:underline}
+.ticker-dot{color:var(--red);font-size:.55rem;align-self:center}
+/* ads */
+.ad{margin:18px 0;text-align:center;overflow:hidden}
+.ad iframe{max-width:100%}
+.ad-wide{display:none}@media(min-width:780px){.ad-wide{display:block}}
+.ad-label{display:block;font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 .house-ad{display:block;border:1px dashed var(--line);border-radius:12px;padding:18px;text-decoration:none;background:var(--soft)}
-.house-ad strong{display:block;font-family:Georgia,serif;font-size:1.2rem;color:var(--navy)}[data-theme=dark] .house-ad strong{color:#fff}
+.house-ad strong{display:block;font-family:Georgia,serif;font-size:1.2rem;color:var(--navy)}
+[data-theme=dark] .house-ad strong{color:#fff}
 .house-ad span{color:var(--muted)}
-.hero-grid{display:grid;grid-template-columns:2fr 1fr;gap:24px;margin-top:20px}
-.kicker{color:var(--red);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.08em;margin:0 0 6px}.kicker a{text-decoration:none}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:2.4rem;line-height:1.12;margin:.2em 0}h1 a,h2 a,h3 a{text-decoration:none}h1 a:hover,h3 a:hover{text-decoration:underline}
-.dek{font-size:1.12rem;color:var(--muted)}figure{margin:14px 0}figure img,.lead img,.ep-lead img{width:100%;height:auto;border-radius:14px;display:block}
-figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}.meta,.byline{color:var(--muted);font-size:.9rem}
-.rail{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:16px;height:fit-content}
-.rail h2,.newsplan h2{font-family:Georgia,serif;margin-top:0}.rail-note{color:var(--muted);font-size:.88rem}
-.trends{padding-left:20px}.trends li{margin:10px 0}.trend-term{display:block;font-weight:700}.trend-meta{color:var(--muted);font-size:.88rem}
-.section-title{font-family:Georgia,serif;border-bottom:3px solid var(--red);padding-bottom:6px;margin:28px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-.card-img img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:14px}.card h3{font-family:Georgia,serif;margin:.3em 0;line-height:1.25}
-.card p{color:var(--muted)}
-.explain{background:var(--soft);border-radius:14px;padding:20px;margin:28px 0}
-.article-wrap{max-width:860px}.story h1{font-size:2.5rem}.story-body p{font-size:1.08rem}
-.keypoints,.why{background:var(--soft);border-left:4px solid var(--red);border-radius:10px;padding:14px 18px;margin:18px 0}
-.story-tools{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.story-tools button{background:var(--navy)}
-.source{background:var(--soft);padding:14px;border-radius:10px}.tags{list-style:none;display:flex;gap:8px;flex-wrap:wrap;padding:0}
-.tags a{border:1px solid var(--line);border-radius:999px;padding:8px 12px;text-decoration:none;display:inline-block}
-.crumbs{color:var(--muted);margin-top:16px}.narrow{max-width:820px}.narrow h1{margin-top:24px}
-.epaper h1{text-align:center;border-bottom:4px double var(--ink);padding-bottom:10px}.ep-date{text-align:center;color:var(--muted);margin-top:20px}
-.ep-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.ep-item{border-top:2px solid var(--ink);padding-top:8px}
-.site-footer{background:var(--navy);color:#dbe4f5;margin-top:40px;padding:28px 0 16px}.site-footer a{color:#fff}
-.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:22px}.foot-brand{font-family:Georgia,serif;font-size:1.4rem;color:#fff;font-weight:800}
-.site-footer ul{list-style:none;padding:0}.site-footer li{margin:6px 0}
-#newsletter{display:flex;gap:8px;flex-wrap:wrap}#newsletter input{min-height:44px;border-radius:8px;border:1px solid #47608f;padding:10px;flex:1;min-width:180px}
-.foot-base{border-top:1px solid #2a4470;margin-top:18px;padding-top:12px;font-size:.88rem}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.grid{grid-template-columns:1fr}.ep-grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr}
-h1{font-size:1.85rem}.story h1{font-size:1.9rem}.brand-name{font-size:1.55rem}.search{width:100%}.search input{flex:1}
-.topbar-note{display:none}.card-img img{height:210px}}
-@media print{.topbar,.mainnav,.ticker,.ad,.site-footer,.story-tools{display:none}}
+/* type */
+.kicker{color:var(--red);font-weight:800;text-transform:uppercase;font-size:.74rem;letter-spacing:.09em;margin:0 0 6px}
+.kicker a{text-decoration:none}.kicker a:hover{text-decoration:underline}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:2.5rem;line-height:1.1;margin:.15em 0;letter-spacing:-.3px}
+h1 a,h2 a,h3 a{text-decoration:none}
+h1 a:hover,h2 a:hover,h3 a:hover{color:var(--red)}
+.dek{font-size:1.13rem;color:var(--muted);line-height:1.5}
+figure{margin:14px 0}figure img,.lead img,.ep-lead img{width:100%;height:auto;border-radius:12px;display:block}
+figcaption{font-size:.83rem;color:var(--muted);margin-top:7px;line-height:1.45}
+.meta,.byline{color:var(--muted);font-size:.86rem;margin:8px 0 0}
+.meta-time{color:var(--red);font-weight:700}
+/* hero */
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr) minmax(0,3fr);gap:26px;margin-top:24px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.lead-kicker{display:flex;align-items:center;gap:8px}
+.lead h1{font-size:2.55rem}
+.lead figure img{aspect-ratio:16/9;object-fit:cover}
+.hero-stack{display:flex;flex-direction:column}
+.stack-title{font-family:Georgia,serif;font-size:1.15rem;margin:0 0 4px;padding-bottom:8px;border-bottom:3px solid var(--navy)}
+[data-theme=dark] .stack-title{border-bottom-color:#fff}
+.small-card{display:grid;grid-template-columns:96px 1fr;gap:13px;padding:14px 0;border-bottom:1px solid var(--line)}
+.small-card:last-child{border-bottom:0}
+.small-thumb img{width:96px;height:72px;object-fit:cover;border-radius:8px;display:block}
+.small-card h3{font-family:Georgia,serif;font-size:1.02rem;line-height:1.28;margin:2px 0 4px}
+.small-card .meta{font-size:.8rem}
+/* rail */
+.rail{height:fit-content;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px}
+.rail-head h2{font-family:Georgia,serif;font-size:1.25rem;margin:0;padding-bottom:9px;border-bottom:3px solid var(--red)}
+.rail-note{color:var(--muted);font-size:.84rem;line-height:1.5}
+.trends{list-style:none;padding:0;margin:6px 0}
+.trends li{display:flex;gap:13px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}
+.trends li:last-child{border-bottom:0}
+.trend-num{font-family:Georgia,serif;font-size:1.7rem;font-weight:800;color:var(--red);line-height:1;min-width:30px;text-align:center}
+.trend-body{display:flex;flex-direction:column}
+.trend-term{font-weight:700;line-height:1.3}
+.trend-meta{color:var(--muted);font-size:.83rem}
+.newsplan{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.newsplan h2{font-family:Georgia,serif;font-size:1.1rem;margin:0 0 8px}
+.newsplan ul{margin:0;padding-left:18px;color:var(--muted);font-size:.9rem;line-height:1.6}
+.newsplan a{color:var(--red);font-weight:700;text-decoration:none}
+/* sections */
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:3px solid var(--navy);margin:30px 0 18px;padding-bottom:8px}
+[data-theme=dark] .section-head{border-bottom-color:#fff}
+.section-head h2{font-family:Georgia,serif;font-size:1.65rem;margin:0;position:relative}
+.section-head h2::before{content:"";position:absolute;left:0;bottom:-11px;width:64px;height:3px;background:var(--red)}
+.section-more{color:var(--red);font-weight:700;text-decoration:none;white-space:nowrap;font-size:.92rem}
+.section-more:hover{text-decoration:underline}
+.section-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px}
+.section-list{display:flex;flex-direction:column}
+.list-item{padding:13px 0;border-bottom:1px solid var(--line)}
+.list-item:first-child{padding-top:2px}
+.list-item:last-child{border-bottom:0}
+.list-item h3{font-family:Georgia,serif;font-size:1.13rem;line-height:1.3;margin:3px 0 4px}
+.latest-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid-2{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-img{position:relative;display:block}
+.card-img img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card-badge{position:absolute;left:10px;bottom:10px;background:var(--red);color:#fff;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;padding:4px 9px;border-radius:4px}
+.card-body{padding:15px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card h3{font-family:Georgia,serif;font-size:1.22rem;margin:.25em 0;line-height:1.28}
+.card-dek{color:var(--muted);font-size:.94rem;line-height:1.5;margin:4px 0 8px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+/* why band */
+.why-band{background:var(--navy);border-radius:16px;padding:6px 24px 24px;margin-top:34px;color:#e8eefb}
+.why-band .section-head{border-bottom-color:rgba(255,255,255,.35)}
+.why-band .section-head h2{color:#fff}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{border-top:3px solid var(--gold);padding-top:13px}
+.why-card h3{font-family:Georgia,serif;font-size:1.15rem;line-height:1.3;margin:4px 0 8px;color:#fff}
+.why-card h3 a:hover{color:#ffd9de}
+.why-card p:last-child{color:#c3d0e8;font-size:.94rem;line-height:1.6;margin:0}
+/* explain */
+.explain{display:grid;grid-template-columns:2fr 1fr;gap:26px;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:24px;margin:34px 0 6px}
+.explain h2{font-family:Georgia,serif;margin:0 0 9px;font-size:1.4rem}
+.explain p{color:var(--muted);line-height:1.65;margin:0}
+.explain-links{display:flex;flex-direction:column;gap:10px;justify-content:center}
+.explain-links a{font-weight:700;color:var(--navy);text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:11px 15px}
+[data-theme=dark] .explain-links a{color:#fff}
+.explain-links a:hover{border-color:var(--red);color:var(--red)}
+/* listing */
+.section-hero{background:linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:28px 30px;margin-top:22px}
+.section-hero h1{color:#fff;font-size:2.3rem;margin:2px 0 6px}
+.section-hero .dek{color:#c3d0e8;margin:0;max-width:760px}
+.section-hero .kicker{color:#ffb3bc}
+.listing-lead{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:26px;align-items:center;margin:24px 0;padding-bottom:24px;border-bottom:1px solid var(--line)}
+.listing-lead figure{margin:0}
+.listing-lead figure img{aspect-ratio:16/9;object-fit:cover}
+.listing-lead h2{font-family:Georgia,serif;font-size:1.9rem;line-height:1.18;margin:4px 0 8px}
+.listing-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:26px;align-items:start}
+.empty-note{background:var(--soft);border-radius:12px;padding:20px;margin:22px 0}
+/* article */
+.article-wrap{max-width:820px}
+.story{margin-top:8px}
+.story h1{font-size:2.6rem}
+.crumbs{color:var(--muted);margin:20px 0 14px;font-size:.9rem}
+.crumbs a{text-decoration:none;font-weight:600}
+.crumbs a:hover{color:var(--red)}
+.byline-row{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:13px 0;margin:16px 0}
+.byline-avatar{background:var(--navy);color:#fff;font-weight:800;border-radius:50%;width:44px;height:44px;display:flex;align-items:center;justify-content:center;flex:none}
+.byline{margin:0;line-height:1.45}
+.story-tools{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}
+.story-tools button{min-height:44px;background:var(--card);color:var(--navy);border:1.5px solid var(--navy);border-radius:999px;padding:9px 18px;font-weight:700;cursor:pointer}
+[data-theme=dark] .story-tools button{color:#fff;border-color:#47608f}
+.story-tools button:hover{background:var(--navy);color:#fff}
+.story figure img{aspect-ratio:16/9;object-fit:cover}
+.story-body p{font-size:1.1rem;line-height:1.75;margin:0 0 18px}
+.story-body>p:first-of-type::first-letter{font-family:Georgia,serif;font-size:3.1em;font-weight:800;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--navy)}
+[data-theme=dark] .story-body>p:first-of-type::first-letter{color:#fff}
+.keypoints{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:12px;padding:16px 20px;margin:20px 0}
+.keypoints h2{font-family:Georgia,serif;margin:0 0 9px;font-size:1.2rem}
+.keypoints ul{margin:0;padding-left:19px;line-height:1.65}
+.why{background:var(--soft);border-left:4px solid var(--gold);border-radius:10px;padding:15px 19px;margin:20px 0}
+.why h2{font-family:Georgia,serif;margin:0 0 7px;font-size:1.2rem}
+.why p{margin:0;line-height:1.65}
+.source{background:var(--soft);border:1px solid var(--line);padding:15px 18px;border-radius:10px;line-height:1.6}
+.source a{color:var(--red);font-weight:700}
+.tags{list-style:none;display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:18px 0}
+.tags a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;display:inline-block;font-size:.9rem;font-weight:600}
+.tags a:hover{border-color:var(--red);color:var(--red)}
+.related-head{margin-top:34px}
+/* static / epaper */
+.narrow{max-width:820px}
+.narrow h1{margin-top:26px}
+.narrow p{line-height:1.7}
+.epaper h1{text-align:center;border-bottom:4px double var(--ink);padding-bottom:12px}
+.ep-date{text-align:center;color:var(--muted);margin-top:22px;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.ep-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+.ep-item{border-top:2px solid var(--ink);padding-top:9px}
+.ep-item h3{font-family:Georgia,serif;line-height:1.3}
+.epaper button{min-height:44px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer}
+/* footer */
+.site-footer{background:var(--navy);color:#dbe4f5;margin-top:46px;padding:36px 0 18px}
+.site-footer a{color:#fff;text-decoration:none}
+.site-footer a:hover{text-decoration:underline}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:26px}
+.foot-brand{font-family:Georgia,serif;font-size:1.55rem;color:#fff;font-weight:800;margin:0 0 9px}
+.foot-brand em{color:#ff5c72;font-style:normal}
+.site-footer h2{font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;color:#93a7cc;margin:4px 0 13px}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin:8px 0;font-size:.95rem}
+#newsletter{display:flex;gap:8px;flex-wrap:wrap}
+#newsletter input{min-height:44px;border-radius:8px;border:1px solid #47608f;padding:10px 13px;flex:1;min-width:170px;background:rgba(255,255,255,.06);color:#fff}
+#newsletter input::placeholder{color:#93a7cc}
+#newsletter button{min-height:44px;background:var(--red);color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer}
+.foot-editions{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid #2a4470;margin-top:26px;padding-top:16px;font-size:.92rem}
+.foot-editions span{color:#93a7cc;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;align-self:center}
+.foot-base{border-top:1px solid #2a4470;margin-top:16px;padding-top:13px;font-size:.87rem;color:#aebedd}
+/* responsive */
+@media(max-width:1020px){
+.hero-grid{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.hero-grid .rail{grid-column:1/-1}
+.grid{grid-template-columns:1fr 1fr}
+.why-grid{grid-template-columns:1fr}
+.listing-grid{grid-template-columns:1fr}
+.masthead-in{grid-template-columns:1fr;text-align:center}
+.masthead-left{display:none}
+.masthead-right{align-items:center}
+}
+@media(max-width:720px){
+.section-grid{grid-template-columns:1fr}
+.latest-grid{grid-template-columns:1fr}
+.listing-lead{grid-template-columns:1fr}
+.explain{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr 1fr}
+.grid-2{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+.wrap{padding:0 14px}
+.grid{grid-template-columns:1fr}
+.ep-grid{grid-template-columns:1fr}
+.foot-grid{grid-template-columns:1fr}
+.hero-grid{grid-template-columns:1fr;gap:18px}
+h1{font-size:1.95rem}
+.lead h1{font-size:2rem}
+.story h1{font-size:1.95rem}
+.brand-name{font-size:1.9rem}
+.brand-mark{padding:8px 10px}
+.masthead{padding:16px 0 13px}
+.search{width:100%}
+.search input{flex:1;width:auto}
+.masthead-right{width:100%}
+.topbar-date{display:none}
+.editions-label{display:none}
+.countries{margin-left:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.topbar-in{flex-wrap:nowrap;gap:8px}.topbar-live{font-size:.78rem}#theme-btn{flex:none}
+.section-hero{padding:22px 20px}
+.section-hero h1{font-size:1.85rem}
+.listing-lead h2{font-size:1.5rem}
+.why-band{padding:2px 18px 20px}
+.small-card{grid-template-columns:84px 1fr}
+.small-thumb img{width:84px;height:64px}
+}
+@media print{.topbar,.mainnav,.ticker,.ad,.site-footer,.story-tools,.masthead-right{display:none}}
 """
 
 JS="""
