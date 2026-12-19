@@ -1,58 +1,348 @@
 {
-  "updated": "2026-12-18T15:27:03-05:00",
+  "updated": "2026-12-18T19:15:49-05:00",
   "trending": [
     {
-      "term": "west brom vs sheffield united",
+      "term": "pat mcafee",
+      "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "bill zonnon",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "rockets vs grizzlies",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "bayern munich",
+      "term": "pingree",
       "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "you can see everything where to watch",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "jazz vs celtics",
+      "geo": "USA",
+      "bucket": "10000+"
+    },
+    {
+      "term": "carambolage",
+      "geo": "Canada",
+      "bucket": "200+"
+    },
+    {
+      "term": "asiana airlines",
+      "geo": "Canada",
+      "bucket": "100+"
+    },
+    {
+      "term": "college football",
+      "geo": "Canada",
+      "bucket": "200+"
+    },
+    {
+      "term": "doomsday cast",
+      "geo": "Canada",
       "bucket": "2000+"
-    },
-    {
-      "term": "uc football",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "keelon russell",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "alabama score",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "fau basketball",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "astartes 2",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "thomas castellanos",
-      "geo": "Canada",
-      "bucket": "200+"
-    },
-    {
-      "term": "world juniors",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "lecce – inter",
-      "geo": "Canada",
-      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
+      "title": "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More",
+      "dek": "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:47-05:00",
+      "source_name": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0FVZ0V6aHZhOC1XaC1UZ3IzMXZyaHpDT2xpR20yVlVUYVFxQ3RoejVSa0FkWDlobkV6TkdnbVM2OEoxM0NmcE9NeERHd3VJYmsyRjJSZDJGVS1DbzB0MllpcXNvWlNlajM4Z2JDdWxyTzhoWWZpREZMcDV3dE56Mll1THd0czhxb1czMHVsaS1rcjJ3c2RLOG9jZWFBZm5WRUJDUTYzX2lPQnJINHNHNmlQVUY5NHBIbHV2M3p4ODYwQlFNVXc?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by U.S. News & World Report so readers can verify every detail.",
+      "body": [
+        "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report",
+        "The report comes from U.S. News & World Report. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "american-airlines-only-us-carrier-to-rank-in-top-10-worldwide-for-2026",
+      "title": "American Airlines only US carrier to rank in top 10 worldwide for 2026",
+      "dek": "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "USA",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:47-05:00",
+      "source_name": "KX News",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGZCZ0xLaVd5bjdONU5lWlpMWEQ3UDZacGdhYnJxQmhCXzFZbmowUklZYnhMcFRQaDExZGY1M3ZrVlluMDliS2NMT1NZWEV1OUFkUUFiN2NCOTVRZmxMbjBiRTVNY215LTFfcEdHSEg3ZGZZcTAxRk1qbm4xdXcxZzdWeVNWdnpERmhMQ3BSYXRDQ0laWHFxWFNzSG1tTnlzc1hkbkZHRWdxX2xuOFQwaS1n0gG3AUFVX3lxTE9WZ21HY1VsQ1hJLUJ3aFh1R1NoSHF2bWQyNVhxSmtEUkFZekZLZlBVWFJkMHNIVUZJSFJyQi04RUxIcE1aRzNxbERfNVhfWmlJdDdPUDEzSFVPWFlaRUloU3ZuSVhoUUc3WGM3dHFJNlBlZkpESzVlYkh1bENyT2FKWFVFRkxDeHN0eFkzN0lLMGVtT0luQVVLdVBfeXhoY0dIR00tWHFDeW5VN2JRT1RZNExPNUEtSQ?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA, breaking news, USA news, USA news",
+      "key_points": [
+        "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by KX News so readers can verify every detail.",
+      "body": [
+        "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News",
+        "The report comes from KX News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "4-states-sue-anthropic-openai-and-others-seeking-to-halt-high-risk-ai-models-over-safety",
+      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
+      "dek": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:48-05:00",
+      "source_name": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by CBS News so readers can verify every detail.",
+      "body": [
+        "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News",
+        "The report comes from CBS News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ags-demand-xai-do-more-to-stop-grok-deepfakes",
+      "title": "AGs Demand XAI Do More To Stop Grok Deepfakes",
+      "dek": "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Tech",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:48-05:00",
+      "source_name": "Legal 500",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUE5T0xBOWpPdWhvYWFVTmVqMWRzWUFlZlptSVNvRjBXb1lZYkNRV1VXNmt5cjl5VDczYy03ZG5hb1RIQkZNT3dKellTZjFURmNBalFMVlJpUWRnR2NuMWIzMzlndk8xSi03OEpSZWNJeW9ybmhlVEk3ZDNvYXBOb3M0SWl2emZyMzBURVk3MW5NTzlxVmhoblVZTGpQaUpydXJ6dDBzVVRaanZZ?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA, Tech, breaking news, USA news, Tech news",
+      "key_points": [
+        "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Legal 500 so readers can verify every detail.",
+      "body": [
+        "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500",
+        "The report comes from Legal 500. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "the-stock-market-is-not-the-economy-or-is-it",
+      "title": "The stock market is not the economy. Or is it?",
+      "dek": "The stock market is not the economy. Or is it? Marketplace.org",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:48-05:00",
+      "source_name": "Marketplace.org",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "The stock market is not the economy. Or is it? Marketplace.org"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Marketplace.org so readers can verify every detail.",
+      "body": [
+        "The stock market is not the economy. Or is it? Marketplace.org",
+        "The report comes from Marketplace.org. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "new-data-shows-massachusetts-labor-force-growing-these-are-the-big-jobs",
+      "title": "New data shows Massachusetts' labor force growing. These are the big jobs",
+      "dek": "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Business",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:48-05:00",
+      "source_name": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUN4Y1dENW1DRjNLY09jX0FwZlJxcUdPNS1zNzBNaG5aQ2JBUjU4WHlOcDdxVmpINHFoXy1QVnkzbFR0UnFtV0xTbkdLN1haak1VSXU4R1lBazZUc3NpZDNDbDI4YWtOUENyQkd6RXlzeDZISUFWYWpGRER1em83ZlF1UjZlWnV4ZXJ6Mk5TeWNCcERUMzFtZ1pR?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA, Business, breaking news, USA news, Business news",
+      "key_points": [
+        "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Yahoo Finance so readers can verify every detail.",
+      "body": [
+        "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance",
+        "The report comes from Yahoo Finance. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "polymarket-promo-code-rad25-get-25-bonus-for-nba-college-football-playoff-predictions-dec-",
+      "title": "Polymarket Promo Code RAD25: Get $25 Bonus for NBA, College Football Playoff Predictions (Dec. 18)",
+      "dek": "Polymarket Promo Code RAD25: Get $25 Bonus for NBA, College Football Playoff Predictions (Dec. 18) Crossing Broad",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:49-05:00",
+      "source_name": "Crossing Broad",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZV9sRkNxcVBEOGtCaEx5MnlHNjhpcXlWNXBvWm54bUctbVB4QTAySFNjTTcyLXdZVUNYMXhaOVVpWGl4RWhJYjRvX0Zmblg2eGJKbExhTjdvZThEWHl4NUhyZ3h5dkYtYTFockp2eU1GMmJKLWdDaEFtWTJEYkEzeGN2ZTJOZzVsUHFXaUgxWTl3Um95ODltdlVfLUFlSUtsR293SDBWN3BTYXVQSkFuMmotYTF3Rm14SXhiVVVROGJnQmNhb3psclZXbENCZTg3cGc3c1ViQQ?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "Polymarket Promo Code RAD25: Get $25 Bonus for NBA, College Football Playoff Predictions (Dec. 18) Crossing Broad"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Crossing Broad so readers can verify every detail.",
+      "body": [
+        "Polymarket Promo Code RAD25: Get $25 Bonus for NBA, College Football Playoff Predictions (Dec. 18) Crossing Broad",
+        "The report comes from Crossing Broad. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "the-world-s-50-most-valuable-sports-teams-2026-nfl-dominates-while-mlb-and-soccer-sag",
+      "title": "The World’s 50 Most Valuable Sports Teams 2026: NFL Dominates While MLB And Soccer Sag",
+      "dek": "The World’s 50 Most Valuable Sports Teams 2026: NFL Dominates While MLB And Soccer Sag Forbes",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "USA",
+        "Sports",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:49-05:00",
+      "source_name": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS0lDejlKbVVNMlJnTlBXOWVBWFdOQUZwU1VRT3RnUmhCRHptd2IwaFhDRGF5TmpHWWNwdTIwTWNRNHMyNzNhWEMzSzc4VFVGRUpfblRzMTdGUnJoNFZJdms5czc4dWVXSDBMSDhZQUFwZlhuYXYyLVFvRmR0Q09HUnpEUjRueTk1QnVhclN1VDNOaV9NRHB3eGVlcWtObjZILWlNTEpuSFJkSlhteEpQZjVWeURoMXVFWUZ6STF2SmhZS1R6YjdFZkRWNG1QVldqSlp3?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA, Sports, breaking news, USA news, Sports news",
+      "key_points": [
+        "The World’s 50 Most Valuable Sports Teams 2026: NFL Dominates While MLB And Soccer Sag Forbes"
+      ],
+      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Forbes so readers can verify every detail.",
+      "body": [
+        "The World’s 50 Most Valuable Sports Teams 2026: NFL Dominates While MLB And Soccer Sag Forbes",
+        "The report comes from Forbes. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "cbc-radio-canada-to-drop-online-gambling-ads-citing-public-trust",
+      "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
+      "dek": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust' CBC",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:49-05:00",
+      "source_name": "CBC",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcVRQMV8tamt0Zng2TXIwWFp6eEgyVkRKSGQ1WDV0TWlTbHFIYV9YN2hrWnFReDg2QlNPeTBKc1RCaU5Mc0hFWEE4VTJpQ3I4WllRSllSU2N0NUpzYmNpUWVvV0l6bFlqUk1YOG4zSUxpU2lzQkh3ejROSjZKQTYyRVhDNUhWMkJkNDAtUFZkQm9YNXdG?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "CBC/Radio-Canada to drop online gambling ads, citing 'public trust' CBC"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by CBC so readers can verify every detail.",
+      "body": [
+        "CBC/Radio-Canada to drop online gambling ads, citing 'public trust' CBC",
+        "The report comes from CBC. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ottawa-s-july-1-flooding-makes-canada-s-top-10-weather-events",
+      "title": "Ottawa's July 1 flooding makes Canada's top 10 weather events",
+      "dek": "Ottawa's July 1 flooding makes Canada's top 10 weather events CityNews Ottawa",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada",
+        "Canada",
+        "breaking news"
+      ],
+      "published": "2026-12-18T19:15:49-05:00",
+      "source_name": "CityNews Ottawa",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTTJQb1VZOEhzN05hRndIaVJiMndSMXpLV09WV2xnUEE1M1B3OEtkalRUdDNxSTZRY3hFeVNxaTRfQ0FPVWhJVnI0ajRhWk5MVGlYVGI3bjRWZ2tHb3FTZVBzcHpQYjMzUmRFTGl0ZGpIMjBuSWRQaS14QUxhVVhLNjFsY01wdFo3clBpcTEzcFNENEJmYkRwWFRNcHBqZWtadzdMTWtqRQ?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
+      "key_points": [
+        "Ottawa's July 1 flooding makes Canada's top 10 weather events CityNews Ottawa"
+      ],
+      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by CityNews Ottawa so readers can verify every detail.",
+      "body": [
+        "Ottawa's July 1 flooding makes Canada's top 10 weather events CityNews Ottawa",
+        "The report comes from CityNews Ottawa. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "the-friday-five-the-latest-child-care-and-early-learning-news",
       "title": "The Friday Five: The Latest Child Care and Early Learning News",
