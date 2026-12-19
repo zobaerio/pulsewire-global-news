@@ -82,6 +82,12 @@ def now_et():
 def make_article(title, dek, category, country, source_name, source_url, tags):
     img = IMG.get(category) or IMG.get(country, "capitol.jpg")
     title = title.split(" - ")[0].strip() if " - " in title else title
+    # Google News RSS descriptions often just repeat "Title Source"; a dek
+    # that duplicates the headline reads as a defect, so drop it and let
+    # the honest fallback summary below stand in.
+    if dek and (dek.lower().startswith(title.lower())
+                or title.lower() in dek.lower() and len(dek) < len(title) + 40):
+        dek = ""
     return {
         "slug": slugify(title), "title": title,
         "dek": dek[:300] or f"{title}. PulseWire is following this developing story from {source_name}.",
@@ -105,6 +111,19 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
 
 def main():
     data = json.load(open(DATA))
+    # GitHub's scheduled workflows are frequently delayed or dropped, so
+    # the workflow now attempts every 15 minutes; this guard keeps the
+    # publishing cadence hourly by skipping attempts that land within
+    # 50 minutes of the last update (manual runs always publish).
+    if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
+        try:
+            last = datetime.fromisoformat(data.get("updated", ""))
+            age_min = (datetime.now(ET_TZ) - last).total_seconds() / 60
+            if age_min < 50:
+                print(f"skip: last update {age_min:.0f} min ago (<50)")
+                return
+        except Exception:
+            pass
     existing = {a["slug"] for a in data["articles"]}
     titles = {a["title"].lower() for a in data["articles"]}
     added, trending = [], []
@@ -124,35 +143,48 @@ def main():
         trending.sort(key=lambda x: 0 if x["geo"] == "USA" else 1)
         data["trending"] = trending[:10]
 
-    # 2) Google News headlines per country/category (max 2 new per feed, 10 total)
+    # 2) Google News headlines per country/category (max 2 new per feed,
+    # 10 total). Two passes — one story per feed first, then a second —
+    # so the USA/Canada feeds cannot fill the cap before Australia,
+    # Japan and China are reached. Gambling/affiliate promo headlines
+    # (promo codes, betting apps, prediction markets) are not news and
+    # are filtered out; they reached the top story slot on 2026-12-18.
+    bad = ("|", "via ", "Link to", "full story", "comments section", "Market Minute")
+    bad_terms = ("promo code", "invite code", "bonus code", "betting",
+                 "sportsbook", "prediction market", "casino", "odds boost",
+                 "sign-up bonus", "signup bonus")
+    feed_items = []
     for country, category, q, hl, gl, ceid in NEWS_FEEDS:
-        if len(added) >= 10:
-            break
         url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:1d")
                + f"&hl={hl}&gl={gl}&ceid={ceid}")
         try:
-            items = parse_rss(fetch(url))
+            feed_items.append((country, category, parse_rss(fetch(url))))
         except Exception as e:
-            print("news", country, category, "failed", e); continue
-        n = 0
-        for it in items:
-            if n >= 2 or len(added) >= 10:
+            print("news", country, category, "failed", e)
+    for per_feed_cap in (1, 2):
+        for country, category, items in feed_items:
+            if len(added) >= 10:
                 break
-            title = it["title"].split(" - ")[0].strip()
-            bad = ("|", "via ", "Link to", "full story", "comments section", "Market Minute")
-            if (not title or len(title) > 115 or len(title) < 25
-                    or any(b in title for b in bad)
-                    or slugify(title) in existing or title.lower() in titles):
-                continue
-            source = it["source"] or "Google News"
-            dek = clean(it["desc"])
-            if len(dek) > 280:
-                dek = dek[:277].rsplit(" ", 1)[0] + "…"
-            art = make_article(title, dek, category, country, source, it["link"],
-                               [country, category, "breaking news"])
-            if art["slug"] in existing:
-                continue
-            added.append(art); existing.add(art["slug"]); titles.add(title.lower()); n += 1
+            n = sum(1 for a in added
+                    if a["country"] == country and a["category"] == category)
+            for it in items:
+                if n >= per_feed_cap or len(added) >= 10:
+                    break
+                title = it["title"].split(" - ")[0].strip()
+                if (not title or len(title) > 115 or len(title) < 25
+                        or any(b in title for b in bad)
+                        or any(b in title.lower() for b in bad_terms)
+                        or slugify(title) in existing or title.lower() in titles):
+                    continue
+                source = it["source"] or "Google News"
+                dek = clean(it["desc"])
+                if len(dek) > 280:
+                    dek = dek[:277].rsplit(" ", 1)[0] + "…"
+                art = make_article(title, dek, category, country, source, it["link"],
+                                   [country, category, "breaking news"])
+                if art["slug"] in existing:
+                    continue
+                added.append(art); existing.add(art["slug"]); titles.add(title.lower()); n += 1
 
     if added:
         data["articles"] = (added + data["articles"])[:140]
