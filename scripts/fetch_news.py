@@ -79,6 +79,46 @@ def parse_rss(raw):
 def now_et():
     return datetime.now(ET_TZ).replace(microsecond=0).isoformat()
 
+KNOWN_ENTITIES = ["Donald Trump","Trump","Joe Biden","Biden","Senate","Congress","Supreme Court",
+ "White House","Federal Reserve","Anthropic","OpenAI","xAI","Grok","Nvidia","Apple","Google",
+ "Microsoft","Amazon","Netflix","Meta","Tesla","Ford","Boeing","NFL","NBA","MLB","NHL","FIFA",
+ "World Cup","Ukraine","Russia","South Korea","North Korea","Iran","Israel","Gaza","Epstein","TSMC"]
+TOPIC_WORDS = [("artificial intelligence","AI"),("deepfake","deepfakes"),("semiconductor","semiconductors"),
+ ("chip","computer chips"),("recall","product recalls"),("snow","snow"),("storm","storms"),
+ ("hurricane","hurricanes"),("wildfire","wildfires"),("flood","flooding"),("earthquake","earthquakes"),
+ ("inflation","inflation"),("jobless","jobless claims"),("stock market","stock market"),
+ ("election","elections"),("lawsuit","lawsuits"),("court","courts"),("tariff","tariffs"),
+ ("climate","climate"),("football","football"),("soccer","soccer"),("cyber","cybersecurity"),
+ ("housing","housing"),("mortgage","mortgages"),("gasoline","gas prices"),("crypto","cryptocurrency")]
+def extract_tags(title, category, country):
+    found=[]
+    if "Google Trends" in title: found.append("Google Trends")
+    for e in KNOWN_ENTITIES:
+        if e=="Google" and "Google Trends" in found: continue
+        if re.search(r"\b"+re.escape(e)+r"\b", title) and e not in found:
+            if e=="Trump" and "Donald Trump" in found: continue
+            if e=="Biden" and "Joe Biden" in found: continue
+            found.append(e)
+    low=title.lower()
+    for kw,tag in TOPIC_WORDS:
+        if kw in low and tag not in found: found.append(tag)
+    tags=[]
+    for t in found[:4]+[category,country]:
+        if t.lower() not in [x.lower() for x in tags]: tags.append(t)
+    return tags[:6]
+def classify(title, feed_category):
+    """Strong topic signals override the feed bucket (country feeds would
+    otherwise file a tech story under 'Canada')."""
+    low=title.lower()
+    rules=[("Weather",("snow","storm","hurricane","flood","wildfire","heat wave","cold snap","tornado")),
+           ("Sports",("nfl","nba","mlb","nhl","touchdown","playoff","championship","world cup","olympic")),
+           ("Tech",("artificial intelligence"," ai ","chip","semiconductor","software","app ","cyber","smartphone","robot")),
+           ("Business",("stock","market","inflation","jobs report","economy","tariff","earnings","bank","mortgage","gas prices")),
+           ("Entertainment",("movie","film","netflix","concert","album","box office","streaming"))]
+    for cat,words in rules:
+        if any(w in low for w in words): return cat
+    return feed_category
+
 def make_article(title, dek, category, country, source_name, source_url, tags):
     img = IMG.get(category) or IMG.get(country, "capitol.jpg")
     title = title.split(" - ")[0].strip() if " - " in title else title
@@ -88,19 +128,26 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
     if dek and (dek.lower().startswith(title.lower())
                 or title.lower() in dek.lower() and len(dek) < len(title) + 40):
         dek = ""
+    tags = extract_tags(title, category, country)
+    topic = tags[0] if tags else category
+    if not dek:
+        dek = (f"The latest on {topic}: {source_name} reporting on this {category.lower() if category!=country else 'developing'} story "
+               f"from {country}, summarised by PulseWire with the original source linked for verification.")
     return {
         "slug": slugify(title), "title": title,
-        "dek": dek[:300] or f"{title}. PulseWire is following this developing story from {source_name}.",
+        "dek": dek[:300],
         "category": category, "country": country, "tags": tags,
         "published": now_et(), "source_name": source_name, "source_url": source_url,
         "image": img, "alt": ALT.get(img, "News photo"),
         "caption": CAP.get(img, "File photo."), "credit_url": "",
-        "keywords": ", ".join(tags + [country + " news", category + " news"]),
-        "key_points": [dek[:180]] if dek else [title],
-        "why": f"This story is drawing attention in {country} right now and is developing. "
-               f"PulseWire links the original reporting by {source_name} so readers can verify every detail.",
+        "keywords": ", ".join(dict.fromkeys(tags + [country + " news", category + " news", "PulseWire Global"])),
+        "key_points": [dek[:220],
+                       f"Reported by {source_name} — the original reporting is linked at the end of this story.",
+                       f"Filed under {category} · {country} news, updated hourly as the story develops."],
+        "why": f"{topic} is in focus for readers in {country} right now. PulseWire links the "
+               f"original reporting by {source_name} so every detail can be checked at the source.",
         "body": [
-            dek or title,
+            dek,
             f"The report comes from {source_name}. PulseWire Global checks Google Trends every hour "
             f"for the United States, Canada, Australia, Japan and China, and publishes verified, "
             f"developing stories in original words with a link to the source.",
@@ -180,7 +227,7 @@ def main():
                 dek = clean(it["desc"])
                 if len(dek) > 280:
                     dek = dek[:277].rsplit(" ", 1)[0] + "…"
-                art = make_article(title, dek, category, country, source, it["link"],
+                art = make_article(title, dek, classify(title, category), country, source, it["link"],
                                    [country, category, "breaking news"])
                 if art["slug"] in existing:
                     continue

@@ -2,7 +2,8 @@
 """PulseWire Global static site generator (Python stdlib only).
 Edit data/articles.json, run: python3 build.py  -> dist/ ready for Vercel.
 """
-import json, os, shutil, html, re, base64
+import json, os, shutil, html, re, base64, urllib.parse
+from collections import Counter
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
 from xml.sax.saxutils import escape as xesc
@@ -25,6 +26,95 @@ def fmt_date(a): return dt(a).strftime("%B %d, %Y")
 def fmt_time(a): return dt(a).strftime("%I:%M %p ET").lstrip("0")
 def art_url(a): return f"/news/{a['slug']}/"
 def img_url(a): return f"/assets/img/{a['image']}"
+
+# --- SEO normalization: real entity/topic tags, non-duplicate deks ---
+KNOWN_ENTITIES = ["Donald Trump","Trump","Joe Biden","Biden","Senate","Congress","Supreme Court",
+ "White House","Federal Reserve","Anthropic","OpenAI","xAI","Grok","Nvidia","Apple","Google",
+ "Microsoft","Amazon","Netflix","Meta","Tesla","Ford","Boeing","NFL","NBA","MLB","NHL","FIFA",
+ "World Cup","Ukraine","Russia","South Korea","North Korea","Iran","Israel","Gaza","Epstein",
+ "American Airlines","TSMC","Intel","Samsung","TikTok","YouTube","Instagram","Bitcoin","Ethereum"]
+TOPIC_WORDS = [("artificial intelligence","AI"),("deepfake","deepfakes"),("semiconductor","semiconductors"),
+ ("chip","computer chips"),("recall","product recalls"),("snow","snow"),("storm","storms"),
+ ("hurricane","hurricanes"),("wildfire","wildfires"),("flood","flooding"),("earthquake","earthquakes"),
+ ("inflation","inflation"),("jobless","jobless claims"),("jobs","jobs"),("stock market","stock market"),
+ ("election","elections"),("lawsuit","lawsuits"),("sue","lawsuits"),("court","courts"),
+ ("tariff","tariffs"),("trade","trade"),("climate","climate"),("vaccine","vaccines"),
+ ("football","football"),("soccer","soccer"),("baseball","baseball"),("basketball","basketball"),
+ ("hockey","hockey"),("cyber","cybersecurity"),("hack","cybersecurity"),("privacy","privacy"),
+ ("housing","housing"),("rent","rent"),("mortgage","mortgages"),("gasoline","gas prices"),
+ ("oil","oil prices"),("gold","gold prices"),("crypto","cryptocurrency"),("space","space"),
+ ("rocket","rockets"),("health","health"),("cancer","cancer"),("school","education"),
+ ("university","universities"),("police","police"),("shooting","shootings"),("fire","fires")]
+STOP_PHRASE = {"The","A","An","In","On","As","How","Why","What","When","Where","Who","This","That",
+ "It","He","She","They","New","Latest","Breaking","Top","Best","First","Last","More","After",
+ "Before","Over","Under","With","From","For","And","But","Or","If","At","By","To","Of",
+ "Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday","January","February",
+ "March","April","May","June","July","August","September","October","November","December"}
+def extract_entities(title):
+    found=[]
+    if "Google Trends" in title: found.append("Google Trends")
+    for e in KNOWN_ENTITIES:
+        if e=="Google" and "Google Trends" in found: continue
+        if re.search(r"\b"+re.escape(e)+r"\b", title) and e not in found:
+            if e=="Trump" and "Donald Trump" in found: continue
+            if e=="Biden" and "Joe Biden" in found: continue
+            found.append(e)
+    low=title.lower()
+    for kw,tag in TOPIC_WORDS:
+        if kw in low and tag not in found: found.append(tag)
+    if len(found)<3:
+        for m in re.finditer(r"\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})(?:\s+(?:[A-Z][a-z]{2,}|[A-Z]{2,})){0,2}\b", title):
+            p=m.group(0).strip()
+            if p.split()[0] in STOP_PHRASE or len(p)<3: continue
+            if any(w in {"Tops","Wins","Win","Says","Say","Gets","Get","Makes","Make","Takes","Take","Shows","Show","Drops","Rises","Falls","Hits","Beats","Leads","Calls","Wants","Needs","Searches","Demand","Demands","Report","Reports","News"} for w in p.split()): continue
+            if p not in found and not any(p in f or f in p for f in found): found.append(p)
+            if len(found)>=4: break
+    return found[:4]
+def normalize_article(a):
+    title=a["title"].strip(); a["title"]=title
+    ents=extract_entities(title)
+    raw=[t.strip() for t in a.get("tags",[]) if t and t.strip().lower() not in ("breaking news",)]
+    tags=[]
+    for t in ents+raw+[a["category"],a["country"]]:
+        if t and t.lower() not in [x.lower() for x in tags]: tags.append(t)
+    a["tags"]=tags[:6]
+    a["entities"]=ents
+    dek=(a.get("dek") or "").strip()
+    if not dek or dek.lower().startswith(title.lower()) or (title.lower() in dek.lower() and len(dek)<len(title)+60):
+        topic=ents[0] if ents else a["category"]
+        dek=(f"The latest on {topic}: {a['source_name']} reporting on this {a['category'].lower() if a['category']!=a['country'] else 'developing'} "
+             f"story from {a['country']}, summarised by PulseWire with the original source linked "
+             f"for verification.")
+        a["dek"]=dek
+    if a.get("body") and a["body"][0].lower().startswith(title.lower()):
+        a["body"][0]=dek
+    kp=[k for k in a.get("key_points",[]) if k and not k.lower().startswith(title.lower())]
+    if not kp:
+        kp=[dek, f"Reported by {a['source_name']} — the original reporting is linked at the end of this story.",
+            f"Filed under {a['category']} · {a['country']} news, updated hourly as the story develops."]
+    a["key_points"]=kp[:4]
+    if (a.get("why") or "").startswith("This story is drawing attention"):
+        topic=ents[0] if ents else a["category"]
+        a["why"]=(f"{topic} is in focus for readers in {a['country']} right now. PulseWire links the "
+                  f"original reporting by {a['source_name']} so every detail can be checked at the source.")
+    kw=[]
+    for t in a["tags"]+[a["country"]+" news",a["category"]+" news","PulseWire Global"]:
+        if t.lower() not in [x.lower() for x in kw]: kw.append(t)
+    a["keywords"]=", ".join(kw[:8])
+    return a
+ART=[normalize_article(a) for a in ART]
+_tag_counts=Counter(t for a in ART for t in a["tags"])
+TAG_PAGES={slugify(t):(t,[a for a in ART if t in a["tags"]])
+           for t,c in _tag_counts.items() if c>=2}
+POPULAR_TAGS=sorted(TAG_PAGES.values(),key=lambda x:-len(x[1]))[:12]
+def hashtags(a):
+    out=["#PulseWire"]
+    for t in a["tags"]:
+        words=t.split()
+        h="#"+re.sub(r"[^A-Za-z0-9]","", "".join(w if (w.isupper() or any(c.isupper() for c in w[1:])) else w.capitalize() for w in words))
+        if len(h)>2 and h not in out: out.append(h)
+        if len(out)>=5: break
+    return out
 # image dimensions from files if PIL present else default
 DIMS={}
 try:
@@ -78,13 +168,13 @@ def jsonld(objs):
     return '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@graph":objs},ensure_ascii=False) + "</script>"
 
 ORG = {"@type":"NewsMediaOrganization","@id":BASE+"/#organization","name":SITE,"url":BASE+"/",
-       "slogan":cfg["tagline"],"logo":{"@type":"ImageObject","url":BASE+"/assets/img/og-default.jpg"},
+       "slogan":cfg["tagline"],"logo":{"@type":"ImageObject","url":BASE+"/assets/img/og-default.jpg","width":1200,"height":675},"ethicsPolicy":BASE+"/editorial-policy/","masthead":BASE+"/author/pulsewire-newsroom/",
        "publishingPrinciples":BASE+"/editorial-policy/","correctionsPolicy":BASE+"/corrections/",
        "areaServed":["US","CA","AU","JP","CN"]}
 WEBSITE = {"@type":"WebSite","@id":BASE+"/#website","url":BASE+"/","name":SITE,"publisher":{"@id":BASE+"/#organization"},
            "inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":BASE+"/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
 
-def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", extra_ld=None, noindex=False, keywords=""):
+def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", extra_ld=None, noindex=False, keywords="", article=None):
     url = BASE + path
     ld = [ORG, WEBSITE] + (extra_ld or [])
     ads = (f'<meta name="google-adsense-account" content="{esc(ADS_ID)}">'
@@ -122,6 +212,15 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(BASE+image)}">
+<meta name="twitter:image:alt" content="{esc(title)}">
+<meta name="theme-color" content="#0a1f44">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="dns-prefetch" href="https://bauval.org">
+{('<meta property="article:published_time" content="'+esc(article['published'])+'">'
+     '<meta property="article:modified_time" content="'+esc(article['published'])+'">'
+     '<meta property="article:section" content="'+esc(article['category'])+'">'
+     '<meta property="article:author" content="'+BASE+'/author/pulsewire-newsroom/">'
+     +''.join('<meta property="article:tag" content="'+esc(t)+'">' for t in article['tags'])) if article else ''}
 {ver}{ads}{ga}
 <link rel="stylesheet" href="/assets/style.css">
 {jsonld(ld)}
@@ -165,6 +264,7 @@ def footer():
 <li><a href="/corrections/">Corrections</a></li><li><a href="/faq/">FAQ</a></li>
 <li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms/">Terms</a></li>
 <li><a href="/contact/">Contact</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
+<nav aria-label="Popular topics"><h2>Popular topics</h2><ul class="foot-tags">{''.join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' for t,_ in POPULAR_TAGS)}</ul></nav>
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
 </div><div class="wrap foot-editions"><span>Editions:</span>{''.join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)}</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
@@ -304,17 +404,24 @@ def build():
     # articles
     for a in ART:
         w,h = dims(a)
-        related = [x for x in ART if x["slug"]!=a["slug"] and (x["category"]==a["category"] or x["country"]==a["country"])][:4] or ART[1:5]
+        def _rel_score(x):
+            return (3*len(set(t.lower() for t in x["tags"]) & set(t.lower() for t in a["tags"]))
+                    + (2 if x["category"]==a["category"] else 0) + (1 if x["country"]==a["country"] else 0))
+        related = sorted([x for x in ART if x["slug"]!=a["slug"]], key=_rel_score, reverse=True)[:4]
         paras = "".join(f"<p>{esc(p)}</p>" for p in a["body"])
         # insert in-article ad after first paragraph
         parts = a["body"]
         body_html = f"<p>{esc(parts[0])}</p>" + ad_slot("in_article") + "".join(f"<p>{esc(p)}</p>" for p in parts[1:])
         keys = "".join(f"<li>{esc(k)}</li>" for k in a["key_points"])
-        tags = "".join(f'<li><a href="/search/?q={esc(t)}">{esc(t)}</a></li>' for t in a["tags"])
+        tags = "".join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' if slugify(t) in TAG_PAGES
+                       else f'<li><a href="/search/?q={urllib.parse.quote(t)}">{esc(t)}</a></li>' for t in a["tags"])
+        hash_list = hashtags(a)
+        share_text = urllib.parse.quote(a["title"] + " " + " ".join(hash_list))
+        share_url = urllib.parse.quote(BASE + art_url(a), safe="")
         credit = f' <a href="{esc(a["credit_url"])}" rel="noopener">Photo source</a>.' if a.get("credit_url") else ""
         ld_article = {"@type":"NewsArticle","@id":BASE+art_url(a)+"#article","headline":a["title"],"description":a["dek"],
-            "image":[BASE+img_url(a)],"datePublished":a["published"],"dateModified":a["published"],
-            "author":{"@type":"Organization","name":SITE+" Newsroom","url":BASE+"/about/"},
+            "image":[{"@type":"ImageObject","url":BASE+img_url(a),"width":w,"height":h,"caption":a["caption"]}],"datePublished":a["published"],"dateModified":a["published"],
+            "author":{"@type":"Organization","@id":BASE+"/author/pulsewire-newsroom/#newsroom","name":SITE+" Newsroom","url":BASE+"/author/pulsewire-newsroom/"},"about":[{"@type":"Thing","name":t} for t in a["tags"][:4]],
             "publisher":{"@id":BASE+"/#organization"},"mainEntityOfPage":BASE+art_url(a),
             "articleSection":a["category"],"keywords":a.get("keywords",""),"inLanguage":"en-US",
             "isAccessibleForFree":True,"citation":a["source_url"],"thumbnailUrl":BASE+img_url(a),"wordCount":sum(len(p.split()) for p in a["body"]),"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".dek",".keypoints"]}}
@@ -322,21 +429,25 @@ def build():
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> › <span>{esc(a['country'])}</span></nav>
 <p class="kicker">{esc(a['category'])} · {esc(a['country'])} news</p>
 <h1>{esc(a['title'])}</h1><p class="dek">{esc(a['dek'])}</p>
-<div class="byline-row"><span class="byline-avatar" aria-hidden="true">PW</span><p class="byline">By <strong>{esc(SITE)} Newsroom</strong><br><time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time> · {esc(rel_time(a))}</p></div>
+<div class="byline-row"><span class="byline-avatar" aria-hidden="true">PW</span><p class="byline">By <a href="/author/pulsewire-newsroom/"><strong>{esc(SITE)} Newsroom</strong></a><br><time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time> · {esc(rel_time(a))}</p></div>
 <div class="story-tools"><button type="button" id="listen-btn">Listen to this story</button>
 <button type="button" id="bookmark-btn" data-slug="{esc(a['slug'])}" data-title="{esc(a['title'])}">Save story</button>
-<button type="button" id="share-btn">Share</button></div>
+<button type="button" id="share-btn" data-title="{esc(a['title'])}" data-text="{esc(' '.join(hash_list))}">Share</button>
+<a class="share-link" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text={share_text}&amp;url={share_url}">Post on X</a>
+<a class="share-link" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={share_url}">Facebook</a>
+<a class="share-link" target="_blank" rel="noopener" href="https://wa.me/?text={share_text}%20{share_url}">WhatsApp</a></div>
 <figure><img src="{img_url(a)}" alt="{esc(a['alt'])}" width="{w}" height="{h}" fetchpriority="high">
 <figcaption>{esc(a['caption'])}{credit}</figcaption></figure>
 <section class="keypoints" aria-label="Key points"><h2>Key points</h2><ul>{keys}</ul></section>
 <div class="story-body">{body_html}</div>
 <section class="why"><h2>Why it matters</h2><p>{esc(a['why'])}</p></section>
 <p class="source">Source: <a href="{esc(a['source_url'])}" rel="noopener">{esc(a['source_name'])}</a>. This story was AI-written from the named source and rewritten in original words. Read the original reporting at the source link.</p>
-<ul class="tags">{tags}</ul>
+<ul class="tags" aria-label="Topics">{tags}</ul>
+<p class="hashtags">{esc(" ".join(hash_list))}</p>
 </article><section aria-label="Related stories"><div class="section-head related-head"><h2>Related stories</h2></div>
 <div class="grid">{''.join(card(x) for x in related)}</div></section></main>"""
         page(art_url(a), f"{a['title']} | {SITE}", a["dek"], body, image=img_url(a), typ="article",
-             keywords=a.get("keywords",""), active=a["category"],
+             keywords=a.get("keywords",""), active=a["category"], article=a,
              extra_ld=[ld_article, breadcrumb([("Home","/"),(a["category"],f"/category/{slugify(a['category'])}/"),(a["title"],art_url(a))])])
 
     # category + country pages
@@ -353,7 +464,10 @@ def build():
         body = f"""<main id="main" class="wrap"><div class="section-hero"><p class="kicker">PulseWire Global</p><h1>{esc(title)}</h1><p class="dek">{esc(desc)}</p></div>
 {ad_slot('leaderboard')}{content}</main>"""
         page(path, seo_title or f"{title} | {SITE}", desc, body, active=active,
-             extra_ld=[breadcrumb([("Home","/"),(title,path)])])
+             extra_ld=[breadcrumb([("Home","/"),(title,path)]),
+                        {"@type":"ItemList","name":title,"itemListElement":[
+                            {"@type":"ListItem","position":i+1,"url":BASE+art_url(x),"name":x["title"]}
+                            for i,x in enumerate(items[:20])]}])
     for c in CATEGORIES:
         items = ART if c=="Top Stories" else [a for a in ART if a["category"]==c or a["country"]==c]
         listing(f"/category/{slugify(c)}/", f"{c} News",
@@ -364,6 +478,29 @@ def build():
         listing(f"/country/{slugify(c)}/", f"{c} News",
                 f"Latest news for readers in {c}: national, local, tech, business and sports stories updated hourly with named sources.",
                 items, seo_title=f"{c} Edition — National, Local and Trending News | {SITE}")
+
+    # tag / topic pages (only topics with 2+ stories, to avoid thin pages)
+    for tslug,(tname,titems) in sorted(TAG_PAGES.items()):
+        listing(f"/tag/{tslug}/", f"{tname} News",
+                f"Latest {tname} news and headlines from PulseWire Global: {len(titems)} verified stories, "
+                f"updated hourly from Google Trends and named sources with original-word reporting.",
+                titems, seo_title=f"{tname} News — Latest Headlines & Updates | {SITE}")
+
+    # author / newsroom page (Google News byline transparency)
+    author_body = f"""<main id="main" class="wrap narrow"><h1>{esc(SITE)} Newsroom</h1>
+<p>The {esc(SITE)} Newsroom is an AI-assisted news desk. Every hour it checks Google Trends for the
+United States, Canada, Australia, Japan and China, verifies stories from named sources, and rewrites
+them in original words with a link to the original reporting. No invented quotes, numbers or photos;
+file photos are labelled and credited.</p>
+<p><a href="/editorial-policy/">Editorial policy</a> · <a href="/corrections/">Corrections policy</a> ·
+<a href="/about/">About PulseWire Global</a> · <a href="/contact/">Contact</a></p>
+<h2>Latest from the Newsroom</h2>{''.join(list_item(a) for a in ART[:10])}</main>"""
+    page("/author/pulsewire-newsroom/", f"{SITE} Newsroom — Author | {SITE}",
+         f"About the {SITE} Newsroom: how PulseWire verifies, rewrites and publishes hourly news from named sources.",
+         author_body, extra_ld=[breadcrumb([("Home","/"),(SITE+" Newsroom","/author/pulsewire-newsroom/")]),
+             {"@type":"ProfilePage","mainEntity":{"@type":"Organization",
+              "@id":BASE+"/author/pulsewire-newsroom/#newsroom","name":SITE+" Newsroom",
+              "url":BASE+"/author/pulsewire-newsroom/","parentOrganization":{"@id":BASE+"/#organization"}}}])
 
     # static pages
     for slug,title,desc,content in STATIC_PAGES:
@@ -405,32 +542,37 @@ def write_feeds():
     def lastmod(p):
         for a in ART:
             if art_url(a)==p: return dt(a).date().isoformat()
+        if p.startswith("/tag/") and p.split("/")[2] in TAG_PAGES:
+            return TAG_PAGES[p.split("/")[2]][1][0]["published"][:10]
         return ART[0]["published"][:10]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for p in urls:
-        pri = "1.0" if p=="/" else ("0.9" if p.startswith("/news/") else "0.7")
+        pri = "1.0" if p=="/" else ("0.9" if p.startswith("/news/") else ("0.6" if p.startswith(("/tag/","/author/")) else "0.7"))
+        freq = "hourly" if p=="/" or p.startswith(("/news/","/category/","/country/")) else "daily"
         img = ""
         for a in ART:
             if art_url(a)==p: img = f"<image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title></image:image>"
-        sm.append(f"<url><loc>{xesc(BASE+p)}</loc><lastmod>{lastmod(p)}</lastmod><changefreq>hourly</changefreq><priority>{pri}</priority>{img}</url>")
+        sm.append(f"<url><loc>{xesc(BASE+p)}</loc><lastmod>{lastmod(p)}</lastmod><changefreq>{freq}</changefreq><priority>{pri}</priority>{img}</url>")
     sm.append("</urlset>"); write("sitemap.xml","\n".join(sm))
     # news sitemap: articles from last 2 days (Google News rule)
     recent = [a for a in ART if dt(a) >= now - timedelta(days=2)]
-    ns = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
+    ns = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for a in recent:
-        ns.append(f"<url><loc>{xesc(BASE+art_url(a))}</loc><news:news><news:publication><news:name>{xesc(SITE)}</news:name><news:language>en</news:language></news:publication><news:publication_date>{xesc(a['published'])}</news:publication_date><news:title>{xesc(a['title'])}</news:title></news:news></url>")
+        ns.append(f"<url><loc>{xesc(BASE+art_url(a))}</loc><image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title></image:image><news:news><news:publication><news:name>{xesc(SITE)}</news:name><news:language>en</news:language></news:publication><news:publication_date>{xesc(a['published'])}</news:publication_date><news:title>{xesc(a['title'])}</news:title></news:news></url>")
     ns.append("</urlset>"); write("news-sitemap.xml","\n".join(ns))
     # rss
     items=""
     for a in ART:
+        cats = "".join(f"<category>{xesc(t)}</category>" for t in a["tags"])
         items += (f"<item><title>{xesc(a['title'])}</title><link>{xesc(BASE+art_url(a))}</link>"
                   f"<guid isPermaLink='true'>{xesc(BASE+art_url(a))}</guid><description>{xesc(a['dek'])}</description>"
-                  f"<category>{xesc(a['category'])}</category><pubDate>{format_datetime(dt(a))}</pubDate>"
+                  f"{cats}<dc:creator>{xesc(SITE)} Newsroom</dc:creator><pubDate>{format_datetime(dt(a))}</pubDate>"
+                  f"<media:content url='{xesc(BASE+img_url(a))}' medium='image' type='image/jpeg'/>"
                   f"<enclosure url='{xesc(BASE+img_url(a))}' type='image/jpeg'/></item>")
-    write("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{xesc(SITE)}</title><link>{BASE}/</link><description>{xesc(cfg['tagline'])}</description><language>en-us</language>{items}</channel></rss>""")
+    write("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>{xesc(SITE)}</title><link>{BASE}/</link><atom:link href="{BASE}/rss.xml" rel="self" type="application/rss+xml"/><description>{xesc(cfg['tagline'])}</description><language>en-us</language><lastBuildDate>{format_datetime(now)}</lastBuildDate><ttl>60</ttl>{items}</channel></rss>""")
     bots = ["Googlebot","Bingbot","GPTBot","ClaudeBot","PerplexityBot","OAI-SearchBot","Google-Extended","CCBot","Applebot"]
     robots = "\n".join([f"User-agent: {b}\nAllow: /" for b in bots] +
-        [f"\nUser-agent: *\nAllow: /\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n"])
+        [f"\nUser-agent: *\nAllow: /\nDisallow: /search/\nDisallow: /saved/\n\nSitemap: {BASE}/sitemap.xml\nSitemap: {BASE}/news-sitemap.xml\n"])
     write("robots.txt", robots)
     headlines = "\n".join(f"- [{a['title']}]({BASE}{art_url(a)}): {a['dek']}" for a in ART[:10])
     write("llms.txt", f"""# {SITE}
@@ -441,6 +583,13 @@ def write_feeds():
 - [USA]({BASE}/category/usa/) - [Canada]({BASE}/category/canada/) - [Australia]({BASE}/category/australia/) - [Japan]({BASE}/category/japan/) - [China]({BASE}/category/china/)
 - [Tech]({BASE}/category/tech/) - [Business]({BASE}/category/business/) - [Sports]({BASE}/category/sports/) - [Local]({BASE}/category/local/) - [Weather]({BASE}/category/weather/)
 - [E-Paper]({BASE}/e-paper/) - [FAQ]({BASE}/faq/) - [Editorial policy]({BASE}/editorial-policy/)
+
+## Popular topics
+{chr(10).join(f"- [{t} news]({BASE}/tag/{slugify(t)}/)" for t,_ in POPULAR_TAGS)}
+
+## About / trust
+- [Newsroom / author]({BASE}/author/pulsewire-newsroom/) - [Editorial policy]({BASE}/editorial-policy/) - [Corrections]({BASE}/corrections/)
+- Sitemaps: {BASE}/sitemap.xml , {BASE}/news-sitemap.xml ; RSS: {BASE}/rss.xml
 
 ## Latest headlines
 {headlines}
@@ -671,6 +820,11 @@ figcaption{font-size:.83rem;color:var(--muted);margin-top:7px;line-height:1.45}
 .tags a{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;display:inline-block;font-size:.9rem;font-weight:600}
 .tags a:hover{border-color:var(--red);color:var(--red)}
 .related-head{margin-top:34px}
+.hashtags{color:var(--muted);font-weight:600;font-size:.92rem;margin:4px 0 18px}
+.share-link{border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;font-size:.9rem;font-weight:600;display:inline-block}
+.share-link:hover{border-color:var(--red);color:var(--red)}
+.foot-tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.foot-tags a{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 10px;font-size:.82rem;text-decoration:none;display:inline-block}
 /* static / epaper */
 .narrow{max-width:820px}
 .narrow h1{margin-top:26px}
@@ -769,8 +923,8 @@ if(s.some(function(x){return x.slug===slug;}))s=s.filter(function(x){return x.sl
 else s.push({slug:slug,title:bb.getAttribute('data-title'),url:location.pathname});
 try{localStorage.setItem('pw-saved',JSON.stringify(s));}catch(e){}paint();});}
 var sb=document.getElementById('share-btn');
-if(sb)sb.addEventListener('click',function(){var data={title:document.title,url:location.href};
-if(navigator.share)navigator.share(data);else if(navigator.clipboard)navigator.clipboard.writeText(location.href).then(function(){sb.textContent='Link copied';});});
+if(sb)sb.addEventListener('click',function(){var data={title:sb.getAttribute('data-title')||document.title,text:(sb.getAttribute('data-title')||'')+' '+(sb.getAttribute('data-text')||''),url:location.href};
+if(navigator.share)navigator.share(data);else if(navigator.clipboard)navigator.clipboard.writeText(data.text+' '+location.href).then(function(){sb.textContent='Link copied';});});
 var sl=document.getElementById('saved-list');
 if(sl){var s=saved();if(s.length)sl.innerHTML=s.map(function(x){return '<p><a href="'+x.url+'">'+x.title+'</a></p>';}).join('');}
 var nl=document.getElementById('newsletter');
