@@ -1,58 +1,361 @@
 {
-  "updated": "2026-12-20T15:41:47-05:00",
+  "updated": "2026-12-20T18:57:25-05:00",
   "trending": [
     {
-      "term": "tj watt",
+      "term": "jim caviezel thriller dropped theaters",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "breece hall",
       "geo": "USA",
       "bucket": "1000+"
     },
     {
-      "term": "mbappe",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "colton hood",
+      "term": "courtland sutton",
       "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "erin andrews",
+      "term": "tori anderson",
       "geo": "USA",
-      "bucket": "2000+"
-    },
-    {
-      "term": "savion williams",
-      "geo": "USA",
-      "bucket": "2000+"
-    },
-    {
-      "term": "suns vs grizzlies",
-      "geo": "USA",
-      "bucket": "2000+"
-    },
-    {
-      "term": "ukraine crimea bridge attack",
-      "geo": "Canada",
-      "bucket": "2000+"
-    },
-    {
-      "term": "trump cuba",
-      "geo": "Canada",
       "bucket": "1000+"
     },
     {
-      "term": "jets vs cardinals",
+      "term": "raiders vs broncos",
+      "geo": "USA",
+      "bucket": "5000+"
+    },
+    {
+      "term": "iran war",
+      "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "mers",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "israel iran war",
+      "term": "blake corum",
       "geo": "Canada",
-      "bucket": "500+"
+      "bucket": "100+"
+    },
+    {
+      "term": "seattle weather",
+      "geo": "Canada",
+      "bucket": "100+"
+    },
+    {
+      "term": "thunder vs hawks",
+      "geo": "Canada",
+      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "spacex-postpones-starship-test-flight-over-launchpad-glitch",
+      "title": "SpaceX Postpones Starship Test Flight Over Launchpad Glitch",
+      "dek": "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVVh0aERiVXdTeVl2bUZlelc4Wm1GTTNyRGpvdkprbmlTUy14bDljMWtBc0xsdEZENElGRG5FWHE4MU5rY3dsZGotMlY0eXVIRkJMcXhNQWdqUEI1ZDU0UWpRcUlEdWo3OThXMmpzTHl6N1QzOUFjQlhUdnlhNDR3a3otdmJGY2ZENDR3cGMxZ0xXVml0WmJNWEtRbDBGem40M2V0cXgxUEhsRWlPMDBucEN2NVg2Zw?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by U.S. News & World Report — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by U.S. News & World Report so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from U.S. News & World Report. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "dek": "The latest on Senate: Reuters reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Senate",
+        "Nvidia",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Senate, Nvidia, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Senate: Reuters reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Reuters — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Senate is in focus for readers in USA right now. PulseWire links the original reporting by Reuters so every detail can be checked at the source.",
+      "body": [
+        "The latest on Senate: Reuters reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Reuters. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ftas-with-us-eu-canada-could-add-162-billion-to-india-s-exports-90-million-jobs",
+      "title": "FTAs With US, EU, Canada Could Add $162 Billion to India’s Exports, 90 Million Jobs",
+      "dek": "The latest on Business: Times Now reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "Business",
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "Times Now",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYTBsZTFqbUc1NlBTcXpZeFQxQ1FJZDlDTTRUaFpnQnpLT3ROdUs5ZFIzMjI2VGdld21YMGtmZDlTWjhEU1ozeTRzTnYzbFdpM3JOdDB0cGswam03YTVXMFNTdkNOelh0Nlk1TXo3UlgxZHA1cE1SX25kaHJ1QzRvSllkdUNuMDBqSlUxQWlWdHE2NnozSjI3bUhZdlVNRndaOUwwSEVZdUl2TUNtdWhicFNoYnhLbXJiU0xrZGs5cWE3Z3VJclpYRTdrdnhNQnZ0UVhlWDU5cEk2MUNyZzBydTY0OXDSAeoBQVVfeXFMTjFPLW5nVFA4Y0ZmaVQ0SkpiSEtCRVE1OTV1VmRLSDdmZUpfT2MzaU01LXBrS3lpSzBUdkpPcVI0OXJYNUYxODRRV0J6a1ROeXFjR1FnOXlsQnRuRUlucEJnYk4yMVU4NkR5ZEZJRVkyaUNEMG5KUXF2WW5SMlBVZV9aT2N5eVlwemVTY3MxUThaVm5naG81bVBIUE5NRXhmYktQcVhWb1owVmlWRzl0amJuV3BQdDhNTjRKY215SjNpM2M4bXh6T3pEUGJLZG94eVVsazRDS0ZjcFpGemQ3Z253cWFCMGxCamtB?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "Business, USA, USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Business: Times Now reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Times Now — the original reporting is linked at the end of this story.",
+        "Filed under Business · USA news, updated hourly as the story develops."
+      ],
+      "why": "Business is in focus for readers in USA right now. PulseWire links the original reporting by Times Now so every detail can be checked at the source.",
+      "body": [
+        "The latest on Business: Times Now reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Times Now. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "it-actually-happened-congress-has-stepped-in-to-save-college-sports-but-now-comes-the-hard",
+      "title": "It actually happened: Congress has stepped in to ‘save college sports.’ But now comes the hard part",
+      "dek": "The latest on Congress: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "Congress",
+        "Sports",
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUU5lSG81MkF6bE14N2x0TmVsZ2tfSWxtU19CNDFBcWxGRkNabUtVQ1ZfR1dYTzZvblBDd2JQVUZVYzFFTWlKZnAzemFES2E0dzdfNmdCYmIzUW54eDhSVTVDcHBfLVpyYmhra3EzY3l6TFAtLVZlQUxDRE9rb1JsN3RyaUNsSWlwZjhyMlhEZw?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "Congress, Sports, USA, USA news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on Congress: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The New York Times — the original reporting is linked at the end of this story.",
+        "Filed under Sports · USA news, updated hourly as the story develops."
+      ],
+      "why": "Congress is in focus for readers in USA right now. PulseWire links the original reporting by The New York Times so every detail can be checked at the source.",
+      "body": [
+        "The latest on Congress: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The New York Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "canada-s-top-climate-scientists-say-carney-s-net-zero-plan-is-dishonest",
+      "title": "Canada’s top climate scientists say Carney’s Net Zero plan is ‘dishonest’",
+      "dek": "The latest on climate: The Pointer reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "climate",
+        "Canada"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "The Pointer",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2ViRDg1Rzh2UHMtWnczeHRrLXllLUd2UmFYTVFaN1NNczBEcm5KcWlIT3ctQmt0UWd6RGQ4WkI3cE44cUh6MjZWVDRLYmR5aW9XVGdQcFlMQnphajNKaHEybGlCd3pwY2tvZEl2SEFwZXBHZDhiQ05zdWxzQzFVdFlPTlJhaDVqMmdkeV9FUkFRQ3k2Nmp4VlFKVGxNcnd3cmRwUXJDdkVya3FhbzM1RDUxTQ?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "climate, Canada, Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on climate: The Pointer reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Pointer — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "climate is in focus for readers in Canada right now. PulseWire links the original reporting by The Pointer so every detail can be checked at the source.",
+      "body": [
+        "The latest on climate: The Pointer reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Pointer. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "top-100-stories-of-2026-100-91",
+      "title": "Top 100 stories of 2026: 100-91",
+      "dek": "The latest on Australia: GOLF.com.au reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Australia",
+      "country": "Australia",
+      "tags": [
+        "Australia"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "GOLF.com.au",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoTEdJYkUxUUNXd2xVM09WbnZtVmtKdFBlTjV3bkNLU3ZuaG5CTE9udHNSNkgtZWp0SmZoTF9lakRtaHJBMmUzMEl1ZzQ1Wjc2YmpaYTZrWTVuajdlU245eEdoYzMzZw?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Australia, Australia news, PulseWire Global",
+      "key_points": [
+        "The latest on Australia: GOLF.com.au reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by GOLF.com.au — the original reporting is linked at the end of this story.",
+        "Filed under Australia · Australia news, updated hourly as the story develops."
+      ],
+      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by GOLF.com.au so every detail can be checked at the source.",
+      "body": [
+        "The latest on Australia: GOLF.com.au reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from GOLF.com.au. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "japan-has-6-firms-in-world-s-top-100-arms-producers-by-revenue-up-from-5",
+      "title": "Japan has 6 firms in world's top 100 arms producers by revenue, up from 5",
+      "dek": "The latest on Japan: Japan Wire by Kyodo News reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Japan",
+      "country": "Japan",
+      "tags": [
+        "Japan"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "Japan Wire by Kyodo News",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xSFZ4OG42dVh5RE1vdDJtY1U2aFhZR3p0YWpDQmRpM1haUGhNa0I4M09rZ2Z1R3UzTUdVNDB3QmxfU3JwdXNRTGI2Nm9uQk5Ycm5ZNGU4dlJxdw?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Japan, Japan news, PulseWire Global",
+      "key_points": [
+        "The latest on Japan: Japan Wire by Kyodo News reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Japan Wire by Kyodo News — the original reporting is linked at the end of this story.",
+        "Filed under Japan · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Japan is in focus for readers in Japan right now. PulseWire links the original reporting by Japan Wire by Kyodo News so every detail can be checked at the source.",
+      "body": [
+        "The latest on Japan: Japan Wire by Kyodo News reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Japan Wire by Kyodo News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "can-ai-make-healthcare-more-human-china-s-hospitals-explore-a-new-approach",
+      "title": "Can AI make healthcare more human? China’s hospitals explore a new approach",
+      "dek": "The latest on Tech: Ticker News reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "China",
+      "tags": [
+        "Tech",
+        "China"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "Ticker News",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaE1JSFR0TXVlTjhFelRISGFQVEo5eFFyMl8ycDI4cFFFenpFVHJ4c2JLZ0ducW5Nd01NeTYxR3Q3dHVrcDl4WDRPWnIyTTlvcC1SOEFEOE9hRHlnTktmcUcwMUc5WWlYbGJPZ2xRMkNvY0tJeVdjZ0g2b2NkNXhOcEUwcWNhUzlhYjd6R0E0dGpaMnM4bU1kUjJtaHg?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, China, China news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: Ticker News reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Ticker News — the original reporting is linked at the end of this story.",
+        "Filed under Tech · China news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in China right now. PulseWire links the original reporting by Ticker News so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: Ticker News reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Ticker News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "huge-storm-threatening-christmas-travel-on-us-east-coast-what-to-know",
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "dek": "The latest on storms: Al Jazeera reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Weather",
+      "country": "USA",
+      "tags": [
+        "storms",
+        "Weather",
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYXdNbVRZTm9hSllsYW5uYUg2TXN6Q1pFZU4zM3pUZURpLXJMVTBOVHJrMGd4dFNUTnZJWHZhZi1yMDl3UTJ6bmVqTkU5XzdRT1UtR1FYVm5VVGdIQjJoUDdYN29RbnZRbmhFdGRvU1RwM0VPVDBWSlZYMXdROU9zaDRFazIycFB6SUE3ZkhfRjZ5dVY0OFdHOFhIa0RXN09ObWFKWTlJaUhiWm_SAbABQVVfeXFMTk5xVjZnNGtQOUMwT1ZoUFREeHROc3E4QzNTajJUOXRseFJzYjVKSzBkSldCdlFOZDhjZXB1dlVtMmNGMWpfMVpOZ1ZIVkdFUzduTU02TDJJTTZvWlFITVc3N2V3RzEyT3ZEZjN5NTV6UVBkQ2lEam52TlpKYUJxVGY3QjlCdmNMcFFqU1JsOW84R1h5TGhTT2Q0NXlDU1dyelBUeDVhU0RkLTVDUzEtbm0?oc=5",
+      "image": "snow.jpg",
+      "alt": "Snow falling in a city.",
+      "caption": "File photo: Snow falling in a city.",
+      "credit_url": "",
+      "keywords": "storms, Weather, USA, USA news, Weather news, PulseWire Global",
+      "key_points": [
+        "The latest on storms: Al Jazeera reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Al Jazeera — the original reporting is linked at the end of this story.",
+        "Filed under Weather · USA news, updated hourly as the story develops."
+      ],
+      "why": "storms is in focus for readers in USA right now. PulseWire links the original reporting by Al Jazeera so every detail can be checked at the source.",
+      "body": [
+        "The latest on storms: Al Jazeera reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Al Jazeera. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+      "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
+      "dek": "The latest on Congress: cbs19.tv reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Congress",
+        "Nvidia",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T18:57:25-05:00",
+      "source_name": "cbs19.tv",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMGpuZmhoTUR0ZThIaFNkdEk4R19aQ3Q1Mkg3XzRWYjROZ1dObVhyZkdFZUg2NERCa1dhWDdtb2NDQmw4SmhyX0hOc3R5TXZiaFA1c0h3eGVLUDhFOERfV2tNcXFYRVZudjVRYy03UW1IZ2tWOWpmOFp1SWZKUkYwSHRZVEZWRm1rRFdQTnY3SUNVeTNldUJORUZpcTk3ZmplYXNsMUd0cWNBY1pKZFlGd1JpeHJZeHFJanoyNzlOY2c2NjdKOW9jNW13Ul9tRkVXOGhBal90SktRcjBfbEkwcw?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Congress, Nvidia, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Congress: cbs19.tv reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by cbs19.tv — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Congress is in focus for readers in USA right now. PulseWire links the original reporting by cbs19.tv so every detail can be checked at the source.",
+      "body": [
+        "The latest on Congress: cbs19.tv reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from cbs19.tv. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "putin-loves-trump-s-latest-peace-gambit-and-europe-is-spooked",
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
@@ -3936,333 +4239,6 @@
         "Luigi Mangione is due to be sentenced in federal court on Friday and could be sent to prison for life for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk, Reuters reported.",
         "The killing of the UnitedHealthcare chief executive became one of the most polarizing crime cases in recent years, underscoring public frustration with health-insurance industry practices even as officials condemned the violence.",
         "PulseWire will update this story with the sentence once the court announces it. Until then, details of any sentence length beyond the reported possibility of life imprisonment should be treated as unconfirmed."
-      ]
-    },
-    {
-      "slug": "us-jobless-claims-fall-to-181000",
-      "title": "U.S. Jobless Claims Fall by 14,000 to 181,000",
-      "dek": "Initial U.S. jobless claims fell by 14,000 to 181,000 in the week ended December 12, while continuing claims rose by 30,000 to 1.683 million.",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "jobs",
-        "economy",
-        "Labor Department",
-        "unemployment"
-      ],
-      "published": "2026-12-18T07:10:00-05:00",
-      "source_name": "NewKerala, citing the Labor Department",
-      "source_url": "https://www.newkerala.com/usa-news.php",
-      "image": "jobs.jpg",
-      "alt": "A Help Wanted sign taped inside a storefront window",
-      "caption": "File photo: A Help Wanted sign in a shop window.",
-      "credit_url": "https://www.pymnts.com/tag/stimulus/page/3/",
-      "keywords": "jobless claims 181000, unemployment claims December 2026, US economy",
-      "key_points": [
-        "Initial claims: 181,000, down 14,000",
-        "Week ended December 12",
-        "Continuing claims rose 30,000 to 1.683 million"
-      ],
-      "why": "Weekly claims are one of the fastest signals of layoffs, and a low reading suggests employers are still holding on to workers.",
-      "body": [
-        "The number of Americans filing new claims for unemployment benefits fell by 14,000 to 181,000 in the week ended December 12, the Labor Department said, according to Friday's reports.",
-        "Continuing claims, which count people still receiving benefits after an initial week, moved the other way, rising by 30,000 to 1.683 million. Together the two figures suggest layoffs remain low even if some jobseekers are taking longer to find new work.",
-        "Economists watch this series closely because it arrives weekly, far faster than the monthly jobs report. PulseWire will place the next release in context when the Labor Department publishes it."
-      ]
-    },
-    {
-      "slug": "new-york-city-amazon-delivery-safety-rules",
-      "title": "New York City Approves Safety Rules for Amazon Package Deliveries",
-      "dek": "New York City lawmakers approved licensing rules targeting Amazon's use of subcontracted package couriers, a move that could reshape how the retailer delivers in the city.",
-      "category": "Local",
-      "country": "USA",
-      "tags": [
-        "New York City",
-        "Amazon",
-        "delivery",
-        "local news"
-      ],
-      "published": "2026-12-18T06:50:00-05:00",
-      "source_name": "Reuters U.S. domestic news summary",
-      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
-      "image": "delivery.jpg",
-      "alt": "A delivery worker unloading packages from a van on a New York City street",
-      "caption": "File photo: A courier unloading packages in New York City.",
-      "credit_url": "https://www.bollettinoadapt.it/appalti-e-tecnologie-nella-logistica-la-nuova-proposta-di-regolazione-dellultimo-miglio-a-new-york/",
-      "keywords": "NYC Amazon delivery rules, package couriers, New York City Council",
-      "key_points": [
-        "City lawmakers approved new licensing rules",
-        "Rules target subcontracted package couriers",
-        "Amazon's delivery model could be upended in NYC"
-      ],
-      "why": "New York is one of the densest delivery markets in America, so its courier rules could become a template for other big cities.",
-      "body": [
-        "New York City lawmakers approved new licensing rules in a Thursday vote targeting Amazon's use of subcontracted package couriers, Reuters reported. The measure is aimed at safety and accountability in the last-mile delivery network.",
-        "Amazon relies heavily on third-party delivery partners in dense cities. Licensing those operations gives the city a direct lever over vehicle, training and reporting standards instead of relying only on the retailer's own policies.",
-        "Business groups and labor advocates will watch implementation closely, because rules written for New York often influence debates in Chicago, Los Angeles and other large U.S. cities."
-      ]
-    },
-    {
-      "slug": "netflix-wins-us-world-cup-rights-2030-2034",
-      "title": "Netflix Wins U.S. Rights for 2030 and 2034 World Cup",
-      "dek": "Netflix has won the English- and Spanish-language rights in the United States for the 2030 and 2034 World Cup tournaments, FIFA confirmed.",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "Netflix",
-        "World Cup",
-        "FIFA",
-        "soccer",
-        "streaming"
-      ],
-      "published": "2026-12-18T06:30:00-05:00",
-      "source_name": "Reuters U.S. domestic news summary, citing FIFA",
-      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
-      "image": "worldcup.jpg",
-      "alt": "A packed soccer stadium under floodlights at night with fans in the stands",
-      "caption": "File photo: Fans at a night match in a packed stadium. Illustrative photo.",
-      "credit_url": "https://www.vecteezy.com/free-photos/football-stadium-illumination?page=2",
-      "keywords": "Netflix World Cup rights, FIFA 2030 2034, US soccer TV rights",
-      "key_points": [
-        "Netflix wins U.S. rights for 2030 and 2034",
-        "Covers English and Spanish language",
-        "FIFA confirmed the deal"
-      ],
-      "why": "The World Cup moving to a streamer in the U.S. is a landmark shift in how Americans watch the biggest event in soccer.",
-      "body": [
-        "Netflix has won the English- and Spanish-language rights in the United States for the 2030 and 2034 World Cup tournaments, FIFA and the streaming company confirmed, according to Reuters.",
-        "The deal puts the world's most-watched sporting event on a subscription streaming platform in the U.S. market, rather than traditional broadcast and cable networks that have carried past tournaments.",
-        "For fans, the practical questions will be price, picture quality and whether matches are included in existing plans. PulseWire will update this story as Netflix publishes viewing details."
-      ]
-    },
-    {
-      "slug": "canada-cyberattack-checklist-trending-google",
-      "title": "Canada's Cyberattack Checklist Is Trending on Google in Canada and the U.S.",
-      "dek": "Searches for a Canada cyberattacks checklist reached 5K+ in Canada, while a related digital disruption checklist drew 10K+ searches in the United States.",
-      "category": "Tech",
-      "country": "Canada",
-      "tags": [
-        "Canada",
-        "cybersecurity",
-        "Google Trends",
-        "preparedness"
-      ],
-      "published": "2026-12-18T06:10:00-05:00",
-      "source_name": "Google Trends Morning Brief (Trends boards, Dec 18)",
-      "source_url": "https://blog.punkslack.com/google-trends-morning-brief-2026-12-18/",
-      "image": "canada-cyber.jpg",
-      "alt": "Toronto skyline and the CN Tower across the water under a blue sky",
-      "caption": "File photo: Toronto, Canada, and the CN Tower.",
-      "credit_url": "https://www.guideoftheworld.net/canada.asp",
-      "keywords": "Canada cyberattacks checklist, Google Trends Canada, digital disruption",
-      "key_points": [
-        "Canada: 5K+ searches for the checklist",
-        "United States: 10K+ related searches",
-        "Figures are Google Trends volume buckets, not exact counts"
-      ],
-      "why": "When preparedness searches spike in two countries at once, it usually means people are reacting to a warning, an outage or a widely shared advisory.",
-      "body": [
-        "Canada's top story trend on Friday was preparedness, not pop culture. Searches for a Canada cyberattacks checklist were running at more than 5,000 in Canada, and the same material pulled more than 10,000 searches in the United States under a digital disruption checklist query, according to the Google Trends boards read on December 18.",
-        "Google publishes search volume in buckets such as 5K+ and 10K+, so those figures are ranges rather than exact counts. PulseWire reports them exactly as buckets to avoid overstating precision.",
-        "The cross-border interest shows how closely Canadian and American audiences follow each other's security guidance. Readers should rely on official government advisories for any steps they take at home or at work."
-      ]
-    },
-    {
-      "slug": "49ers-chargers-tops-google-trends-usa",
-      "title": "49ers vs Chargers Tops U.S. Google Trends With 500K+ Searches",
-      "dek": "The 49ers' Thursday-night win over the Chargers drove 500K+ searches in the United States, ahead of Real Madrid and the Congress veto fight.",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "NFL",
-        "49ers",
-        "Chargers",
-        "Google Trends"
-      ],
-      "published": "2026-12-18T05:50:00-05:00",
-      "source_name": "Google Trends Morning Brief (U.S. Trends board, Dec 18)",
-      "source_url": "https://blog.punkslack.com/google-trends-morning-brief-2026-12-18/",
-      "image": "football.jpg",
-      "alt": "A packed American football stadium at night under floodlights",
-      "caption": "File photo: An American football stadium at night. Illustrative photo.",
-      "credit_url": "https://www.weddenopnfl.com/",
-      "keywords": "49ers Chargers, Google Trends NFL, Thursday night football",
-      "key_points": [
-        "49ers-Chargers: 500K+ U.S. searches",
-        "Real Madrid Copa del Rey: 200K+",
-        "Congress veto override: 200K+"
-      ],
-      "why": "Search volume is a live measure of what America is actually talking about, and on Friday the scoreboard beat politics.",
-      "body": [
-        "American search interest on Friday was led by sport. The San Francisco 49ers' Thursday-night win over the Los Angeles Chargers generated more than 500,000 searches in the United States, according to the Google Trends board read on December 18.",
-        "Behind it came Real Madrid's Copa del Rey match at more than 200,000 searches, and Congress overriding a presidential veto on the Epstein files bill, also above 200,000. Google reports these figures in volume buckets, not exact counts.",
-        "PulseWire tracks these boards every hour to decide which stories readers are actively looking for, then verifies the underlying news before publishing."
-      ]
-    },
-    {
-      "slug": "australia-japan-ai-6g-telecom-summit",
-      "title": "Australia, Japan, Canada and U.S. Meet on AI, 6G and Network Security",
-      "dek": "Australia's major carriers are travelling to Japan for a closed-door meeting with Canada, the UK, the U.S. and Japan on AI, 6G standards and countering network security risks.",
-      "category": "Tech",
-      "country": "Australia",
-      "tags": [
-        "Australia",
-        "Japan",
-        "Canada",
-        "6G",
-        "AI",
-        "telecom"
-      ],
-      "published": "2026-12-18T05:30:00-05:00",
-      "source_name": "ChannelNews Australia",
-      "source_url": "https://www.channelnews.com.au/australian-government-carriers-head-to-japan-for-high-level-summit-on-ai-6g-and-chinas-expanding-security-attacks-on-networks/",
-      "image": "tokyo.jpg",
-      "alt": "Tokyo skyline at sunset with the Tokyo Tower",
-      "caption": "File photo: Tokyo, Japan, at sunset.",
-      "credit_url": "https://www.worldatlas.com/",
-      "keywords": "GCOT Japan meeting, AI 6G summit, Australia carriers Telstra Optus",
-      "key_points": [
-        "Telstra, Optus and TPG Vodafone travelling to Japan",
-        "Partners: Canada, UK, U.S. and Japan",
-        "Agenda: AI, 6G standards and network security"
-      ],
-      "why": "The countries that set 6G and AI network standards together will shape which vendors and rules the next decade of mobile networks follow.",
-      "body": [
-        "Australia's major carriers Telstra, Optus and TPG Vodafone are set to travel to Japan for a closed-door meeting with counterparts from Canada, the United Kingdom, the United States and Japan, alongside government officials, ChannelNews Australia reported.",
-        "The gathering, held under the Global Coalition on Telecommunications, is described as the first in-person meeting of the group. Talks are expected to cover artificial intelligence, emerging 6G standards and strategies to counter security risks in Western networks, including concerns about Chinese networking hardware.",
-        "Participants include Japan's communications ministry, Canada's innovation department and the U.S. National Telecommunications and Information Administration, underlining that this is a government-level standards discussion, not only an industry conference."
-      ]
-    },
-    {
-      "slug": "nvidia-chips-smuggled-senate-testimony-asia-tech",
-      "title": "Nvidia Chips 'Are Being Smuggled,' Jensen Huang Tells Senate",
-      "dek": "Nvidia chief Jensen Huang told a Senate hearing that chips are being smuggled, while in Japan Renesas plans to turn a shuttered Sharp LCD plant into AI server chip capacity.",
-      "category": "Tech",
-      "country": "Japan",
-      "tags": [
-        "Nvidia",
-        "Jensen Huang",
-        "Japan",
-        "China",
-        "semiconductors",
-        "AI"
-      ],
-      "published": "2026-12-18T05:10:00-05:00",
-      "source_name": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/?n_cid=NARAN1002",
-      "image": "chip.jpg",
-      "alt": "Close-up of a computer chip on a circuit board",
-      "caption": "File photo: A semiconductor chip on a circuit board. Illustrative photo.",
-      "credit_url": "https://www.shutterstock.com/image-photo/1470459002",
-      "keywords": "Nvidia chips smuggled, Jensen Huang Senate, Renesas Sharp AI chips",
-      "key_points": [
-        "Huang testified chips are being smuggled",
-        "Renesas to buy shuttered Sharp LCD plant",
-        "Plant would make chips for AI servers"
-      ],
-      "why": "AI chip controls sit at the centre of U.S.-China technology competition, and Japan's factory moves show allies building capacity at home.",
-      "body": [
-        "Nvidia chief executive Jensen Huang told a Senate hearing that the company's chips are being smuggled, Nikkei Asia reported in its Asia technology coverage this week. The testimony keeps export controls on advanced AI processors in the political spotlight in Washington.",
-        "In Japan, Renesas is set to buy a shuttered Sharp LCD plant to make chips for AI servers, another sign of Japanese industry converting older display capacity into semiconductor production as AI demand grows.",
-        "Together the two stories show both sides of the AI chip race: governments trying to control where the most powerful processors go, and manufacturers racing to build more supply. PulseWire labels this an Asia tech briefing rather than breaking news."
-      ]
-    },
-    {
-      "slug": "ford-recalls-343122-mustangs-airbag-defect",
-      "title": "Ford Recalls 343,122 Mustangs Over Passenger Airbag Door Defect",
-      "dek": "Ford is recalling 343,122 Mustangs over a passenger airbag door defect, reported early Friday morning Eastern Time.",
-      "category": "Local",
-      "country": "USA",
-      "tags": [
-        "Ford",
-        "Mustang",
-        "recall",
-        "auto safety"
-      ],
-      "published": "2026-12-18T04:50:00-05:00",
-      "source_name": "NewsPlain U.S. news",
-      "source_url": "https://newsplainapp.com/category/u-s",
-      "image": "mustang.jpg",
-      "alt": "An orange Ford Mustang driving on a winding road",
-      "caption": "File photo: A Ford Mustang on the road. Illustrative photo, not a recalled vehicle.",
-      "credit_url": "https://www.ford.hu/szemelyautok-szemelyszallitok/ford-performance",
-      "keywords": "Ford Mustang recall 343122, airbag door defect",
-      "key_points": [
-        "343,122 Mustangs recalled",
-        "Issue: passenger airbag door defect",
-        "Reported Dec 18, 5:43 AM ET"
-      ],
-      "why": "Airbag recalls matter because a defect can change how the bag deploys in a crash, so owners should check their VIN promptly.",
-      "body": [
-        "Ford is recalling 343,122 Mustangs over a passenger airbag door defect, according to U.S. news reports published early Friday at 5:43 a.m. Eastern Time.",
-        "Recall notices of this size usually mean dealers will inspect and repair affected cars at no charge to owners once parts and instructions are ready. The source report did not list model years, so owners should check their vehicle identification number through official Ford or safety-regulator recall tools rather than relying on headlines.",
-        "PulseWire will update this article if Ford or regulators publish model-year details and repair timing."
-      ]
-    },
-    {
-      "slug": "weather-top-google-search-usa-cold-snow",
-      "title": "'Weather' Is America's Top Google Search as Cold and Snow Return",
-      "dek": "Weather was the top trending Google search in the United States with a 100,000+ bucket, as cold and snow return in forecasts.",
-      "category": "Weather",
-      "country": "USA",
-      "tags": [
-        "weather",
-        "snow",
-        "Google Trends",
-        "winter"
-      ],
-      "published": "2026-12-18T04:30:00-05:00",
-      "source_name": "What's Most Searched (Google Trends tracker)",
-      "source_url": "https://whatsmostsearched.com/us/trending/",
-      "image": "snow.jpg",
-      "alt": "A snow-covered residential street during falling snow",
-      "caption": "File photo: Snow falling on a residential street. Illustrative photo.",
-      "credit_url": "http://www.natureworldnews.com/articles/60640/20240213/winter-storm-disrupts-travel-cancels-over-1-000-flights.htm",
-      "keywords": "weather Google search, snow forecast USA, winter storm",
-      "key_points": [
-        "'Weather' ranked No. 1 in U.S. trending searches",
-        "Volume bucket: 100,000+",
-        "Cold and snow returning in forecasts"
-      ],
-      "why": "When weather beats sport and politics in search, people are planning travel, school and work around the forecast.",
-      "body": [
-        "The single most searched trending term in the United States was simply weather, with Google Trends marking its approximate traffic at more than 100,000 searches, according to trend tracking updated on December 18.",
-        "Forecast coverage linked the spike to cold and snow returning, the kind of pattern that sends people checking hourly forecasts before commutes, flights and weekend plans. Google reports volume in buckets, so 100,000+ is a range, not an exact count.",
-        "PulseWire's weather coverage focuses on what readers are searching for and on official warnings. For safety decisions, always follow National Weather Service alerts for your exact location."
-      ]
-    },
-    {
-      "slug": "senate-passes-maps-act-drug-supply-chains",
-      "title": "Senate Passes MAPS Act to Map U.S. Drug Supply Chains",
-      "dek": "The Senate passed the MAPS Act by unanimous consent, requiring health officials to list essential medicines and assess risks from foreign suppliers including China and India.",
-      "category": "USA",
-      "country": "China",
-      "tags": [
-        "Senate",
-        "medicines",
-        "supply chain",
-        "China",
-        "India",
-        "health"
-      ],
-      "published": "2026-12-18T04:10:00-05:00",
-      "source_name": "NewKerala (USA news summary)",
-      "source_url": "https://www.newkerala.com/usa-news.php",
-      "image": "medicine.jpg",
-      "alt": "Pharmacy shelves stocked with medicine bottles",
-      "caption": "File photo: Medicine bottles on pharmacy shelves.",
-      "credit_url": "",
-      "keywords": "MAPS Act Senate, drug supply chain, essential medicines HHS",
-      "key_points": [
-        "Passed by unanimous consent",
-        "HHS must list essential medicines",
-        "Foreign supplier risks, including China and India, to be assessed"
-      ],
-      "why": "Many essential medicines depend on overseas ingredients, so mapping the supply chain is the first step to avoiding shortages.",
-      "body": [
-        "The U.S. Senate passed the MAPS Act by unanimous consent, requiring the Department of Health and Human Services to list essential medicines and assess risks from foreign suppliers, including China and India, reports said Friday.",
-        "Unanimous consent means no senator objected, a sign the measure drew broad support. The bill focuses on visibility: knowing which critical drugs depend on which overseas sources before a disruption becomes a shortage.",
-        "The legislation sits alongside wider U.S. efforts to secure supply chains for semiconductors, vehicles and medicines. PulseWire will follow the bill's next steps and any HHS list publication."
       ]
     }
   ]
