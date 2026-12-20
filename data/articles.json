@@ -1,58 +1,355 @@
 {
-  "updated": "2026-12-20T07:49:50-05:00",
+  "updated": "2026-12-20T12:32:00-05:00",
   "trending": [
     {
-      "term": "미국 시민권",
+      "term": "flyers vs bruins",
       "geo": "USA",
-      "bucket": "100+"
+      "bucket": "1000+"
     },
     {
-      "term": "vanessa trump",
-      "geo": "USA",
-      "bucket": "100+"
-    },
-    {
-      "term": "malik willis",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "rayo vallecano - málaga",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "charlton vs arsenal",
+      "term": "ajax",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "wegmans",
+      "term": "tj hockenson",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "national hockey league",
-      "geo": "Canada",
+      "term": "ajax fc",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "kc concepcion",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "piero hincapié",
+      "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "senators vs blackhawks",
-      "geo": "Canada",
-      "bucket": "500+"
-    },
-    {
-      "term": "adoption",
+      "term": "dolphins vs packers",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "gardien de but",
+      "term": "flyers vs bruins",
       "geo": "Canada",
-      "bucket": "500+"
+      "bucket": "200+"
+    },
+    {
+      "term": "ravens vs steelers",
+      "geo": "Canada",
+      "bucket": "200+"
+    },
+    {
+      "term": "browns vs giants",
+      "geo": "Canada",
+      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "top-u-s-posts-at-u-n-about-to-be-vacant-amid-turmoil-and-claims-of-racist-sexist-harassmen",
+      "title": "Top U.S. posts at U.N. about to be vacant amid turmoil and claims of racist, sexist harassment by top diplomat",
+      "dek": "The latest on USA: CBS News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRzJSNTl4WmxoWE5yVXBzc0FxX1Q2OE05U1dudC1Rc2tNaGsxY0Y4djI4Y2ctM285cEVTS3EwMTEtX2VJSzdCM3dfY2ZRYkE3YVNkOV9PUWI4YmFZcDhHWVVMRUxna0Y4Z3ZyX3EtLVQtWnBRZEd3OElYSXFJajA1bHMxaGwyYkFxTWwxTTFHb0s5ODRGTmNUcHBxdEstc2NJLS1KSQ?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: CBS News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by CBS News — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by CBS News so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: CBS News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from CBS News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "chips-export-controls-pass-senate-head-to-house-for-votes",
+      "title": "Chips Export Controls Pass Senate, Head to House for Votes",
+      "dek": "The latest on Senate: Bloomberg reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Senate",
+        "computer chips",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Senate, computer chips, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Senate: Bloomberg reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Bloomberg — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Senate is in focus for readers in USA right now. PulseWire links the original reporting by Bloomberg so every detail can be checked at the source.",
+      "body": [
+        "The latest on Senate: Bloomberg reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Bloomberg. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "major-winter-storm-heading-for-sask-environment-canada-warns",
+      "title": "Major winter storm heading for Sask., Environment Canada warns",
+      "dek": "The latest on storms: CBC reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Weather",
+      "country": "Canada",
+      "tags": [
+        "storms",
+        "Weather",
+        "Canada"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "CBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdFFuMG1pd09ZMHNwQzA4SFh4MnhCVWZmUWNyOVVvUjZQYUlRR3NNaGNtZkxzUmNrRGdidUgtUTRIV01aN3o1VTU2aXpNa1pCa1pocGJpV3RXdkhIcWh1aEJLX0l3dXBmbDNmT2YxMnZuVmtTUmI3RDN6amJSNkliaVVuQnBRanhMUjhpMk5sMm5hMTlzUHRhVE1OSkNzSF81eHc?oc=5",
+      "image": "snow.jpg",
+      "alt": "Snow falling in a city.",
+      "caption": "File photo: Snow falling in a city.",
+      "credit_url": "",
+      "keywords": "storms, Weather, Canada, Canada news, Weather news, PulseWire Global",
+      "key_points": [
+        "The latest on storms: CBC reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by CBC — the original reporting is linked at the end of this story.",
+        "Filed under Weather · Canada news, updated hourly as the story develops."
+      ],
+      "why": "storms is in focus for readers in Canada right now. PulseWire links the original reporting by CBC so every detail can be checked at the source.",
+      "body": [
+        "The latest on storms: CBC reporting on this weather story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from CBC. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "japan-out-new-zealand-in-how-the-best-value-holiday-spots-are-changing-for-australians",
+      "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+      "dek": "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Australia",
+      "country": "Australia",
+      "tags": [
+        "Australia"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQnFVeElxVUxQYlFCc3FCZjlUYklidWV1UTlxQjF2bzN5dXBwYUlBN01Vel9ncUQxMHdDalNlYjVpVURTUVNqdWI1MERYVlVhSUFXRG1DTmdEYXhWd0lJTVBYR0d6T0N3WWNIcFNzb1BoUmxuaVFEV2x3VmFjWlVFUEgwYzNJLWEwa0ZOZzZaTFd0YkJSbWgzMnlfYURNQ19KUjA4NUxqT2xCSzhLVzVYNVFOV2dWV3VhWnFlS05PaU40dTM2VWIyNkxLT3dMdw?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Australia, Australia news, PulseWire Global",
+      "key_points": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Guardian — the original reporting is linked at the end of this story.",
+        "Filed under Australia · Australia news, updated hourly as the story develops."
+      ],
+      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by The Guardian so every detail can be checked at the source.",
+      "body": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Guardian. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "japan-plans-fighter-jet-base-on-pacific-island-of-iwo-jima-report",
+      "title": "Japan Plans Fighter Jet Base on Pacific Island of Iwo Jima: Report",
+      "dek": "The latest on Japan: The Defense Post reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Japan",
+      "country": "Japan",
+      "tags": [
+        "Japan"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "The Defense Post",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOGJycnRwT1J1aHV3ZFVva2FKWEFyT2FwcC1sOTRpbDFueTBDelFUZTZ2eHh0a0hXbFVHbk42Tk9kelItQXZHV19DQTJEMTJCNFd2SEROeVp6cHlVN3R6TlFOa2YwdjhOLURzYWtkOXc0TkNxaTI0eVFqS293TGlyNGdkSjh3VmllQTFyMzZxMUxzSmo5S2FxY0h5SUJaTU1IVG50cV9lbw?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Japan, Japan news, PulseWire Global",
+      "key_points": [
+        "The latest on Japan: The Defense Post reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Defense Post — the original reporting is linked at the end of this story.",
+        "Filed under Japan · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Japan is in focus for readers in Japan right now. PulseWire links the original reporting by The Defense Post so every detail can be checked at the source.",
+      "body": [
+        "The latest on Japan: The Defense Post reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Defense Post. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
+      "title": "China Plans More Proactive Fiscal Policy for 2027, CCTV Says",
+      "dek": "The latest on China: Bloomberg reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "China",
+      "country": "China",
+      "tags": [
+        "China"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeTJWdWU5dm1wMVQ2c2JoYTZGWjBldks3aUFUWkI0QjJFcnp0Q2dRdG5aZ2lTbFRBNUhyTFhncWRwMHQzcTk1aUc4TGdsSmpTUkwyMFBfRXVxcEY0YlhFb2pKSDlZZXJCeDNGVVZlM1hyX2lua3dUTDRTMnkwMmp4enpNWTk5SjRDVnJwZXhrSDRQVUl5Y1ZhYjdKbUMzdm9fRHZjUnkxZlEzazJSS1ZV?oc=5",
+      "image": "connected-car.jpg",
+      "alt": "A connected electric car.",
+      "caption": "Illustrative photo: A connected electric car.",
+      "credit_url": "",
+      "keywords": "China, China news, PulseWire Global",
+      "key_points": [
+        "The latest on China: Bloomberg reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Bloomberg — the original reporting is linked at the end of this story.",
+        "Filed under China · China news, updated hourly as the story develops."
+      ],
+      "why": "China is in focus for readers in China right now. PulseWire links the original reporting by Bloomberg so every detail can be checked at the source.",
+      "body": [
+        "The latest on China: Bloomberg reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Bloomberg. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "administration-s-pro-trump-tv-ad-is-taxpayer-funded",
+      "title": "Administration's pro-Trump TV ad is taxpayer-funded",
+      "dek": "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Trump",
+        "USA"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEc3UWRPWjdaWkt2Wk9vcklvTkd3LUU0eEFHNnBTNGE1M01jZ1ZsczFwN0o1VjVmMk9rU3kxOUx5M1N2V1MtLVRqNjFfUXJYV0FQeFJSV3pBSEJ1Y2NFV29FMzFGLUxmVGVRa2tVVnhwM3hRYVhzSnFRM2YzUklyR3BjQm4xOUltenU0V2lRSHB2SzJlVmpMLV9lMHdGT2dJU3FBZG5FVVnSAa4BQVVfeXFMT2lPdUJtQ0JKMEs1aVhMMUFfOXFWRmxwZlBsSk9LYjFHX3pMamdNOUV6c1BNZnQwdGtVUzRTMS1IVzJoWjl4c3Z1elZtdWotY2MwazN5UzhQNGk1TGtnSGJhMzI3WUNlY3BlemEzWGlNMkpGNnFjNXZiZU1vQVZ3SFRPYklhZjN1ek4wWUN3ZUt4YUxMcDJpTmhGMjhaVkg4Wm0tMm9CbERyWnVENjNB?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "Trump, USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by ABC News - Breaking News, Latest News and Videos — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "Trump is in focus for readers in USA right now. PulseWire links the original reporting by ABC News - Breaking News, Latest News and Videos so every detail can be checked at the source.",
+      "body": [
+        "The latest on Trump: ABC News - Breaking News, Latest News and Videos reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from ABC News - Breaking News, Latest News and Videos. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "timoth-e-chalamet-makes-snl-plea-for-ai-safety-as-us-fears-surge",
+      "title": "Timothée Chalamet Makes ‘SNL’ Plea for AI Safety as US Fears Surge",
+      "dek": "The latest on Tech: Newsweek reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "Newsweek",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTlrWEVjYlp4aWtXWlVqTjFReHl2Rmk4RnVhSnN4dEVIUXJCaW1CTlRWdDhjbXE4ZkxaN3piZ2otVDJOM0djX1MyRUxheFVxbVROZjhVbFdoUVVPYzN0d29LMkd0dzl1NUZYYm1VR1c3UTVueWFmUXVzd204a1Q3SWlhNVdONWlGcmNndGxndU5pTUtWSkQtRG9TVlNZWWVz?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: Newsweek reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Newsweek — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in USA right now. PulseWire links the original reporting by Newsweek so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: Newsweek reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Newsweek. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "canada-exports-to-non-u-s-countries-soar-following-efforts-to-diversify-global-trade",
+      "title": "Canada exports to non-U.S. countries soar, following efforts to diversify global trade",
+      "dek": "The latest on Canada: CTV News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "CTV News",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS19remxQWXI3dHNMTFV5ck1teDUya21mX2RxU1N2S3dLQUNfTzlWOXhCZ3E1LTRhZ0trUWFwTGZRaGhUcTdkc2tBd2tjZVJWREtUbVQ2Y28zVENrSWdyU0JpX2E4dkE3dnBiSlJnZ3d0MWdwWm9ZYnVtV20ySXlSNFY3NmF5OVg0MVZuUVhYMVhIT3VBbU9vNEM2eW1VMi1hRW5meEJqUE1kVjZxd01DVHdKbFVPMlh5T1p1YWhOajNGTWE4SnYxa09BTU10dUxhamc?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on Canada: CTV News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by CTV News — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "Canada is in focus for readers in Canada right now. PulseWire links the original reporting by CTV News so every detail can be checked at the source.",
+      "body": [
+        "The latest on Canada: CTV News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from CTV News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "column-collingwood-was-birthplace-of-best-selling-canadian-poet",
+      "title": "COLUMN: Collingwood was birthplace of best-selling Canadian poet",
+      "dek": "The latest on Canada: Barrie News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada"
+      ],
+      "published": "2026-12-20T12:32:00-05:00",
+      "source_name": "Barrie News",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmpjTllJSm4xVmg4LVJmSnE3ellhZXUxa3BzZW9SX21sZnRsM2NuUUdpXzFjQlZOUTBPT2FqeGhqQmY2VzlUZUI0UTRZWWhNZHJsQ0hwTmRHRkJJU2dxWWVuZUt0LVc1YXdDVEpneHlQdUNsaHR1QThsWHZIWHdCcS1pRGRWLTN0NHZDQnNUak5sd1RvWmtzSkM3SUxld005UldvTjJJYXhjV29pODNWaw?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on Canada: Barrie News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Barrie News — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "Canada is in focus for readers in Canada right now. PulseWire links the original reporting by Barrie News so every detail can be checked at the source.",
+      "body": [
+        "The latest on Canada: Barrie News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Barrie News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "how-does-florida-state-university-rank-among-america-s-best-colleges",
       "title": "How Does Florida State University Rank Among America's Best Colleges?",
