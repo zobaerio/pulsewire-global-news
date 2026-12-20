@@ -1,58 +1,357 @@
 {
-  "updated": "2026-12-20T01:35:25-05:00",
+  "updated": "2026-12-20T07:49:50-05:00",
   "trending": [
     {
-      "term": "doomsday post credit scene how many",
-      "geo": "USA",
-      "bucket": "5000+"
-    },
-    {
-      "term": "hugh jackman",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "is doom a tony stark variant",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "ethan hawke",
+      "term": "미국 시민권",
       "geo": "USA",
       "bucket": "100+"
     },
     {
-      "term": "olivia rodrigo tour",
+      "term": "vanessa trump",
+      "geo": "USA",
+      "bucket": "100+"
+    },
+    {
+      "term": "malik willis",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "rayo vallecano - málaga",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "charlton vs arsenal",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "sicario",
+      "term": "wegmans",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "does doomsday have a post credit scene",
+      "term": "national hockey league",
       "geo": "Canada",
       "bucket": "500+"
     },
     {
-      "term": "snow storm weather forecast",
+      "term": "senators vs blackhawks",
       "geo": "Canada",
-      "bucket": "2000+"
+      "bucket": "500+"
     },
     {
-      "term": "dinghy",
+      "term": "adoption",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "heather locklear",
+      "term": "gardien de but",
       "geo": "Canada",
-      "bucket": "200+"
+      "bucket": "500+"
     }
   ],
   "articles": [
+    {
+      "slug": "how-does-florida-state-university-rank-among-america-s-best-colleges",
+      "title": "How Does Florida State University Rank Among America's Best Colleges?",
+      "dek": "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Oa1hhWjB1VnZlTTV0LWpyQ1paUDgtaHJxSzFKR0x6X19nVXZGX2paaExrU2VWY24wRFNDT2tJUTA3VmlMNUt5bE1XREVHSTZtS3IwR2FMZkRydExvSXFsX3ZTWUN1a0FjYWF1YXdBUWhqUnhD?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by U.S. News & World Report — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by U.S. News & World Report so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: U.S. News & World Report reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from U.S. News & World Report. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "new-york-city-public-schools-banning-ai-use-through-middle-school-starting-this-year",
+      "title": "New York City Public Schools banning AI use through middle school starting this year",
+      "dek": "The latest on Tech: ABC News - Breaking News, Latest News and Videos reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "ABC News - Breaking News, Latest News and Videos",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVFUVERKNGMyTDlwWUQ2Z29SYldYc1pyRHZvZHNFXzhsRFVROWE2T05vZ3lfLUE3Nm5tYWtxbU9fZVhIMUNXWFZ0aktrTHBUNHlFQll2QW94ZGdBbWFUT0tUcElMT1NMb2VkNDM3NkN4ZGYtb3E0eThhVHhsbkZkZEJLM2RSM2d1M3piNThHQWp4QzRDZjJfdl9qM0nSAaIBQVVfeXFMTl9KZ3YzOW9vdV9PcWhjTmV6bDZxTjZZYmRtZmNKdXRaenlXbEhETXZrRXVPdFJFZFNlcUM3WTZwRl9KS3VMWndXZS04NW53Vy1rUlFiWlkyRThhamNiVEg5bEdrOFBGYXFpelNnRUtLN2hLUWxxZjZoekhueHRjLUJ4aVJrNEFqSWtDUnNTVDlJSkxXM043R1lDbFdBME13ZHJ3?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: ABC News - Breaking News, Latest News and Videos reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by ABC News - Breaking News, Latest News and Videos — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in USA right now. PulseWire links the original reporting by ABC News - Breaking News, Latest News and Videos so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: ABC News - Breaking News, Latest News and Videos reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from ABC News - Breaking News, Latest News and Videos. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "why-is-the-job-market-so-bad-right-now-2026-data",
+      "title": "Why is the job market so bad right now? 2026 data",
+      "dek": "The latest on Business: Revelio Labs reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "Business",
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "Revelio Labs",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hYVZPbzA2WVFycUNSV28xQ1dlazhxVW11RWVXVUVDVkdiV3VKRHA4SnNBeUQ1QTFSd2FORThXVzZTWFVSQWgwQkF0elNqTEkxekt3NlVkWFZORjFubzBlbDlmXzliamsxN3dhRzA3eGR0dw?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "Business, USA, USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Business: Revelio Labs reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Revelio Labs — the original reporting is linked at the end of this story.",
+        "Filed under Business · USA news, updated hourly as the story develops."
+      ],
+      "why": "Business is in focus for readers in USA right now. PulseWire links the original reporting by Revelio Labs so every detail can be checked at the source.",
+      "body": [
+        "The latest on Business: Revelio Labs reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Revelio Labs. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "best-dfs-apps-ranked-december-2026-top-daily-fantasy-sites-apps",
+      "title": "Best DFS Apps Ranked December 2026: Top Daily Fantasy Sites & Apps",
+      "dek": "The latest on Sports: Goal.com reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "Sports",
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "Goal.com",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wdzRIQ2xWR2tDeEdxaXdvX2NvNnhVSkVUQzNnU3MzWmc3SVc3Qmg4VVU4YXdFMXpoUUZkTHhrVEprNjBuZ2xBQkt4ZkNnM2NUTjlLbS16b0FZOThvNXpMcjhidUJTRy1jZHVUUjY1MFhjVkFXeXk5M0J3dXpnMzg?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "Sports, USA, USA news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on Sports: Goal.com reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Goal.com — the original reporting is linked at the end of this story.",
+        "Filed under Sports · USA news, updated hourly as the story develops."
+      ],
+      "why": "Sports is in focus for readers in USA right now. PulseWire links the original reporting by Goal.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on Sports: Goal.com reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Goal.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ap-top-stories-december-20",
+      "title": "AP Top Stories December 20",
+      "dek": "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "Yahoo News Canada",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14YnJzV1g1MnJTbUlXejZXTzVVTTlzSjBhQ1ZfQkRJbGdNMnBOZ2NHd1pfU3habG5kRE82eFhPeDBYUWhaVUhWcGRsbVJhYURhWnlXSmgwWWJkSXhtMHo3VXFqMEgxT0x3Q3ctMTJXTXh6MnRQcVE?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Yahoo News Canada — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "Canada is in focus for readers in Canada right now. PulseWire links the original reporting by Yahoo News Canada so every detail can be checked at the source.",
+      "body": [
+        "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Yahoo News Canada. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "cyberattack-hits-australia-s-home-affairs-department",
+      "title": "Cyberattack hits Australia’s Home Affairs Department",
+      "dek": "The latest on cybersecurity: Al Jazeera reporting on this tech story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "Australia",
+      "tags": [
+        "cybersecurity",
+        "Tech",
+        "Australia"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRXRYZkhqR1FUMDN6ay1NS0NiOTZ1RlFQbXh6OGJnNDNZcGdGdWF4cjZLSnRaUEpHQV82ZmVySlBtellXWXpsem5Ydm84TDlrVjBXQlRzZmlhWTVwSm8zMlZpNS1Ob3JwNXNBOWRjZTI4QzEwQU9fZE9GdXJ2aV9tV2xKVUYzYlBWU2ZJNTJxTS1kam1xUkxSRtIBngFBVV95cUxQV1pJazNGcTZTZTZQSG1mYzV5WEpkOEE3VWJqTmNGREtpZFVBTjJNWnM5d0p0WUk4NmF1VDNPZnV3QnlZcDktd29CeUJvZWY0ZXZIbzVTN0ZUSzU1UjF2X3VuczQ5T3VhMmc0NHQ4UWZCQzdYdG1HUmFWN0xPQjNsejdENjhBWm51WG1QT1dTdDhUVS1tU0xsVUN1a2dZQQ?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "cybersecurity, Tech, Australia, Australia news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on cybersecurity: Al Jazeera reporting on this tech story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Al Jazeera — the original reporting is linked at the end of this story.",
+        "Filed under Tech · Australia news, updated hourly as the story develops."
+      ],
+      "why": "cybersecurity is in focus for readers in Australia right now. PulseWire links the original reporting by Al Jazeera so every detail can be checked at the source.",
+      "body": [
+        "The latest on cybersecurity: Al Jazeera reporting on this tech story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Al Jazeera. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "huang-exit-poses-uncertainty-for-nvidia-s-deep-ties-with-japan",
+      "title": "Huang exit poses uncertainty for Nvidia’s deep ties with Japan",
+      "dek": "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Japan",
+      "country": "Japan",
+      "tags": [
+        "Nvidia",
+        "Japan"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "朝日新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MbURoNHZBeGtoSTlFZnlibmx3Ni1Xc2JyX29fVlBBMHhwODg0QUwtWmtuZnNrdmYwcE44bUw2a0JRM2xtYURaU1hPMGUzdzZ0N3BMSnQ2YTRLNGZDZ2c?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Nvidia, Japan, Japan news, PulseWire Global",
+      "key_points": [
+        "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by 朝日新聞 — the original reporting is linked at the end of this story.",
+        "Filed under Japan · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Nvidia is in focus for readers in Japan right now. PulseWire links the original reporting by 朝日新聞 so every detail can be checked at the source.",
+      "body": [
+        "The latest on Nvidia: 朝日新聞 reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from 朝日新聞. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "world-badminton-champion-shi-yuqi-outlasts-robot-in-real-world-ai-showdown",
+      "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown",
+      "dek": "The latest on Tech: South China Morning Post reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "China",
+      "tags": [
+        "Tech",
+        "China"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1dmN3Z0Sjd5QXZicFdLeEtlaVJQOE1JbzhrdlE1Nmx6TlpDakMydFViQ1RnUUZvQTRqbWJuMkZiTVV0aHc4NmhzMUNMR29Zcmwyb013dGRoNHcwMm9NakRvQ2F5U21rcmY3YVZIMmhCMFljNElNX09NaVBMUUItMFplVFk2YjgtNmtsTjY1R1F2NnR6TDZXX2VuSFB0aE5TWjRCTEh3UUV3V2o0TFpnQzRxWjVYYXRlRFkydnpDdnlVam03VFJKZUFR0gHKAUFVX3lxTFBLTG5adWJCVnkxLWstTlItSlNSazRsYTBhSzNVZmxQWkNsTTh0RTAybUR3RjdpUGV2Q280MkJ1aGRCNi11a3ZESzIzY1NCd3YtX0dKNERCMWZicXp0dlhERnVXdmdVT1ZYUlM1VGR6ZHJXbHJwVjl6WWFvbHRHSEtDclJ5TXZyZ1d6eWpCaERZZmJZaE5ha1k4dGVEeWZ3X0ZkLVM5RDFldC1wcHpxLVczLXBIcWRqcEQwaGFCSWlhRFdMMEVOQ3NsWVE?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, China, China news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: South China Morning Post reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by South China Morning Post — the original reporting is linked at the end of this story.",
+        "Filed under Tech · China news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in China right now. PulseWire links the original reporting by South China Morning Post so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: South China Morning Post reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from South China Morning Post. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "us-pain-at-the-pump-worsens-after-more-us-iran-fighting-lifts-oil-prices",
+      "title": "US Pain at the Pump Worsens After More US-Iran Fighting Lifts Oil Prices",
+      "dek": "The latest on Iran: EnergyNow.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Iran",
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "EnergyNow.com",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY0lMbnZ0dUdpSkN1VTNPZm5TMlNLVVBsTkVrRUE3TUhPdE9McXlEWGp0Tkpsc3d2S1I3dF95QkFhTHFKMldlRXNSWmJqR2hpYjNOOXlGcHBZS09qdy0zSHg3bGM2bWpXSXNGdUNOWnpLT0hpRVRCajRBR0NQRlhDTU53MzlYZk5hcS14QnM3YzJXazhTLVlTQkc4eTBKcVhFSUZzUy1n?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "Iran, USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on Iran: EnergyNow.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by EnergyNow.com — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "Iran is in focus for readers in USA right now. PulseWire links the original reporting by EnergyNow.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on Iran: EnergyNow.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from EnergyNow.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "the-push-is-on-for-ai-regulations-and-oversight-who-will-it-protect-and-who-will-it-benefi",
+      "title": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit?",
+      "dek": "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-20T07:49:50-05:00",
+      "source_name": "reflector.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVR5VWFzRGJRV05ZRXJ6UnJyaEZJaGhMelFCRUtHOXY2bDF6RGVMYVRXSmRYeDRnSnc3WG5SNDluS2lpcTB2dXRVTDktSXRtZ2ZrTkFZaUpKX1o0ZFNFbDctQTRjQUxYYWJsNEQyQ1UwU29Pc1hRcVptLWo5bWNUME92c1Yxdm1Yb1hSZHFZUkIybktQd1FScE5Nd3ZGZHhUU2hsVTd4SWpCRGZVRGUteC0zbGY5MmRscUhqbU83ZVh5bTJZZzJiMmx4RFpfTW5VeHI4SjI2d01QNlFzUFEyaXRLYzJkR0F0OTFoOXViQkpwbDY0SG1maA?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by reflector.com — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in USA right now. PulseWire links the original reporting by reflector.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from reflector.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "trump-administration-bypasses-congress-to-advance-nearly-7-billion-in-arms-to-israel",
       "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
