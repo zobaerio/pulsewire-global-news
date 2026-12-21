@@ -13,7 +13,23 @@ DIST = os.path.join(ROOT, "dist")
 cfg = json.load(open(os.path.join(ROOT, "config.json")))
 data = json.load(open(os.path.join(ROOT, "data/articles.json")))
 ART = sorted(data["articles"], key=lambda a: a["published"], reverse=True)
-TRENDING = data.get("trending", [])
+def _english_term(t):
+    letters=[c for c in t if c.isalpha()]
+    return bool(letters) and sum(c.isascii() for c in letters)/len(letters)>=0.9
+TRENDING = sorted([t for t in data.get("trending", []) if _english_term(t.get("term",""))],
+                  key=lambda x: 0 if x.get("geo")=="USA" else 1)
+_seen=set(); TRENDING=[t for t in TRENDING if not (t["term"].lower() in _seen or _seen.add(t["term"].lower()))][:10]
+# USA topical hubs: only where real coverage exists (no thin doorway pages)
+USA_HUBS=[
+ ("politics","U.S. Politics",r"trump|senate|congress|white house|election|supreme court|biden|governor|democrat|republican|immigr|visa|border",
+  "U.S. politics news: the White House, Congress, elections, immigration and the Supreme Court, updated hourly from Google Trends and named sources."),
+ ("economy","U.S. Economy",r"inflation|jobs|economy|stock|market|tariff|federal reserve|mortgage|gas price|unemployment|oil price|gold",
+  "U.S. economy news: inflation, jobs, markets, tariffs, housing and gas prices, updated hourly with named sources."),
+ ("technology","U.S. Technology & AI",r"\bai\b|openai|anthropic|nvidia|chip|semiconductor|cyber|software|apple|google|microsoft|tesla|spacex",
+  "U.S. technology and AI news: artificial intelligence, chips, cybersecurity and the biggest American tech companies, updated hourly."),
+ ("sports","U.S. Sports",r"nfl|nba|mlb|nhl|football|basketball|baseball|playoff|championship|olympic",
+  "U.S. sports news: NFL, NBA, MLB, NHL and championship coverage updated hourly from named sources."),
+]
 BASE = cfg["base_url"].rstrip("/")
 SITE = cfg["site_name"]
 CATEGORIES = ["Top Stories","USA","Canada","Australia","Japan","China","Tech","Business","Sports","Entertainment","Local","Weather"]
@@ -73,11 +89,12 @@ def extract_entities(title):
 def normalize_article(a):
     title=a["title"].strip(); a["title"]=title
     ents=extract_entities(title)
-    raw=[t.strip() for t in a.get("tags",[]) if t and t.strip().lower() not in ("breaking news",)]
+    generic={"breaking news",a["category"].lower(),a["country"].lower(),"top stories","local","entertainment"}
+    raw=[t.strip() for t in a.get("tags",[]) if t and t.strip().lower() not in generic]
     tags=[]
-    for t in ents+raw+[a["category"],a["country"]]:
+    for t in ents+raw:
         if t and t.lower() not in [x.lower() for x in tags]: tags.append(t)
-    a["tags"]=tags[:6]
+    a["tags"]=(tags or [a["category"]])[:6]
     a["entities"]=ents
     dek=(a.get("dek") or "").strip()
     if not dek or dek.lower().startswith(title.lower()) or (title.lower() in dek.lower() and len(dek)<len(title)+60):
@@ -109,7 +126,7 @@ TAG_PAGES={slugify(t):(t,[a for a in ART if t in a["tags"]])
 POPULAR_TAGS=sorted(TAG_PAGES.values(),key=lambda x:-len(x[1]))[:12]
 def hashtags(a):
     out=["#PulseWire"]
-    for t in a["tags"]:
+    for t in a["tags"]+[a["country"]]:
         words=t.split()
         h="#"+re.sub(r"[^A-Za-z0-9]","", "".join(w if (w.isupper() or any(c.isupper() for c in w[1:])) else w.capitalize() for w in words))
         if len(h)>2 and h not in out: out.append(h)
@@ -170,11 +187,12 @@ def jsonld(objs):
 ORG = {"@type":"NewsMediaOrganization","@id":BASE+"/#organization","name":SITE,"url":BASE+"/",
        "slogan":cfg["tagline"],"logo":{"@type":"ImageObject","url":BASE+"/assets/img/og-default.jpg","width":1200,"height":675},"ethicsPolicy":BASE+"/editorial-policy/","masthead":BASE+"/author/pulsewire-newsroom/",
        "publishingPrinciples":BASE+"/editorial-policy/","correctionsPolicy":BASE+"/corrections/",
-       "areaServed":["US","CA","AU","JP","CN"]}
+       "areaServed":["US","CA","AU","JP","CN"],"sameAs":["https://www.facebook.com/profile.php?id=61597705023092"],"knowsAbout":["United States news","U.S. politics","U.S. economy","artificial intelligence","technology","sports","weather"],"contactPoint":{"@type":"ContactPoint","contactType":"editorial","url":BASE+"/contact/"}}
 WEBSITE = {"@type":"WebSite","@id":BASE+"/#website","url":BASE+"/","name":SITE,"publisher":{"@id":BASE+"/#organization"},
            "inLanguage":"en-US","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":BASE+"/search/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
 
-def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", extra_ld=None, noindex=False, keywords="", article=None):
+def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", extra_ld=None, noindex=False, keywords="", article=None, preload_image=""):
+    if len(desc)>165: desc=desc[:162].rsplit(" ",1)[0]+"…"
     url = BASE + path
     ld = [ORG, WEBSITE] + (extra_ld or [])
     ads = (f'<meta name="google-adsense-account" content="{esc(ADS_ID)}">'
@@ -208,12 +226,16 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{esc(BASE+image)}">
 <meta property="og:image:alt" content="{esc(title)}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{esc(BASE+image)}">
 <meta name="twitter:image:alt" content="{esc(title)}">
 <meta name="theme-color" content="#0a1f44">
+{('<link rel="preload" as="image" fetchpriority="high" href="'+esc(preload_image)+'">') if preload_image else ''}
 <link rel="preconnect" href="https://www.googletagmanager.com">
 <link rel="dns-prefetch" href="https://bauval.org">
 {('<meta property="article:published_time" content="'+esc(article['published'])+'">'
@@ -255,6 +277,7 @@ def header(active=""):
 """
 
 def footer():
+    hub_footer="".join(f'<li><a href="/usa/{slug}/">{esc(name)} news</a></li>' for slug,name,pat,desc in USA_HUBS)
     cats = "".join(f'<li><a href="/category/{slugify(c)}/">{esc(c)} news</a></li>' for c in CATEGORIES)
     return f"""<footer class="site-footer"><div class="wrap foot-grid">
 <div><p class="foot-brand">{esc(SITE)}</p><p>{esc(cfg['tagline'])} AI-written from named sources, rewritten in original words and linked for verification. No invented quotes, numbers or photos.</p></div>
@@ -264,7 +287,7 @@ def footer():
 <li><a href="/corrections/">Corrections</a></li><li><a href="/faq/">FAQ</a></li>
 <li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms/">Terms</a></li>
 <li><a href="/contact/">Contact</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
-<nav aria-label="Popular topics"><h2>Popular topics</h2><ul class="foot-tags">{''.join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' for t,_ in POPULAR_TAGS)}</ul></nav>
+<nav aria-label="Popular topics"><h2>U.S. hubs</h2><ul>{hub_footer}</ul><h2>Popular topics</h2><ul class="foot-tags">{''.join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' for t,_ in POPULAR_TAGS)}</ul></nav>
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
 </div><div class="wrap foot-editions"><span>Editions:</span>{''.join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)}</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
@@ -289,7 +312,7 @@ def meta_line(a):
     return f'<p class="meta"><span class="meta-time">{esc(rel_time(a))}</span> · {esc(fmt_time(a))} · Source: {esc(a["source_name"])}</p>'
 
 def small_card(a):
-    return f"""<article class="small-card"><a class="small-thumb" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" loading="lazy" decoding="async"></a>
+    return f"""<article class="small-card"><a class="small-thumb" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" width="96" height="72" loading="lazy" decoding="async"></a>
 <div><p class="kicker"><a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a></p>
 <h3><a href="{art_url(a)}">{esc(a['title'])}</a></h3>{meta_line(a)}</div></article>"""
 
@@ -369,6 +392,9 @@ def build():
     lw,lh = dims(lead)
     def by_cat(c): return [a for a in ART if a["category"]==c or a["country"]==c]
     world = [a for a in ART if a["country"] in ("Canada","Australia","Japan","China")]
+    def hub_items(pat): return [a for a in ART if a["country"]=="USA" and re.search(pat,a["title"]+" "+" ".join(a["tags"]),re.I)]
+    HUBS=[(slug,name,desc,hub_items(pat)) for slug,name,pat,desc in USA_HUBS]
+    HUBS=[h for h in HUBS if len(h[3])>=3]
     why_band = "".join(f'<article class="why-card"><p class="kicker">{esc(a["category"])} · Why it matters</p><h3><a href="{art_url(a)}">{esc(a["title"])}</a></h3><p>{esc(a["why"])}</p></article>' for a in ART[1:4])
     home_body = f"""<main id="main" class="wrap">
 <section class="hero-grid">
@@ -386,6 +412,7 @@ def build():
 <div class="section-head"><h2>Latest headlines</h2><a class="section-more" href="/category/top-stories/">All top stories <span aria-hidden="true">›</span></a></div>
 <div class="latest-grid">{''.join(list_item(a) for a in rest[4:10])}</div></section>
 {ad_slot('in_feed')}
+<section class="hub-strip" aria-label="U.S. news hubs"><h2 class="sr">U.S. news hubs</h2>{''.join(f'<a class="hub-chip" href="/usa/{slug}/">{esc(name)} <span>{len(items)} stories</span></a>' for slug,name,desc,items in HUBS)}</section>
 {section_block("USA", "/category/usa/", by_cat("USA"))}
 {section_block("Tech", "/category/tech/", by_cat("Tech"))}
 <section class="why-band" aria-label="Why it matters"><div class="section-head"><h2>Why it matters</h2></div>
@@ -399,14 +426,14 @@ def build():
 </main>"""
     page("/", f"{SITE} — U.S. News, World News, Tech, Business and Sports Updated Hourly",
          "PulseWire Global brings hourly U.S. news plus Canada, Australia, Japan and China coverage: politics, tech, business, sports, local news and weather, rewritten in original words with named sources.",
-         home_body, extra_ld=[{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+art_url(a),"name":a["title"]} for i,a in enumerate(ART[:10])]}], keywords="US news, breaking news, world news, Google Trends, Canada news, Australia news, Japan news, China news")
+         home_body, extra_ld=[{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":i+1,"url":BASE+art_url(a),"name":a["title"]} for i,a in enumerate(ART[:10])]}], keywords="US news, breaking news, world news, Google Trends, Canada news, Australia news, Japan news, China news", preload_image=img_url(lead))
 
     # articles
     for a in ART:
         w,h = dims(a)
         def _rel_score(x):
             return (3*len(set(t.lower() for t in x["tags"]) & set(t.lower() for t in a["tags"]))
-                    + (2 if x["category"]==a["category"] else 0) + (1 if x["country"]==a["country"] else 0))
+                    + (2 if x["category"]==a["category"] else 0) + (2 if x["country"]==a["country"]=="USA" else (1 if x["country"]==a["country"] else 0)))
         related = sorted([x for x in ART if x["slug"]!=a["slug"]], key=_rel_score, reverse=True)[:4]
         paras = "".join(f"<p>{esc(p)}</p>" for p in a["body"])
         # insert in-article ad after first paragraph
@@ -425,6 +452,19 @@ def build():
             "publisher":{"@id":BASE+"/#organization"},"mainEntityOfPage":BASE+art_url(a),
             "articleSection":a["category"],"keywords":a.get("keywords",""),"inLanguage":"en-US",
             "isAccessibleForFree":True,"citation":a["source_url"],"thumbnailUrl":BASE+img_url(a),"wordCount":sum(len(p.split()) for p in a["body"]),"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".dek",".keypoints"]}}
+        topic0 = a["tags"][0] if a["tags"] else a["category"]
+        hub_links = "".join(f'<a href="/usa/{slug}/">{esc(name)}</a>' for slug,name,desc,items in HUBS
+                            if a["country"]=="USA" and a in items)
+        more_links = (f'<a href="/tag/{slugify(topic0)}/">More {esc(topic0)} news</a>' if slugify(topic0) in TAG_PAGES else "") + \
+                     f'<a href="/category/{slugify(a["category"])}/">More {esc(a["category"])} news</a>' + \
+                     f'<a href="/country/{slugify(a["country"])}/">{esc(a["country"])} edition</a>' + hub_links
+        faq_items=[(f"What happened in the {topic0} story?", a["dek"]),
+                   ("Why does this story matter?", a["why"]),
+                   ("Where can I read the original reporting?",
+                    f"This PulseWire brief is based on reporting by {a['source_name']}. The original source is linked at the end of the article so every detail can be verified.")]
+        faq_html_art="".join(f"<section><h3>{esc(q)}</h3><p>{esc(ans)}</p></section>" for q,ans in faq_items)
+        faq_ld={"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":ans}} for q,ans in faq_items]}
+        usa_more=[x for x in ART if x["country"]=="USA" and x["slug"]!=a["slug"] and x not in related][:3] if a["country"]=="USA" else []
         body = f"""<main id="main" class="wrap article-wrap"><article class="story">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> › <span>{esc(a['country'])}</span></nav>
 <p class="kicker">{esc(a['category'])} · {esc(a['country'])} news</p>
@@ -444,11 +484,13 @@ def build():
 <p class="source">Source: <a href="{esc(a['source_url'])}" rel="noopener">{esc(a['source_name'])}</a>. This story was AI-written from the named source and rewritten in original words. Read the original reporting at the source link.</p>
 <ul class="tags" aria-label="Topics">{tags}</ul>
 <p class="hashtags">{esc(" ".join(hash_list))}</p>
-</article><section aria-label="Related stories"><div class="section-head related-head"><h2>Related stories</h2></div>
+<nav class="more-links" aria-label="More coverage">{more_links}</nav>
+<section class="story-faq" aria-label="Questions and answers"><h2>{esc(topic0)}: questions and answers</h2>{faq_html_art}</section>
+</article>{('<section aria-label="More U.S. news"><div class="section-head related-head"><h2>More U.S. news</h2><a class="section-more" href="/country/usa/">USA edition ›</a></div><div class="grid">'+''.join(card(x) for x in usa_more)+'</div></section>') if usa_more else ''}<section aria-label="Related stories"><div class="section-head related-head"><h2>Related stories</h2></div>
 <div class="grid">{''.join(card(x) for x in related)}</div></section></main>"""
         page(art_url(a), f"{a['title']} | {SITE}", a["dek"], body, image=img_url(a), typ="article",
-             keywords=a.get("keywords",""), active=a["category"], article=a,
-             extra_ld=[ld_article, breadcrumb([("Home","/"),(a["category"],f"/category/{slugify(a['category'])}/"),(a["title"],art_url(a))])])
+             keywords=a.get("keywords",""), active=a["category"], article=a, preload_image=img_url(a),
+             extra_ld=[ld_article, faq_ld, breadcrumb([("Home","/"),(a["category"],f"/category/{slugify(a['category'])}/"),(a["title"],art_url(a))])])
 
     # category + country pages
     def listing(path, title, desc, items, active="", seo_title=None):
@@ -464,7 +506,10 @@ def build():
         body = f"""<main id="main" class="wrap"><div class="section-hero"><p class="kicker">PulseWire Global</p><h1>{esc(title)}</h1><p class="dek">{esc(desc)}</p></div>
 {ad_slot('leaderboard')}{content}</main>"""
         page(path, seo_title or f"{title} | {SITE}", desc, body, active=active,
-             extra_ld=[breadcrumb([("Home","/"),(title,path)]),
+             extra_ld=[{"@type":"CollectionPage","@id":BASE+path+"#page","name":title,"description":desc,
+                        "url":BASE+path,"inLanguage":"en-US","isPartOf":{"@id":BASE+"/#website"},
+                        "publisher":{"@id":BASE+"/#organization"}},
+                       breadcrumb([("Home","/"),(title,path)]),
                         {"@type":"ItemList","name":title,"itemListElement":[
                             {"@type":"ListItem","position":i+1,"url":BASE+art_url(x),"name":x["title"]}
                             for i,x in enumerate(items[:20])]}])
@@ -478,6 +523,11 @@ def build():
         listing(f"/country/{slugify(c)}/", f"{c} News",
                 f"Latest news for readers in {c}: national, local, tech, business and sports stories updated hourly with named sources.",
                 items, seo_title=f"{c} Edition — National, Local and Trending News | {SITE}")
+
+    # USA topical hubs (real coverage only, >=3 stories)
+    for slug,name,desc,items in HUBS:
+        listing(f"/usa/{slug}/", name, desc, items, active="USA",
+                seo_title=f"{name} News Headlines, Updated Hourly | {SITE}")
 
     # tag / topic pages (only topics with 2+ stories, to avoid thin pages)
     for tslug,(tname,titems) in sorted(TAG_PAGES.items()):
@@ -541,7 +591,7 @@ def write_feeds():
     urls = [p for p in PAGES if p not in ("/search/","/saved/")]
     def lastmod(p):
         for a in ART:
-            if art_url(a)==p: return dt(a).date().isoformat()
+            if art_url(a)==p: return a["published"]
         if p.startswith("/tag/") and p.split("/")[2] in TAG_PAGES:
             return TAG_PAGES[p.split("/")[2]][1][0]["published"][:10]
         return ART[0]["published"][:10]
@@ -551,7 +601,7 @@ def write_feeds():
         freq = "hourly" if p=="/" or p.startswith(("/news/","/category/","/country/")) else "daily"
         img = ""
         for a in ART:
-            if art_url(a)==p: img = f"<image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title></image:image>"
+            if art_url(a)==p: img = f"<image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title><image:caption>{xesc(a['caption'])}</image:caption></image:image>"
         sm.append(f"<url><loc>{xesc(BASE+p)}</loc><lastmod>{lastmod(p)}</lastmod><changefreq>{freq}</changefreq><priority>{pri}</priority>{img}</url>")
     sm.append("</urlset>"); write("sitemap.xml","\n".join(sm))
     # news sitemap: articles from last 2 days (Google News rule)
@@ -582,6 +632,7 @@ def write_feeds():
 - [Top Stories]({BASE}/category/top-stories/)
 - [USA]({BASE}/category/usa/) - [Canada]({BASE}/category/canada/) - [Australia]({BASE}/category/australia/) - [Japan]({BASE}/category/japan/) - [China]({BASE}/category/china/)
 - [Tech]({BASE}/category/tech/) - [Business]({BASE}/category/business/) - [Sports]({BASE}/category/sports/) - [Local]({BASE}/category/local/) - [Weather]({BASE}/category/weather/)
+- USA hubs: [U.S. Politics]({BASE}/usa/politics/) - [U.S. Economy]({BASE}/usa/economy/) - [U.S. Technology & AI]({BASE}/usa/technology/) - [U.S. Sports]({BASE}/usa/sports/)
 - [E-Paper]({BASE}/e-paper/) - [FAQ]({BASE}/faq/) - [Editorial policy]({BASE}/editorial-policy/)
 
 ## Popular topics
@@ -852,6 +903,18 @@ figcaption{font-size:.83rem;color:var(--muted);margin-top:7px;line-height:1.45}
 .foot-editions{display:flex;gap:18px;flex-wrap:wrap;border-top:1px solid #2a4470;margin-top:26px;padding-top:16px;font-size:.92rem}
 .foot-editions span{color:#93a7cc;text-transform:uppercase;letter-spacing:.1em;font-size:.75rem;align-self:center}
 .foot-base{border-top:1px solid #2a4470;margin-top:16px;padding-top:13px;font-size:.87rem;color:#aebedd}
+.hub-strip{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
+.hub-chip{border:1.5px solid var(--navy);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:700;color:var(--navy)}
+[data-theme=dark] .hub-chip{color:#fff;border-color:#47608f}
+.hub-chip span{color:var(--muted);font-weight:600;font-size:.85rem}
+.hub-chip:hover{border-color:var(--red);color:var(--red)}
+.more-links{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+.more-links a{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 15px;text-decoration:none;font-weight:700;font-size:.92rem}
+.more-links a:hover{border-color:var(--red);color:var(--red)}
+.story-faq{border-top:3px solid var(--navy);margin:24px 0;padding-top:14px}
+.story-faq h2{font-family:Georgia,serif;font-size:1.35rem}
+.story-faq h3{font-size:1.02rem;margin:16px 0 5px}
+.story-faq p{color:var(--muted);line-height:1.65;margin:0}
 /* responsive */
 @media(max-width:1020px){
 .hero-grid{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}

@@ -24,6 +24,10 @@ NEWS_FEEDS = [
     ("USA", "Tech", "technology AI United States", "en-US", "US", "US:en"),
     ("USA", "Business", "US economy markets jobs", "en-US", "US", "US:en"),
     ("USA", "Sports", "NFL NBA sports United States", "en-US", "US", "US:en"),
+    ("USA", "USA", "White House Congress Senate Trump United States politics", "en-US", "US", "US:en"),
+    ("USA", "Weather", "United States weather storm snow forecast", "en-US", "US", "US:en"),
+    ("USA", "Business", "US inflation jobs Federal Reserve housing gas prices", "en-US", "US", "US:en"),
+    ("USA", "Entertainment", "Hollywood movies Netflix United States entertainment", "en-US", "US", "US:en"),
     ("Canada", "Canada", "Canada top news", "en-CA", "CA", "CA:en"),
     ("Australia", "Australia", "Australia top news", "en-AU", "AU", "AU:en"),
     ("Japan", "Japan", "Japan top news technology", "en-US", "JP", "JP:en"),
@@ -82,14 +86,17 @@ def now_et():
 KNOWN_ENTITIES = ["Donald Trump","Trump","Joe Biden","Biden","Senate","Congress","Supreme Court",
  "White House","Federal Reserve","Anthropic","OpenAI","xAI","Grok","Nvidia","Apple","Google",
  "Microsoft","Amazon","Netflix","Meta","Tesla","Ford","Boeing","NFL","NBA","MLB","NHL","FIFA",
- "World Cup","Ukraine","Russia","South Korea","North Korea","Iran","Israel","Gaza","Epstein","TSMC"]
+ "World Cup","Ukraine","Russia","South Korea","North Korea","Iran","Israel","Gaza","Epstein","TSMC","California","Texas","Florida","New York","SpaceX","ChatGPT","Gemini","TikTok","Bitcoin","FDA","CDC","ICE"]
 TOPIC_WORDS = [("artificial intelligence","AI"),("deepfake","deepfakes"),("semiconductor","semiconductors"),
  ("chip","computer chips"),("recall","product recalls"),("snow","snow"),("storm","storms"),
  ("hurricane","hurricanes"),("wildfire","wildfires"),("flood","flooding"),("earthquake","earthquakes"),
  ("inflation","inflation"),("jobless","jobless claims"),("stock market","stock market"),
  ("election","elections"),("lawsuit","lawsuits"),("court","courts"),("tariff","tariffs"),
  ("climate","climate"),("football","football"),("soccer","soccer"),("cyber","cybersecurity"),
- ("housing","housing"),("mortgage","mortgages"),("gasoline","gas prices"),("crypto","cryptocurrency")]
+ ("housing","housing"),("mortgage","mortgages"),("gasoline","gas prices"),("crypto","cryptocurrency"),
+ ("immigr","immigration"),("visa","visas"),("health","health"),("vaccine","vaccines"),
+ ("school","education"),("police","police"),("shooting","shootings"),("wildfire","wildfires"),
+ ("heat wave","heat waves"),("playoff","playoffs"),("movie","movies"),("netflix","streaming")]
 def extract_tags(title, category, country):
     found=[]
     if "Google Trends" in title: found.append("Google Trends")
@@ -103,7 +110,7 @@ def extract_tags(title, category, country):
     for kw,tag in TOPIC_WORDS:
         if kw in low and tag not in found: found.append(tag)
     tags=[]
-    for t in found[:4]+[category,country]:
+    for t in found[:5]:
         if t.lower() not in [x.lower() for x in tags]: tags.append(t)
     return tags[:6]
 def classify(title, feed_category):
@@ -172,6 +179,14 @@ def main():
         except Exception:
             pass
     existing = {a["slug"] for a in data["articles"]}
+    def too_similar(title):
+        words=set(re.findall(r"[a-z0-9]+", title.lower()))
+        if len(words)<4: return False
+        for a in data["articles"][:60]:
+            other=set(re.findall(r"[a-z0-9]+", a["title"].lower()))
+            if other and len(words & other)/max(len(words),len(other))>=0.8:
+                return True
+        return False
     titles = {a["title"].lower() for a in data["articles"]}
     added, trending = [], []
 
@@ -185,13 +200,21 @@ def main():
             if it["title"]:
                 trending.append({"term": it["title"], "geo": country,
                                  "bucket": (it["traffic"] or "").replace(",", "") or "Trending"})
+    def english(t):
+        letters=[c for c in t if c.isalpha()]
+        return bool(letters) and sum(c.isascii() for c in letters)/len(letters)>=0.9
+    trending=[t for t in trending if english(t["term"])]
     if trending:
-        # USA first, keep 10
         trending.sort(key=lambda x: 0 if x["geo"] == "USA" else 1)
-        data["trending"] = trending[:10]
+        seen=set(); dedup=[]
+        for t in trending:
+            if t["term"].lower() not in seen:
+                seen.add(t["term"].lower()); dedup.append(t)
+        data["trending"] = dedup[:10]
+        trending = data["trending"]
 
     # 2) Google News headlines per country/category (max 2 new per feed,
-    # 10 total). Two passes — one story per feed first, then a second —
+    # 12 total, USA-weighted). Two passes — one story per feed first, then a second —
     # so the USA/Canada feeds cannot fill the cap before Australia,
     # Japan and China are reached. Gambling/affiliate promo headlines
     # (promo codes, betting apps, prediction markets) are not news and
@@ -208,20 +231,41 @@ def main():
             feed_items.append((country, category, parse_rss(fetch(url))))
         except Exception as e:
             print("news", country, category, "failed", e)
+    # Trend-driven: top U.S. Google Trends terms -> matching verified news
+    for t in [x for x in trending if x["geo"]=="USA"][:3]:
+        if len(added) >= 3: break
+        try:
+            q=urllib.parse.quote(t["term"] + " when:1d")
+            items=parse_rss(fetch(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"))
+        except Exception as e:
+            print("trend news failed", e); continue
+        for it in items:
+            title=it["title"].split(" - ")[0].strip()
+            if (not title or len(title)>115 or len(title)<25
+                    or any(b in title.lower() for b in bad_terms)
+                    or slugify(title) in existing or title.lower() in titles or too_similar(title)):
+                continue
+            art=make_article(title, clean(it["desc"])[:280], classify(title,"USA"), "USA",
+                             it["source"] or "Google News", it["link"], [])
+            if "Google Trends" not in art["tags"]:
+                art["tags"]=(["Google Trends"]+art["tags"])[:6]
+            added.append(art); existing.add(art["slug"]); titles.add(title.lower())
+            break
+    feed_items.sort(key=lambda x: 0 if x[0]=="USA" else 1)
     for per_feed_cap in (1, 2):
         for country, category, items in feed_items:
-            if len(added) >= 10:
+            if len(added) >= 12:
                 break
             n = sum(1 for a in added
                     if a["country"] == country and a["category"] == category)
             for it in items:
-                if n >= per_feed_cap or len(added) >= 10:
+                if n >= per_feed_cap or len(added) >= 12:
                     break
                 title = it["title"].split(" - ")[0].strip()
                 if (not title or len(title) > 115 or len(title) < 25
                         or any(b in title for b in bad)
                         or any(b in title.lower() for b in bad_terms)
-                        or slugify(title) in existing or title.lower() in titles):
+                        or slugify(title) in existing or title.lower() in titles or too_similar(title)):
                     continue
                 source = it["source"] or "Google News"
                 dek = clean(it["desc"])
