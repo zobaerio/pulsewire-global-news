@@ -1,58 +1,359 @@
 {
-  "updated": "2026-12-20T18:57:25-05:00",
+  "updated": "2026-12-21T00:17:49-05:00",
   "trending": [
     {
-      "term": "jim caviezel thriller dropped theaters",
+      "term": "jazzy davidson",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "breece hall",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "courtland sutton",
+      "term": "hospital",
       "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "tori anderson",
+      "term": "내일 날씨",
       "geo": "USA",
-      "bucket": "1000+"
+      "bucket": "500+"
     },
     {
-      "term": "raiders vs broncos",
+      "term": "vikings nfl standings",
       "geo": "USA",
+      "bucket": "200000+"
+    },
+    {
+      "term": "nfl playoff odds",
+      "geo": "USA",
+      "bucket": "10000+"
+    },
+    {
+      "term": "síndrome respiratorio de oriente medio",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "detroit lions standings",
+      "geo": "Canada",
+      "bucket": "200+"
+    },
+    {
+      "term": "minnesota vikings standings",
+      "geo": "Canada",
       "bucket": "5000+"
     },
     {
-      "term": "iran war",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "mers",
+      "term": "carhartt",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "blake corum",
+      "term": "jameson williams",
       "geo": "Canada",
       "bucket": "100+"
-    },
-    {
-      "term": "seattle weather",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "thunder vs hawks",
-      "geo": "Canada",
-      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "u-s-israeli-strikes-on-iran-picked-as-kyodo-news-top-international-story-of-2026",
+      "title": "U.S.-Israeli strikes on Iran picked as Kyodo News' top international story of 2026",
+      "dek": "The latest on Iran: Japan Wire by Kyodo News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Iran",
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Japan Wire by Kyodo News",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZeXZYQzVsQjBldVhvSWZwMjl6enFTYmdpZ2dFSlpFU0Rsc0RPQlhTMVBfZjA4eVJ4am1fallWZ1NMS2NEWkFBLUNuNWw0bDVMRVdyVzNoLWtTdw?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "Iran, USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on Iran: Japan Wire by Kyodo News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Japan Wire by Kyodo News — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "Iran is in focus for readers in USA right now. PulseWire links the original reporting by Japan Wire by Kyodo News so every detail can be checked at the source.",
+      "body": [
+        "The latest on Iran: Japan Wire by Kyodo News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Japan Wire by Kyodo News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "title": "US Senate passes chip export controls amid Nvidia scandal",
+      "dek": "The latest on Senate: Al Jazeera reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Senate",
+        "Nvidia",
+        "computer chips",
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Senate, Nvidia, computer chips, Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Senate: Al Jazeera reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Al Jazeera — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Senate is in focus for readers in USA right now. PulseWire links the original reporting by Al Jazeera so every detail can be checked at the source.",
+      "body": [
+        "The latest on Senate: Al Jazeera reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Al Jazeera. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "a-hiring-drought-scarier-than-layoffs-is-coming-ai-reshapes-the-job-market",
+      "title": "\"A 'Hiring Drought' Scarier Than Layoffs Is Coming\": AI Reshapes the Job Market",
+      "dek": "The latest on Tech: Seoul Economic Daily reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Tech",
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Seoul Economic Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxQaGw3dDR3d1hOdTBlc2ZzMUFoNHh5TUgwZHJyR0ZFakRJaGRObUQwckZZU1FfSjRETXhMVWlZMzJ0ZXhLUWZleVFpcTVUbU9MaXd6VFVJZFlxcWJUVkN6Sm9jMDF4bzFCNEdFYlAxMzVhckZrdXFYa3NwakFhdWpmSDViVGNQZ2plT2lldFlKZUdHZmNGSWkxS3FObUlTNjl3?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: Seoul Economic Daily reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Seoul Economic Daily — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "Tech is in focus for readers in USA right now. PulseWire links the original reporting by Seoul Economic Daily so every detail can be checked at the source.",
+      "body": [
+        "The latest on Tech: Seoul Economic Daily reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Seoul Economic Daily. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "does-soccer-have-a-draft-could-it-work-in-the-premier-league",
+      "title": "Does Soccer Have a Draft? Could It Work in the Premier League?",
+      "dek": "The latest on soccer: Sports Illustrated reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [
+        "soccer",
+        "Sports",
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Sports Illustrated",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYkF5djg4V3dWMjkyOGVyTVhjeGsxVmNORnBoN0l1dG5rNDdsc0FqTUJDUlFBSmJENTc2MklOX1M2ZzhfRDFHNlRkR1hsOVRtbk9EaDhWOFlWTlZOaE9VTExzSE1GRWFqSkVOcTNKcXRySWN0Mjd5b0FmMTl3MWNYRmpPNA?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "soccer, Sports, USA, USA news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on soccer: Sports Illustrated reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Sports Illustrated — the original reporting is linked at the end of this story.",
+        "Filed under Sports · USA news, updated hourly as the story develops."
+      ],
+      "why": "soccer is in focus for readers in USA right now. PulseWire links the original reporting by Sports Illustrated so every detail can be checked at the source.",
+      "body": [
+        "The latest on soccer: Sports Illustrated reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Sports Illustrated. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "top-stories-in-baltimore-on-sunday-dec-20-2026",
+      "title": "Top stories in Baltimore on Sunday, Dec. 20, 2026",
+      "dek": "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [
+        "Canada"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Yahoo News Canada",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9waG82SS1ONXVJU3ZMQUFkd09qSUIxN0E4M3Bac2lxelhJYUZuQ29ERk50ZnRIaHdad05zclpWWXk5Ty1yWmdlNzFnUDdFVlpnWm9KTFg1UFVrT1Jmd1VFOE5CUU96TTFxS29yejMxMzZsZnhlQngxS1hHR05jUQ?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada, Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Yahoo News Canada — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "Canada is in focus for readers in Canada right now. PulseWire links the original reporting by Yahoo News Canada so every detail can be checked at the source.",
+      "body": [
+        "The latest on Canada: Yahoo News Canada reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Yahoo News Canada. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "inside-golf-australia-s-january-2027-issue",
+      "title": "Inside Golf Australia's January 2027 issue",
+      "dek": "The latest on Australia: Golf Australia Magazine reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Australia",
+      "country": "Australia",
+      "tags": [
+        "Australia"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "Golf Australia Magazine",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdGRaeEl4NlFZLVlXcWFjSkhjNzBsSmIxRC1tMDBJWTYycUpwNlctREZKYWN3WlNObGliakl4WWJHWGkwb1N5Mmd4Ti1rZEtLQmdDN2o4TkVzSjlHckFjZkZ3S0ZiSExYeEdrNGZVTlVCemw2TC1zSVhXc0FtanRwY2pyZ2tMRWUta21HR2ZRWQ?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Australia, Australia news, PulseWire Global",
+      "key_points": [
+        "The latest on Australia: Golf Australia Magazine reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Golf Australia Magazine — the original reporting is linked at the end of this story.",
+        "Filed under Australia · Australia news, updated hourly as the story develops."
+      ],
+      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by Golf Australia Magazine so every detail can be checked at the source.",
+      "body": [
+        "The latest on Australia: Golf Australia Magazine reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Golf Australia Magazine. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street",
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street",
+      "dek": "The latest on Business: 朝日新聞 reporting on this business story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "Japan",
+      "tags": [
+        "Business",
+        "Japan"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "朝日新聞",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NOWVhUlVUUWFzcklMVHV1djR3dFZnOFJvaDlqbzZ5NTFyNDU0ZW8tUHhOMVgzYUMxdHBONm0wRFB0MldiMzJfdWs5TVdySmVBZGxHdGd4UmxUaTYwOUE?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "Business, Japan, Japan news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Business: 朝日新聞 reporting on this business story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by 朝日新聞 — the original reporting is linked at the end of this story.",
+        "Filed under Business · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Business is in focus for readers in Japan right now. PulseWire links the original reporting by 朝日新聞 so every detail can be checked at the source.",
+      "body": [
+        "The latest on Business: 朝日新聞 reporting on this business story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from 朝日新聞. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "retail-sales-in-china-s-tech-hubs-contract-as-workers-fear-job-cuts",
+      "title": "Retail sales in China’s tech hubs contract as workers fear job cuts",
+      "dek": "The latest on China: South China Morning Post reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "China",
+      "country": "China",
+      "tags": [
+        "China"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "South China Morning Post",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMlBNOEEzZXpUU3prMzZhY1AxRU9oQ1ZPWlpoVkJhNGM3LWJlc1lsVms4aUZoMEtaT3paSGlYc1J4TG5qbmVuWGpST1V0YkdIZjZ1c0xiTk9qUmpDNmhpNXV3YW4zUjNyR2UtWk1FVlFqcHdVblVzODY3NFJxdmtlaDc0UEtSMXJUWVMwSUptcWFiakcwaTlkbWVVUWQ3WkdHN0RqMDhUbHhoZENWYVJHc3EyTV9jdFBRaTlTaHpEeDZ4Q0FXSWNVdVlvTmVUXzVucGfSAdIBQVVfeXFMUEZpWVpHZ0Rod3luZWVLalJXUlVzWHhaaGdqUkVsUTBNRDJvS1lPV3FPaU1iMTEyaGJ5RUd3RHIyczI4Y0NfY1hDdmVwLUx1R3ZycVlHamFncjRSQzlnUGdRTE5IRmV6c3p6aTVzcDNIclM1Z0ZMcV9GazA4ZVVqU24yeEg3MDNuM25ILUtoTVFOcHd3UmtvQ2tKSXpQVE5NWTd6TXREelpSYklxMXBFRTZHdmJVZjdZVi1QY20zV0pxWnhya1l0czB3dmxneW1vaS1n?oc=5",
+      "image": "connected-car.jpg",
+      "alt": "A connected electric car.",
+      "caption": "Illustrative photo: A connected electric car.",
+      "credit_url": "",
+      "keywords": "China, China news, PulseWire Global",
+      "key_points": [
+        "The latest on China: South China Morning Post reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by South China Morning Post — the original reporting is linked at the end of this story.",
+        "Filed under China · China news, updated hourly as the story develops."
+      ],
+      "why": "China is in focus for readers in China right now. PulseWire links the original reporting by South China Morning Post so every detail can be checked at the source.",
+      "body": [
+        "The latest on China: South China Morning Post reporting on this developing story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from South China Morning Post. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "it-s-displayed-precision-for-centuries-winter-solstice-aligns-with-historic-angel-mounds-i",
+      "title": "It’s displayed precision for centuries. Winter solstice aligns with historic Angel Mounds in Indiana",
+      "dek": "The latest on USA: WTOP News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "WTOP News",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1hXb0l4a0dzYjZEXzduLUY4NFVONTlSRWpVMExFLTl0NHFhYmVmOHFtSm1naGZvVGRaM3ZNN2lGZnNMd0FQc1ljRjFTdFFTanBCWDZqT0RqYlo1RWZ6V0J4LVRHbHh1OW8waW5DZkVHUWRIV0hWdV8wZmJyVHNORHFDNl8wcmVucTN1UFR4cEI2NmxkZmtMYzhlNjdQX1hDZ2JZVWFrOXgwN1B2U3QxZHVIdFlCRDBqR3FuZWZoYUlsTWN1d1hjTGdINzVRZw?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: WTOP News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by WTOP News — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by WTOP News so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: WTOP News reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from WTOP News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "u-s-initial-jobless-claims-fall-to-181-000-last-week-well-below-market-forecasts",
+      "title": "U.S. Initial Jobless Claims Fall to 181,000 Last Week, Well Below Market Forecasts",
+      "dek": "The latest on jobless claims: BigGo Finance reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "jobless claims",
+        "Business",
+        "USA"
+      ],
+      "published": "2026-12-21T00:17:49-05:00",
+      "source_name": "BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kMEd0b2JWUGhEeGdadWRNVmo5d3N0SVcwUHVkazNZdE9XS3Nmc2xvUzFjM3EtSlA3TnVWLU5iVjZuMmRWdUUwOVA1cnBITVNqU0xfSGpKXzJOeldoNnI3QXNVcHlqc0lwbS1DMDhDalRRYXpGZlE?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "jobless claims, Business, USA, USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on jobless claims: BigGo Finance reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by BigGo Finance — the original reporting is linked at the end of this story.",
+        "Filed under Business · USA news, updated hourly as the story develops."
+      ],
+      "why": "jobless claims is in focus for readers in USA right now. PulseWire links the original reporting by BigGo Finance so every detail can be checked at the source.",
+      "body": [
+        "The latest on jobless claims: BigGo Finance reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from BigGo Finance. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "spacex-postpones-starship-test-flight-over-launchpad-glitch",
       "title": "SpaceX Postpones Starship Test Flight Over Launchpad Glitch",
@@ -3935,310 +4236,6 @@
         "US to Build Platform to Warn of AI Supply Chain Disruptions Bloomberg.com",
         "The report comes from Bloomberg.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
         "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "from-panic-to-planning-on-rare-earths",
-      "title": "From Panic to Planning on Rare Earths",
-      "dek": "From Panic to Planning on Rare Earths Democracy Journal",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Business",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:52-05:00",
-      "source_name": "Democracy Journal",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2RGZDFWeDhmZm1ab0FESHE5bjNDcFBwYm4yM0lQSmx6XzkyX19zbHpaU0RoNFV2Zl9DT1pPSWEtSmZTRGYzVnFIVDNud3YzeXFBYnNpRHppQzJ3ejl4eDRUYlk3LVlIcENxS2NpbTI5Z3N1Nk90QkRqd2NhRV85bXBSWE5sUQ?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "USA, Business, breaking news, USA news, Business news",
-      "key_points": [
-        "From Panic to Planning on Rare Earths Democracy Journal"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Democracy Journal so readers can verify every detail.",
-      "body": [
-        "From Panic to Planning on Rare Earths Democracy Journal",
-        "The report comes from Democracy Journal. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "uk-total-job-postings-tumble-10-9-in-november",
-      "title": "UK total job postings tumble 10.9% in November",
-      "dek": "UK total job postings tumble 10.9% in November Staffing Industry Analysts",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Business",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:52-05:00",
-      "source_name": "Staffing Industry Analysts",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUENFLTI1OF9FVmJSb1k2MExxZGdVRnBNWnpyQldoeVFwVXp3U2NTaGVHVmVMSHBDT0ZpbFg0N1dmOWtaa3lENjUzaXJCZzlMRWxXV2s3YzFHN0JLMlAtMVJCOWJsVTlWUGxpSThRMTBEN1ItZi03dWt1VFBTZ2IxSExQam9jaDloTGlRY1paemRFN0Z1Z2x4VkVId0VCWF9ZM1E?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "USA, Business, breaking news, USA news, Business news",
-      "key_points": [
-        "UK total job postings tumble 10.9% in November Staffing Industry Analysts"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Staffing Industry Analysts so readers can verify every detail.",
-      "body": [
-        "UK total job postings tumble 10.9% in November Staffing Industry Analysts",
-        "The report comes from Staffing Industry Analysts. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "the-big-sporting-moments-of-2026-in-26-pictures",
-      "title": "The big sporting moments of 2026… in 26 pictures",
-      "dek": "The big sporting moments of 2026… in 26 pictures The New York Times",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Sports",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:53-05:00",
-      "source_name": "The New York Times",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjdlbW1jbHFFY1JESE05cGgwdkgxcmVHY1gzQjBENGVHaUZnM0FVcnpDZmRJM3pRak40MjhrLUJYcnZUSEFyRzI4LUZnMndhVnFGQTB2cFZVZU1CVXZMMUJYVGFfdzlCQmY5YUh2WTNuV2MxT3Rpd2tkcmtBRGtpQV9taGJ1X3J4clU4?oc=5",
-      "image": "football.jpg",
-      "alt": "An American football stadium.",
-      "caption": "File photo: An American football stadium.",
-      "credit_url": "",
-      "keywords": "USA, Sports, breaking news, USA news, Sports news",
-      "key_points": [
-        "The big sporting moments of 2026… in 26 pictures The New York Times"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by The New York Times so readers can verify every detail.",
-      "body": [
-        "The big sporting moments of 2026… in 26 pictures The New York Times",
-        "The report comes from The New York Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "making-their-own-mark-daughters-of-nfl-nba-stars-shine-in-college-volleyball",
-      "title": "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball",
-      "dek": "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Sports",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:53-05:00",
-      "source_name": "USA Today",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZHNuNFRpUkRzcGFJTUI0OEtHdzl0NDRJLVBBUks1VmZzWHBHRVJoc3pmbVBYSWJNTEJtUTFJX0x3Y3hxLWJqVUUyWWYxVXN6djgydEdMSjBpeXNtcXF6YXA4d0UzY18xVjZLNktsYUNIRjJuZklUcmJ5QThNLVVQaWNiS2syalZyOEpZWEFzaGxTektnc0FyVDFmaXowX2dMRVFSS01DWV9Ia1h4NkJKWkVCU0ZLeDNoX3NZcGxkZU8yMlloMXhzMzFnZTJzSV81LUJZYlVZYkRUaUxrYmgwalFucw?oc=5",
-      "image": "football.jpg",
-      "alt": "An American football stadium.",
-      "caption": "File photo: An American football stadium.",
-      "credit_url": "",
-      "keywords": "USA, Sports, breaking news, USA news, Sports news",
-      "key_points": [
-        "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by USA Today so readers can verify every detail.",
-      "body": [
-        "Making their own mark: Daughters of NFL, NBA stars shine in college volleyball USA Today",
-        "The report comes from USA Today. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "commentary-understanding-the-magnitude-of-canada-s-economic-decline",
-      "title": "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline",
-      "dek": "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow",
-      "category": "Canada",
-      "country": "Canada",
-      "tags": [
-        "Canada",
-        "Canada",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:53-05:00",
-      "source_name": "EnergyNow",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY2s3cjFYUm9FdG5qUF93OUx3SlNfeXU4UlFmc24xWTJIVVJZQ3dPeVVuWFNxdHFYcjB4dG91Z0dJSF9feUphMTlGTE9CRkZNcE5pU05FSmV4U29VU1I1Zml6Q2V0bEphWFpEWFhOSmhsa0RGQ2tSN2tmNzhOdzJpQnBBREVqSE10V19vQ0daNkFMak92YWhWbUVfcWU?oc=5",
-      "image": "canada-cyber.jpg",
-      "alt": "Toronto skyline with the CN Tower.",
-      "caption": "File photo: Toronto skyline with the CN Tower.",
-      "credit_url": "",
-      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
-      "key_points": [
-        "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow"
-      ],
-      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by EnergyNow so readers can verify every detail.",
-      "body": [
-        "COMMENTARY: Understanding the Magnitude of Canada’s Economic Decline EnergyNow",
-        "The report comes from EnergyNow. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "renew-canada-s-top-10-stories-of-2026",
-      "title": "ReNew Canada’s Top 10 Stories of 2026",
-      "dek": "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada",
-      "category": "Canada",
-      "country": "Canada",
-      "tags": [
-        "Canada",
-        "Canada",
-        "breaking news"
-      ],
-      "published": "2026-12-18T10:08:53-05:00",
-      "source_name": "ReNew Canada",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZVd3dG5hX1U2ZXQwMC1heTRMdkg1X1AtWWYxbHR3cDRkelhJX2NZS25GZUEtSkVGcFlpdzY3Q3lLMUg1LXd1RWR1dGNxOGxWdi1sS1dVTFkyU1RmQUtmSkdXclZ3VXM1Q1lCSF9paGdnWlU?oc=5",
-      "image": "canada-cyber.jpg",
-      "alt": "Toronto skyline with the CN Tower.",
-      "caption": "File photo: Toronto skyline with the CN Tower.",
-      "credit_url": "",
-      "keywords": "Canada, Canada, breaking news, Canada news, Canada news",
-      "key_points": [
-        "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada"
-      ],
-      "why": "This story is drawing attention in Canada right now and is developing. PulseWire links the original reporting by ReNew Canada so readers can verify every detail.",
-      "body": [
-        "ReNew Canada’s Top 10 Stories of 2026 ReNew Canada",
-        "The report comes from ReNew Canada. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "senate-overrides-trump-veto-epstein-files-act",
-      "title": "Senate Overrides Trump Veto of Epstein Files Act in 98-1 Vote",
-      "dek": "The Senate voted 98-1 to override President Trump's veto of the Epstein Files Transparency Act II, hours after the House voted 415-5, enacting the bill into law.",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "Congress",
-        "Senate",
-        "Epstein files",
-        "Trump",
-        "Washington"
-      ],
-      "published": "2026-12-18T08:30:00-05:00",
-      "source_name": "NewKerala (USA news summary)",
-      "source_url": "https://www.newkerala.com/usa-news.php",
-      "image": "capitol.jpg",
-      "alt": "The United States Capitol building in Washington, D.C. under a blue sky",
-      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
-      "credit_url": "https://matadornetwork.com/read/latino-womens-history-museums-smithsonian/",
-      "keywords": "Senate veto override, Epstein Files Transparency Act, Congress vote 98-1",
-      "key_points": [
-        "Senate override vote: 98-1",
-        "House override vote: 415-5",
-        "The bill becomes law despite the presidential veto"
-      ],
-      "why": "A veto override needs two-thirds of both chambers, so margins this large show near-unanimous congressional support and limit the president's ability to block the disclosure law.",
-      "body": [
-        "The United States Senate has voted 98-1 to override President Donald Trump's veto of the Epstein Files Transparency Act II, according to reports from Washington on Friday. The vote came only hours after the House of Representatives voted 415-5 to reject the same veto.",
-        "With both chambers clearing the two-thirds threshold required by the Constitution, the measure is enacted into law without the president's signature. Such lopsided override margins are rare in modern Congresses and underline how broadly the disclosure bill was supported across party lines.",
-        "The law concerns the release of investigative files related to Jeffrey Epstein. Readers can follow the original reporting and subsequent official releases through the source link below, and PulseWire will update this story as agencies publish implementation details."
-      ]
-    },
-    {
-      "slug": "house-passes-chinese-connected-car-ban-bill",
-      "title": "House Votes 405-7 to Bar Chinese Connected Cars From U.S. Market",
-      "dek": "The Connected Vehicle Security Act of 2026 passed the House 405-7 and goes to the President, with restrictions set to begin January 1, 2027.",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "China",
-        "connected cars",
-        "Congress",
-        "auto industry",
-        "technology"
-      ],
-      "published": "2026-12-18T08:10:00-05:00",
-      "source_name": "NewKerala (USA news summary)",
-      "source_url": "https://www.newkerala.com/usa-news.php",
-      "image": "connected-car.jpg",
-      "alt": "A modern electric sedan driving on a city street lined with office buildings",
-      "caption": "File photo: A connected electric car on a city street. Illustrative photo, not a vehicle named in the bill.",
-      "credit_url": "https://www.bike-ev.com/reviews/best-electric-cars-for-city-driving-2026/",
-      "keywords": "Chinese cars ban, Connected Vehicle Security Act 2026, House vote 405-7",
-      "key_points": [
-        "House vote: 405-7",
-        "Restrictions would begin January 1, 2027",
-        "Bill now goes to the President"
-      ],
-      "why": "Connected cars collect location, camera and driver data, so lawmakers are treating vehicle software and hardware as a national-security issue, not only a trade issue.",
-      "body": [
-        "The U.S. House of Representatives voted 405-7 to pass the Connected Vehicle Security Act of 2026, sending the measure to President Donald Trump. The bill would bar Chinese-made and Chinese-connected vehicles and related technology from the American market, with restrictions beginning January 1, 2027.",
-        "Supporters frame the legislation around data security: modern connected cars carry cameras, microphones, location tracking and over-the-air software links, which lawmakers argue could be exploited by a foreign government.",
-        "If signed, the law would reshape which vehicles and components can be sold in the United States and would be watched closely by automakers in China, Japan, Canada and Europe. PulseWire will update this report if the White House announces a signing decision."
-      ]
-    },
-    {
-      "slug": "state-department-systems-offline-security-incident",
-      "title": "State Department Takes Systems Offline After Potential Security Incident",
-      "dek": "The U.S. State Department took some computer systems offline after detecting a potential cybersecurity incident, according to an internal memo reviewed by Reuters.",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "State Department",
-        "cybersecurity",
-        "Reuters",
-        "Washington"
-      ],
-      "published": "2026-12-18T07:50:00-05:00",
-      "source_name": "Times Now, citing Reuters",
-      "source_url": "https://www.timesnownews.com/world/us/amp",
-      "image": "state-dept.jpg",
-      "alt": "The Department of State building in Washington, D.C. with its entrance sign",
-      "caption": "File photo: The U.S. Department of State building in Washington.",
-      "credit_url": "https://usfinancepost.com/top-state-department-officials-asked-by-trump-administration-to-leave/",
-      "keywords": "State Department offline, cybersecurity incident, Reuters",
-      "key_points": [
-        "Some State Department systems taken offline",
-        "Trigger: a potential security incident",
-        "Reported from an internal memo reviewed by Reuters"
-      ],
-      "why": "The State Department runs diplomatic communications worldwide, so even a precautionary shutdown can affect embassies, visas and crisis response.",
-      "body": [
-        "The U.S. State Department has taken some of its computer systems offline after detecting a potential security incident, according to an internal memo reviewed by Reuters and reported Friday.",
-        "Taking systems offline is a standard containment step when officials suspect an intrusion, because it can stop an attacker moving deeper into a network while investigators check what was accessed. The reports did not say which systems were affected or whether any data was taken.",
-        "PulseWire is treating this as a developing story. No attribution for the incident has been reported in the source material, and this article will be corrected or updated as official statements are published."
-      ]
-    },
-    {
-      "slug": "luigi-mangione-federal-sentencing-friday",
-      "title": "Luigi Mangione Due for Federal Sentencing in UnitedHealthcare CEO Killing",
-      "dek": "Luigi Mangione is due to be sentenced in federal court on Friday and could face life in prison over the fatal shooting of health insurance executive Brian Thompson.",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "courts",
-        "New York",
-        "health insurance",
-        "crime"
-      ],
-      "published": "2026-12-18T07:30:00-05:00",
-      "source_name": "Reuters U.S. domestic news summary",
-      "source_url": "https://www.devdiscourse.com/article/international/4023030-reuters-us-domestic-news-summary?amp",
-      "image": "nyc-court.jpg",
-      "alt": "A neoclassical federal courthouse facade in Lower Manhattan, New York",
-      "caption": "File photo: A federal courthouse in Lower Manhattan. Illustrative photo.",
-      "credit_url": "https://www.shutterstock.com/image-photo/698265133",
-      "keywords": "Luigi Mangione sentencing, Brian Thompson, UnitedHealthcare",
-      "key_points": [
-        "Federal sentencing scheduled Friday",
-        "A life sentence is possible",
-        "Case followed the Manhattan sidewalk shooting of Brian Thompson"
-      ],
-      "why": "The case became a national flashpoint over anger at health-insurance practices, so the sentence will be read far beyond the courtroom.",
-      "body": [
-        "Luigi Mangione is due to be sentenced in federal court on Friday and could be sent to prison for life for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk, Reuters reported.",
-        "The killing of the UnitedHealthcare chief executive became one of the most polarizing crime cases in recent years, underscoring public frustration with health-insurance industry practices even as officials condemned the violence.",
-        "PulseWire will update this story with the sentence once the court announces it. Until then, details of any sentence length beyond the reported possibility of life imprisonment should be treated as unconfirmed."
       ]
     }
   ]
