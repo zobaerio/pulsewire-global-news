@@ -1,58 +1,399 @@
 {
-  "updated": "2026-12-21T16:43:45-05:00",
+  "updated": "2026-12-21T21:54:16-05:00",
   "trending": [
     {
-      "term": "jim hiller",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "cliff bleszinski",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "tulsa basketball",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "porto fc",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "nvidia spacex anthropic stock outlook",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "stock",
+      "term": "nuggets vs clippers",
       "geo": "USA",
       "bucket": "2000+"
     },
     {
-      "term": "canada us trade negotiations",
+      "term": "ja morant",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "fred warner",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "thor loki after avengers doomsday",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "flyers",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "chris jones",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "hurricanes vs golden knights",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "princess beatrice",
+      "term": "coby white",
       "geo": "Canada",
       "bucket": "100+"
     },
     {
-      "term": "william nylander",
+      "term": "carter bryant",
       "geo": "Canada",
       "bucket": "100+"
     },
     {
-      "term": "destroyer",
+      "term": "pacers vs lakers",
       "geo": "Canada",
-      "bucket": "100+"
+      "bucket": "500+"
     }
   ],
   "articles": [
+    {
+      "slug": "nuggets-vs-clippers-injury-report-aaron-gordon-s-status-upgraded",
+      "title": "Nuggets vs. Clippers Injury Report: Aaron Gordon's Status Upgraded",
+      "dek": "The latest on USA: Sports Illustrated reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "Sports Illustrated",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXFRM29hd3YxaVdyb1pRV0xzZlA4QXFqTWotRWIyMWs0dnJtWVp2SzNOX2dwQ2xIaEtLeFgzSFNfXzlnVkZNRjhLRVZhem5lSXgyZ1Ztb3RiOUctejByOGQ5T1kwZGZnUlFieV9uQ2ppaDM5N042S0ZWZi14dTY5bWd2bHlJMm1Na1V6Snc1eEg5X3BKLU8xbGNWMEtlZmM?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: Sports Illustrated reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Sports Illustrated — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by Sports Illustrated so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: Sports Illustrated reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Sports Illustrated. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "ja-morant-nose-won-t-return-monday-vs-nets",
+      "title": "Ja Morant (nose) won’t return Monday vs. Nets",
+      "dek": "The latest on USA: NBC Sports reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "NBC Sports",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVG1kY3owdVloZ2JQbnA5R0o1VU5aaHVTbFVrNXBRTE1XQnA3Y19YQkgzYVBaTXlGWHpycWRMSjNxQzVTOVlnd3BsSDFXTndYMXY5VWUzLUxpTTVHZDBwWmp4bzI4V3pmWXg0T3MySWxXcmk3Qi1IY0pPV2kyREJVRjhxOUN4bElISUY0MUU1b0UzMUpQanhIV282RkZmaEM3S1pXU1N5WFpheEpNSnc?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: NBC Sports reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by NBC Sports — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by NBC Sports so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: NBC Sports reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from NBC Sports. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "fred-warner-will-be-snubbed-in-end-of-season-awards-despite-being-the-dpoy-favorite",
+      "title": "Fred Warner will be snubbed in end-of-season awards despite being the DPOY favorite",
+      "dek": "The latest on USA: Niner Noise reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "Niner Noise",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzlVVE5LRUJFdFQ0a1NpUlpBWTUxM3JPSWVYNXBNU2lRUlRjUC02MmJGcVpNRWt5dGwtQjVMLU1CZElBX29sX0xxNmRGQVFtOFBRdmtyU0JWU0wwb2FHdE4wUGtYYjl3cVNORGU3MUNqejM2dkI1OUFWQXE5RFZCSzRSOHF6b19QeHYxU2FyV0twQQ?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: Niner Noise reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Niner Noise — the original reporting is linked at the end of this story.",
+        "Filed under USA · USA news, updated hourly as the story develops."
+      ],
+      "why": "USA is in focus for readers in USA right now. PulseWire links the original reporting by Niner Noise so every detail can be checked at the source.",
+      "body": [
+        "The latest on USA: Niner Noise reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Niner Noise. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "china-vows-measures-against-us-laws-to-restrict-ai-chip-exports",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "dek": "The latest on computer chips: BBC reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "computer chips"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "computer chips, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on computer chips: BBC reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by BBC — the original reporting is linked at the end of this story.",
+        "Filed under Tech · USA news, updated hourly as the story develops."
+      ],
+      "why": "computer chips is in focus for readers in USA right now. PulseWire links the original reporting by BBC so every detail can be checked at the source.",
+      "body": [
+        "The latest on computer chips: BBC reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from BBC. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "a-i-is-slowing-the-hiring-of-young-workers",
+      "title": "A.I. Is Slowing the Hiring of Young Workers",
+      "dek": "The latest on Business: The New York Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "The New York Times",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcngzSG1BOVhtS05Xb0VCbXVoYUdPam1pU3RORU84VnI2LUtxYUZjM3FRMFJtelU5ZnliRzgwUU1icUFRNHpkb3RJQ2ZkZFhOTGpHWk5aZjZNYkNUY0FNYzhPaW5kN0YxakUzWTgybE5xak9KQkc4X21YeVBiSEF2VXRnU21sLXR0MktMSg?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Business: The New York Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The New York Times — the original reporting is linked at the end of this story.",
+        "Filed under Business · USA news, updated hourly as the story develops."
+      ],
+      "why": "Business is in focus for readers in USA right now. PulseWire links the original reporting by The New York Times so every detail can be checked at the source.",
+      "body": [
+        "The latest on Business: The New York Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The New York Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "what-the-protect-college-sports-act-means-for-ucf-athletics",
+      "title": "What the Protect College Sports Act means for UCF athletics",
+      "dek": "The latest on Sports: Leesburg Daily Commercial reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "USA",
+      "tags": [],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "Leesburg Daily Commercial",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWEx2R3Y1UVVvZEVpc3hWaUc4b1N5bHQ5RnBzYUg4bUhSemFaWjctd2YzbDVBS1RpUEQ2UjZpNXdzUW0wSUttYkZxMGlCdVhiQ0hKbklrZEsxcXZjbERLNm5fbG1UdmxzQm02YUs3TklHQ1NCTFg3Njg2OTExZVlVZEp2Y2I4NFhfU3dMdWlXdzd4Q1RaX3llSWFnV2VNejJpY0hqT2xEYUlGS29OcEpyWTNaTnFEMDRmZG8tS1NQaV9iOHU5TGc?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "USA news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on Sports: Leesburg Daily Commercial reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Leesburg Daily Commercial — the original reporting is linked at the end of this story.",
+        "Filed under Sports · USA news, updated hourly as the story develops."
+      ],
+      "why": "Sports is in focus for readers in USA right now. PulseWire links the original reporting by Leesburg Daily Commercial so every detail can be checked at the source.",
+      "body": [
+        "The latest on Sports: Leesburg Daily Commercial reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Leesburg Daily Commercial. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "thousands-without-power-in-northwest-us-as-winter-storm-threatens-christmas-travel",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "dek": "The latest on storms: BBC reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Weather",
+      "country": "USA",
+      "tags": [
+        "storms"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "BBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+      "image": "snow.jpg",
+      "alt": "Snow falling in a city.",
+      "caption": "File photo: Snow falling in a city.",
+      "credit_url": "",
+      "keywords": "storms, USA news, Weather news, PulseWire Global",
+      "key_points": [
+        "The latest on storms: BBC reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by BBC — the original reporting is linked at the end of this story.",
+        "Filed under Weather · USA news, updated hourly as the story develops."
+      ],
+      "why": "storms is in focus for readers in USA right now. PulseWire links the original reporting by BBC so every detail can be checked at the source.",
+      "body": [
+        "The latest on storms: BBC reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from BBC. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy",
+      "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+      "dek": "The latest on Netflix: The Motley Fool reporting on this entertainment story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Entertainment",
+      "country": "USA",
+      "tags": [
+        "Netflix",
+        "streaming"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdVhjOTVRU3ZoSTVUcjVoQ3pTSU5pQk9JLWc0ZzBJMkI2NXBiOEh4YUs3WHAzeXlSY0haSFNSVnhGUzZVZ1NKNzdXSHVCYlFYUHhVVmdEazJqcWlpV0I0R3BTbmtVVkRwVFdiNHRlUDdvU1JFT2xSTTE2OUN2LVVSUVM2cTBpbktERFlFQkVtMnVtZ0g4VUpnZ2xFekhEVmkzQk1CSWpQdjUzdWhv?oc=5",
+      "image": "worldcup.jpg",
+      "alt": "A soccer stadium.",
+      "caption": "File photo: A soccer stadium.",
+      "credit_url": "",
+      "keywords": "Netflix, streaming, USA news, Entertainment news, PulseWire Global",
+      "key_points": [
+        "The latest on Netflix: The Motley Fool reporting on this entertainment story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Motley Fool — the original reporting is linked at the end of this story.",
+        "Filed under Entertainment · USA news, updated hourly as the story develops."
+      ],
+      "why": "Netflix is in focus for readers in USA right now. PulseWire links the original reporting by The Motley Fool so every detail can be checked at the source.",
+      "body": [
+        "The latest on Netflix: The Motley Fool reporting on this entertainment story from USA, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Motley Fool. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "workers-at-4-major-canadian-airports-protest-privatization-plans",
+      "title": "Workers at 4 major Canadian airports protest privatization plans",
+      "dek": "The latest on Canada: CBC reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+      "category": "Canada",
+      "country": "Canada",
+      "tags": [],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "CBC",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaEFPdGlxVlFwMy1ESEtfN21LaWlOcjV2N3RaVnRTRlNJVURaNDV0TmJCZHMzbkFTRUhsT1A5VTJ2VXhyb0h5YmdlbjBuU2thc1dfV2pJZmdCYWE3V1VvaGpUT2dSRzB1UGJKckE4S0laQmN3bEM5bjQ4Y2YwVjhLNEZrRjBlMG54RjNXZzNTem12cnU1ZEk4cGNvQVJId3Zrejl3NEp3?oc=5",
+      "image": "canada-cyber.jpg",
+      "alt": "Toronto skyline with the CN Tower.",
+      "caption": "File photo: Toronto skyline with the CN Tower.",
+      "credit_url": "",
+      "keywords": "Canada news, PulseWire Global",
+      "key_points": [
+        "The latest on Canada: CBC reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "Reported by CBC — the original reporting is linked at the end of this story.",
+        "Filed under Canada · Canada news, updated hourly as the story develops."
+      ],
+      "why": "Canada is in focus for readers in Canada right now. PulseWire links the original reporting by CBC so every detail can be checked at the source.",
+      "body": [
+        "The latest on Canada: CBC reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from CBC. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "power-cut-for-11-000-in-sa-as-state-battles-catastrophic-bushfire-conditions-while-melbour",
+      "title": "Power cut for 11,000 in SA as state battles catastrophic bushfire conditions while Melbourne forecast to hit 41C",
+      "dek": "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+      "category": "Australia",
+      "country": "Australia",
+      "tags": [],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "The Guardian",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVXpBcy03cG52a2RxTnU1d1FMTXcydERnZjUxNEIyRUs2ajhBcFdPMGtoa2RZRmcyZ0N1M0xkdmVMbG5mVTl1bzBsZ0cyTzlGVmZnUTB5OG5ZUnVxSU8zSGtZaXdRZExWb2d1MUNJT0VQMVJHb0wxYWdNVG15TmNrMFZCRWhmMW02MFVhN1ZQVHRsWkNBeWtxa0RTUUFvcDRLbkN5MzBQVVJ6Q1E?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Australia news, PulseWire Global",
+      "key_points": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Guardian — the original reporting is linked at the end of this story.",
+        "Filed under Australia · Australia news, updated hourly as the story develops."
+      ],
+      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by The Guardian so every detail can be checked at the source.",
+      "body": [
+        "The latest on Australia: The Guardian reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from The Guardian. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "apple-s-smartwatch-walled-garden-just-cracked-in-japan-here-s-what-happened",
+      "title": "Apple’s smartwatch walled garden just cracked – in Japan: Here’s what happened",
+      "dek": "The latest on Apple: ZDNET reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+      "category": "Japan",
+      "country": "Japan",
+      "tags": [
+        "Apple"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "ZDNET",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG9RTGExWHlhX0MyZWo1bW9GYlpoSnh2TGJhaDQxWC1sYzRIU09zeEEwTXZ1Si1pRVdVcDhoZG52dnBTYkNELXZMSHc3LVFSU0NnMER5T3NJbnItV0ZxeUl3czY0QThrYmlUd2k4aFhEcjRjdjV4ZGJEUkowRFY3dWJ4Q2k?oc=5",
+      "image": "tokyo.jpg",
+      "alt": "Tokyo cityscape.",
+      "caption": "File photo: Tokyo cityscape.",
+      "credit_url": "",
+      "keywords": "Apple, Japan news, PulseWire Global",
+      "key_points": [
+        "The latest on Apple: ZDNET reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "Reported by ZDNET — the original reporting is linked at the end of this story.",
+        "Filed under Japan · Japan news, updated hourly as the story develops."
+      ],
+      "why": "Apple is in focus for readers in Japan right now. PulseWire links the original reporting by ZDNET so every detail can be checked at the source.",
+      "body": [
+        "The latest on Apple: ZDNET reporting on this developing story from Japan, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from ZDNET. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
+    {
+      "slug": "fed-s-favorite-inflation-gauge-to-cement-tightening-plans",
+      "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
+      "dek": "The latest on inflation: Bloomberg.com reporting on this sports story from China, summarised by PulseWire with the original source linked for verification.",
+      "category": "Sports",
+      "country": "China",
+      "tags": [
+        "inflation"
+      ],
+      "published": "2026-12-21T21:54:16-05:00",
+      "source_name": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
+      "image": "football.jpg",
+      "alt": "An American football stadium.",
+      "caption": "File photo: An American football stadium.",
+      "credit_url": "",
+      "keywords": "inflation, China news, Sports news, PulseWire Global",
+      "key_points": [
+        "The latest on inflation: Bloomberg.com reporting on this sports story from China, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Bloomberg.com — the original reporting is linked at the end of this story.",
+        "Filed under Sports · China news, updated hourly as the story develops."
+      ],
+      "why": "inflation is in focus for readers in China right now. PulseWire links the original reporting by Bloomberg.com so every detail can be checked at the source.",
+      "body": [
+        "The latest on inflation: Bloomberg.com reporting on this sports story from China, summarised by PulseWire with the original source linked for verification.",
+        "The report comes from Bloomberg.com. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
+        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
+      ]
+    },
     {
       "slug": "jim-hiller-pre-game-vs-washington-capitals-december-21-2026",
       "title": "Jim Hiller | Pre Game vs Washington Capitals | December 21, 2026",
@@ -3863,362 +4204,6 @@
       "body": [
         "The latest on Canada: Automotive News reporting on this developing story from Canada, summarised by PulseWire with the original source linked for verification.",
         "The report comes from Automotive News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "powerful-stories-from-the-nt-among-major-literary-award-winners-for-2026",
-      "title": "Powerful stories from the NT among major literary award winners for 2026",
-      "dek": "The latest on Australia: ABC News & Headlines – Australian Broadcasting Corporation reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
-      "category": "Australia",
-      "country": "Australia",
-      "tags": [
-        "Australia"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "ABC News & Headlines – Australian Broadcasting Corporation",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWG9pOHByMXBRYkpNa2VxdXY2M0x3LWlNYU9uRmFsZDloSXVPMWpCeVRBVS1IaVVVVkJXQjh5UTBxTG9IZGo2RUpPSVVScjB1RW9taWlJcHVIMmhuOWJFa2YyZFNzQ2JOMllGbDRwREN2Y2h6TTI5YnNqQlFrRmpZV1lpdGN2dmIzbjNaWjNPU29wYkJic1J4ME9CbjVyaUdf?oc=5",
-      "image": "tokyo.jpg",
-      "alt": "Tokyo cityscape.",
-      "caption": "File photo: Tokyo cityscape.",
-      "credit_url": "",
-      "keywords": "Australia, Australia news, PulseWire Global",
-      "key_points": [
-        "The latest on Australia: ABC News & Headlines – Australian Broadcasting Corporation reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
-        "Reported by ABC News & Headlines – Australian Broadcasting Corporation — the original reporting is linked at the end of this story.",
-        "Filed under Australia · Australia news, updated hourly as the story develops."
-      ],
-      "why": "Australia is in focus for readers in Australia right now. PulseWire links the original reporting by ABC News & Headlines – Australian Broadcasting Corporation so every detail can be checked at the source.",
-      "body": [
-        "The latest on Australia: ABC News & Headlines – Australian Broadcasting Corporation reporting on this developing story from Australia, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from ABC News & Headlines – Australian Broadcasting Corporation. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "japan-favored-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions-study",
-      "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-      "dek": "The latest on Tech: Tech Xplore reporting on this tech story from Japan, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "Japan",
-      "tags": [
-        "Tech",
-        "Japan"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "Tech Xplore",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVlppLWRvVS1XakxlZXNNMjYtSEVzakVTaUduZThmdE5iUlJHbnBfUDVxakNOTG9OLXlMSXAxWmJPOXZNWkttYUZ4TExpZmppMzFWOFhYRWxXa3NCbFJHWlRUSS1qNmlrUUpsUmp0T01pbjVFSTNqLTBlTUtpdVNDQlNn?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "Tech, Japan, Japan news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on Tech: Tech Xplore reporting on this tech story from Japan, summarised by PulseWire with the original source linked for verification.",
-        "Reported by Tech Xplore — the original reporting is linked at the end of this story.",
-        "Filed under Tech · Japan news, updated hourly as the story develops."
-      ],
-      "why": "Tech is in focus for readers in Japan right now. PulseWire links the original reporting by Tech Xplore so every detail can be checked at the source.",
-      "body": [
-        "The latest on Tech: Tech Xplore reporting on this tech story from Japan, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from Tech Xplore. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "trump-labels-taiwan-made-chips-as-made-in-china",
-      "title": "Trump labels Taiwan-made chips as ‘made in China’",
-      "dek": "The latest on Trump: The Japan Times reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "China",
-      "tags": [
-        "Trump",
-        "computer chips",
-        "Tech",
-        "China"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "The Japan Times",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ21wTVo4T3RMMkk5SHlCTm5VQnVERFlfVndvaVpWY0drNTNITWFPZ2txWkpWTXVaRnZnS0VHc0xlUEFWcDdlN2V0N0Z6QUd2SEoySTRGS3hqTjEzWE9RaVpaSWxvYzhfaEo5NHBTakVCeXJjWU0ySU9SaW9CRFJRZmE1d2NGdGtWdXJlQ2FqSQ?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "Trump, computer chips, Tech, China, China news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on Trump: The Japan Times reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The Japan Times — the original reporting is linked at the end of this story.",
-        "Filed under Tech · China news, updated hourly as the story develops."
-      ],
-      "why": "Trump is in focus for readers in China right now. PulseWire links the original reporting by The Japan Times so every detail can be checked at the source.",
-      "body": [
-        "The latest on Trump: The Japan Times reporting on this tech story from China, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from The Japan Times. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "kansas-city-ranked-as-no-1-soccer-market-in-the-united-states",
-      "title": "Kansas City ranked as No. 1 soccer market in the United States",
-      "dek": "The latest on soccer: Yahoo Sports reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "soccer",
-        "Business",
-        "USA"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "Yahoo Sports",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHFOMDhCQlJCZlZMMHBxdHR4X1A5NmNrSDk3cEViZUZORTlNMDBrQnM2Ymk5NGl0TjkzTGVqWEVaMUQwajFPNG9BWUN0Slc5ak1ZQ20wU1NhcXJ4dGZwdEpXRWNVc1JxSERuS3FmOWV0UVpOUFhfekkyX1Z3LVUxQi0zUEsxdw?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "soccer, Business, USA, USA news, Business news, PulseWire Global",
-      "key_points": [
-        "The latest on soccer: Yahoo Sports reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by Yahoo Sports — the original reporting is linked at the end of this story.",
-        "Filed under Business · USA news, updated hourly as the story develops."
-      ],
-      "why": "soccer is in focus for readers in USA right now. PulseWire links the original reporting by Yahoo Sports so every detail can be checked at the source.",
-      "body": [
-        "The latest on soccer: Yahoo Sports reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from Yahoo Sports. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "who-should-pay-for-ai-expansion-in-u-s",
-      "title": "Who Should Pay for AI Expansion in U.S.?",
-      "dek": "The latest on Tech: China-US Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "Tech",
-        "USA"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "China-US Focus",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd01SWEkxMWVDZ1plZE1zaHhvUm1HTlhDSnk2S3BKOHR6eEg1V1pmbHlJanVybXZSZTk2N3BTR3lWTUNrMlJPSW5Scm9tN0VGcEZWUDJuWVFaZUo3NDBvVmlQbWx2Y05ic3E2bS1pZlVuMnZ1eG54bVdjaklMUnZ3b1F4ZTdQcEhL?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on Tech: China-US Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by China-US Focus — the original reporting is linked at the end of this story.",
-        "Filed under Tech · USA news, updated hourly as the story develops."
-      ],
-      "why": "Tech is in focus for readers in USA right now. PulseWire links the original reporting by China-US Focus so every detail can be checked at the source.",
-      "body": [
-        "The latest on Tech: China-US Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from China-US Focus. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "us-job-openings-rose-to-7-7-million-in-october-most-since-2024-but-hiring-remains-subdued",
-      "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued",
-      "dek": "The latest on Business: Times Argus reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "Business",
-        "USA"
-      ],
-      "published": "2026-12-19T04:25:49-05:00",
-      "source_name": "Times Argus",
-      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeFZLTUxTN2JBdWxIc2U3T2tEUDdtMk5vZTM4OC0zTDBUR1NJczBJMllmWURhdHZSTHQwN21OclZmdGxmU1lSaFRpb21xYjNuVWNMNTFnZGYzVFZmZkJNRi13X2djV3VxMTVILW5rREV1OFpRSWlVUXRrYmxMc3AzckVwX2tuYmhkRHhzV1JOU2VWU0VoeUZVRURCRHpaY3NEQVRZUEZTQnhrS2MzUzQ1eFVoU1Z0aXd1M0dNcHNfMm1JdlhBT1BJSkMybzFocXAzNmZNZW4xUmt2UnNDNjN0YXFmalA1c25rVVRfcUF0Z08?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "Business, USA, USA news, Business news, PulseWire Global",
-      "key_points": [
-        "The latest on Business: Times Argus reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by Times Argus — the original reporting is linked at the end of this story.",
-        "Filed under Business · USA news, updated hourly as the story develops."
-      ],
-      "why": "Business is in focus for readers in USA right now. PulseWire links the original reporting by Times Argus so every detail can be checked at the source.",
-      "body": [
-        "The latest on Business: Times Argus reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "The report comes from Times Argus. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
-      "title": "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More",
-      "dek": "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "USA",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:47-05:00",
-      "source_name": "U.S. News & World Report",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0FVZ0V6aHZhOC1XaC1UZ3IzMXZyaHpDT2xpR20yVlVUYVFxQ3RoejVSa0FkWDlobkV6TkdnbVM2OEoxM0NmcE9NeERHd3VJYmsyRjJSZDJGVS1DbzB0MllpcXNvWlNlajM4Z2JDdWxyTzhoWWZpREZMcDV3dE56Mll1THd0czhxb1czMHVsaS1rcjJ3c2RLOG9jZWFBZm5WRUJDUTYzX2lPQnJINHNHNmlQVUY5NHBIbHV2M3p4ODYwQlFNVXc?oc=5",
-      "image": "capitol.jpg",
-      "alt": "The U.S. Capitol in Washington, D.C.",
-      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
-      "credit_url": "",
-      "keywords": "USA, USA, breaking news, USA news, USA news",
-      "key_points": [
-        "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by U.S. News & World Report so readers can verify every detail.",
-      "body": [
-        "Trump Threatens to Pull Troops From South Korea Unless Seoul Pays More U.S. News & World Report",
-        "The report comes from U.S. News & World Report. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "american-airlines-only-us-carrier-to-rank-in-top-10-worldwide-for-2026",
-      "title": "American Airlines only US carrier to rank in top 10 worldwide for 2026",
-      "dek": "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "USA",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:47-05:00",
-      "source_name": "KX News",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGZCZ0xLaVd5bjdONU5lWlpMWEQ3UDZacGdhYnJxQmhCXzFZbmowUklZYnhMcFRQaDExZGY1M3ZrVlluMDliS2NMT1NZWEV1OUFkUUFiN2NCOTVRZmxMbjBiRTVNY215LTFfcEdHSEg3ZGZZcTAxRk1qbm4xdXcxZzdWeVNWdnpERmhMQ3BSYXRDQ0laWHFxWFNzSG1tTnlzc1hkbkZHRWdxX2xuOFQwaS1n0gG3AUFVX3lxTE9WZ21HY1VsQ1hJLUJ3aFh1R1NoSHF2bWQyNVhxSmtEUkFZekZLZlBVWFJkMHNIVUZJSFJyQi04RUxIcE1aRzNxbERfNVhfWmlJdDdPUDEzSFVPWFlaRUloU3ZuSVhoUUc3WGM3dHFJNlBlZkpESzVlYkh1bENyT2FKWFVFRkxDeHN0eFkzN0lLMGVtT0luQVVLdVBfeXhoY0dIR00tWHFDeW5VN2JRT1RZNExPNUEtSQ?oc=5",
-      "image": "capitol.jpg",
-      "alt": "The U.S. Capitol in Washington, D.C.",
-      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
-      "credit_url": "",
-      "keywords": "USA, USA, breaking news, USA news, USA news",
-      "key_points": [
-        "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by KX News so readers can verify every detail.",
-      "body": [
-        "American Airlines only US carrier to rank in top 10 worldwide for 2026 KX News",
-        "The report comes from KX News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "4-states-sue-anthropic-openai-and-others-seeking-to-halt-high-risk-ai-models-over-safety",
-      "title": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety",
-      "dek": "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Tech",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:48-05:00",
-      "source_name": "CBS News",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUnJiSXU5Nl94YzlsaTVKRWxMbi1aVXJhcHJCZk1HaDNSTnYyUzl4eENJcFVOTlpOZE82amk4RlhJcE1HcnZaQmtTNVZjOHVhRnBxc1pncUVvSjhpbFo5cy1Zb1NzR1dNODNTeG0xUHhOdXA2TkhHVzR6ZzJYMW5admkxc2VEM1ZxS2NHTy1TX294QWpU?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "USA, Tech, breaking news, USA news, Tech news",
-      "key_points": [
-        "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by CBS News so readers can verify every detail.",
-      "body": [
-        "4 states sue Anthropic, OpenAI and others, seeking to halt \"high-risk AI models\" over safety CBS News",
-        "The report comes from CBS News. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "ags-demand-xai-do-more-to-stop-grok-deepfakes",
-      "title": "AGs Demand XAI Do More To Stop Grok Deepfakes",
-      "dek": "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Tech",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:48-05:00",
-      "source_name": "Legal 500",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUE5T0xBOWpPdWhvYWFVTmVqMWRzWUFlZlptSVNvRjBXb1lZYkNRV1VXNmt5cjl5VDczYy03ZG5hb1RIQkZNT3dKellTZjFURmNBalFMVlJpUWRnR2NuMWIzMzlndk8xSi03OEpSZWNJeW9ybmhlVEk3ZDNvYXBOb3M0SWl2emZyMzBURVk3MW5NTzlxVmhoblVZTGpQaUpydXJ6dDBzVVRaanZZ?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "USA, Tech, breaking news, USA news, Tech news",
-      "key_points": [
-        "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Legal 500 so readers can verify every detail.",
-      "body": [
-        "AGs Demand XAI Do More To Stop Grok Deepfakes Legal 500",
-        "The report comes from Legal 500. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "the-stock-market-is-not-the-economy-or-is-it",
-      "title": "The stock market is not the economy. Or is it?",
-      "dek": "The stock market is not the economy. Or is it? Marketplace.org",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Business",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:48-05:00",
-      "source_name": "Marketplace.org",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "USA, Business, breaking news, USA news, Business news",
-      "key_points": [
-        "The stock market is not the economy. Or is it? Marketplace.org"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Marketplace.org so readers can verify every detail.",
-      "body": [
-        "The stock market is not the economy. Or is it? Marketplace.org",
-        "The report comes from Marketplace.org. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
-        "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
-      ]
-    },
-    {
-      "slug": "new-data-shows-massachusetts-labor-force-growing-these-are-the-big-jobs",
-      "title": "New data shows Massachusetts' labor force growing. These are the big jobs",
-      "dek": "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "USA",
-        "Business",
-        "breaking news"
-      ],
-      "published": "2026-12-18T19:15:48-05:00",
-      "source_name": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUN4Y1dENW1DRjNLY09jX0FwZlJxcUdPNS1zNzBNaG5aQ2JBUjU4WHlOcDdxVmpINHFoXy1QVnkzbFR0UnFtV0xTbkdLN1haak1VSXU4R1lBazZUc3NpZDNDbDI4YWtOUENyQkd6RXlzeDZISUFWYWpGRER1em83ZlF1UjZlWnV4ZXJ6Mk5TeWNCcERUMzFtZ1pR?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "USA, Business, breaking news, USA news, Business news",
-      "key_points": [
-        "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance"
-      ],
-      "why": "This story is drawing attention in USA right now and is developing. PulseWire links the original reporting by Yahoo Finance so readers can verify every detail.",
-      "body": [
-        "New data shows Massachusetts' labor force growing. These are the big jobs Yahoo Finance",
-        "The report comes from Yahoo Finance. PulseWire Global checks Google Trends every hour for the United States, Canada, Australia, Japan and China, and publishes verified, developing stories in original words with a link to the source.",
         "This is a developing story. Details may change as officials and reporters confirm more information; the linked source carries the latest verified reporting."
       ]
     }
