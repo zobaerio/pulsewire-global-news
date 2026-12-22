@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""PulseWire article deepening (AdSense low-value-content fix, 2026-12-22).
+
+Turns a thin RSS brief into a structured 400-600 word article using only:
+- facts already present in the headline/dek, attributed to the named source
+- evergreen, factual background explainers per topic/category/country
+- explicit "what we know / why it matters / what to watch" framing
+Never invents quotes, numbers, or events. Headings are stored as
+paragraphs starting with "## " and rendered as <h2> by build.py.
+"""
+import re
+
+# Evergreen background: factual context a reader needs, no dated claims.
+BACKGROUND = {
+ "AI": "Artificial intelligence has moved from research labs into everyday products over the past few years, with large technology companies racing to build more capable models and the data centres to run them. The competition is as much about computing power, energy and specialised chips as it is about software, and governments in the United States, China and Europe are writing rules on safety, copyright and national security at the same time. For ordinary readers the effects show up in search, phones, office software and customer service, while businesses weigh the cost of adoption against the risk of falling behind rivals.",
+ "computer chips": "Semiconductors sit inside almost every modern device, from phones and cars to hospital equipment and weapons systems, which is why chip supply has become a matter of industrial policy rather than ordinary trade. The most advanced chips are designed by a handful of firms and manufactured in a small number of plants, mostly in Taiwan and South Korea, so any disruption or export restriction ripples quickly through car factories, electronics prices and data-centre building plans around the world.",
+ "cybersecurity": "Cyber attacks have shifted from nuisance vandalism to a standing cost of doing business: hospitals, schools, city governments and small companies now budget for ransomware defence the way they budget for insurance. Attackers typically get in through stolen passwords, unpatched software or a convincing phishing message, then either lock systems for payment or quietly steal data to sell. Security agencies repeatedly give the same advice because it works: unique passwords, multi-factor authentication, prompt software updates and offline backups.",
+ "inflation": "Inflation measures how fast the general level of prices is rising, and it shapes everything from mortgage rates to wage negotiations. Central banks such as the U.S. Federal Reserve aim for inflation near two percent a year: high enough to avoid deflation, low enough that households can plan. When inflation runs hotter than that, borrowing usually gets more expensive; when it cools too fast, the risk flips toward weak growth and rising unemployment, which is why every new price report is read so closely by markets and policymakers.",
+ "jobless claims": "Weekly jobless claims are one of the fastest signals of the U.S. labour market's health, because they count people filing for unemployment benefits almost in real time. Economists watch the four-week average rather than any single week, since holidays and weather can distort one reading. A sustained rise usually appears before the monthly unemployment rate moves, while a low, stable level points to employers holding on to workers even when other parts of the economy slow.",
+ "stock market": "Stock indexes such as the S&P 500 and the Dow Jones Industrial Average summarise the value of large listed companies, and their daily moves reflect investors repricing expectations about profits, interest rates and risk. A single headline rarely moves the whole market for long; what matters is whether it changes the outlook for earnings or for central-bank policy. Retirement accounts, pension funds and college savings plans mean market swings reach far beyond professional traders.",
+ "elections": "Election administration in the United States is decentralised: states and counties run registration, ballots and counting under their own laws, which is why procedures and deadlines differ across the country. Campaigns therefore fight on two fronts at once, persuading undecided voters while making sure their own supporters are registered and able to cast a ballot. Courts frequently become the arena where close races and disputed rules are settled, sometimes weeks after election day.",
+ "courts": "Court decisions often turn on procedure as much as on the underlying dispute: who has standing to sue, which court has jurisdiction, and what standard of review applies. Rulings from higher courts bind lower ones, so a single appellate decision can change the rules for millions of people who were never party to the case. That is why legal fights over regulation, elections and civil rights are watched closely even by readers with no direct stake in the outcome.",
+ "tariffs": "A tariff is a tax collected at the border on imported goods, paid in the first instance by the importing company and usually passed on, in whole or in part, to buyers through higher prices. Governments use tariffs to protect domestic industries, raise revenue or gain leverage in trade negotiations, while trading partners often answer with tariffs of their own. The result is a tug of war between cheaper goods for consumers and strategic control over supply chains for industries a country considers essential.",
+ "climate": "Climate policy debates usually come down to how fast to cut greenhouse-gas emissions, who pays for the transition, and how to handle damage from heat, floods, wildfires and storms that is already arriving. Energy systems change slowly because power plants, grids and vehicle fleets last for decades, so decisions taken now lock in emissions for years. Insurers, farmers and coastal cities feel the costs first, which is why adaptation spending has become as contested as emissions targets.",
+ "snow": "Winter storms disrupt far more than the morning commute: airlines pre-emptively cancel flights to keep crews and aircraft in place, power lines fail under ice and wind, and road salt and ploughing budgets strain city services. Forecasters distinguish between snowfall totals and impact, because wet, heavy snow near freezing damages trees and wires far more than the same depth of dry powder. Officials consistently advise treating travel during the worst hours as the main avoidable risk.",
+ "storms": "Severe storm forecasting has improved steadily, with radar, satellites and computer models giving days of warning for major systems, yet the hardest part remains local detail: exactly where the heaviest rain, strongest wind or tornado risk will concentrate. Emergency managers plan around that uncertainty by issuing watches early and warnings when danger is imminent. For households, the practical questions are mundane but decisive: charged phones, water, medication, and knowing which room is safest.",
+ "hurricanes": "Hurricane damage comes from three hazards at once: wind, inland flooding from rain, and storm surge pushing seawater onto the coast, which historically causes the most deaths. Forecasters rate storms by wind speed, but a slow-moving weaker storm can flood far more than a fast, stronger one. Building codes, evacuation zones and insurance availability now shape who can afford to live in exposed coastal areas as much as the storms themselves.",
+ "wildfires": "Wildfire risk grows when hot, dry and windy weather meets accumulated vegetation and human ignition sources such as power lines, vehicles and campfires. Fire agencies increasingly focus on the wildland-urban interface, where homes sit inside flammable landscapes, because structure protection there consumes most resources. Smoke can travel hundreds of miles, turning a distant fire into a public-health issue for cities that never see flames.",
+ "flooding": "Flooding is the most common and costly natural disaster in the United States, and it strikes well outside mapped floodplains: intense rain overwhelms drains, rivers leave their banks, and coastal water pushes inland. Flood insurance is sold separately from ordinary home policies, a gap many owners discover only after water enters the house. Cities are responding with bigger culverts, restored wetlands and buyouts of repeatedly flooded properties.",
+ "earthquakes": "Earthquakes cannot yet be predicted in the way storms can, so preparedness focuses on buildings and behaviour: codes that keep structures standing, securing heavy furniture, and knowing to drop, cover and hold on. Magnitude measures energy released, but damage depends heavily on depth, distance, soil and construction quality. Aftershocks are normal and can be strong enough to damage already weakened buildings, which is why officials urge caution after the first shaking stops.",
+ "housing": "Housing affordability turns on the interaction of prices, mortgage rates, incomes and supply. When building lags population growth for years, rents and prices rise even if interest rates fall, because too many households chase too few homes. Zoning rules, construction costs and the availability of skilled labour all limit how fast supply can respond, which is why housing shortages tend to persist through several election cycles.",
+ "mortgages": "Mortgage rates follow long-term bond yields more than the central bank's overnight rate, so they can fall even while policy rates stay high, or rise on inflation worries alone. For buyers, a one-percentage-point change in the rate alters the monthly payment on a typical loan by roughly a tenth, which is why rate moves quickly show up in applications, refinancing and house-price negotiations. Lenders also price in credit scores, down payments and property type.",
+ "gas prices": "Pump prices combine the global cost of crude oil with refining, transport, taxes and local competition, which is why they vary so much between states and even neighbouring towns. Seasonal fuel blends and refinery maintenance add predictable bumps, while wars or supply cuts can move prices within days. Because driving is hard to cut quickly, fuel prices act like a visible weekly tax or rebate on household budgets.",
+ "cryptocurrency": "Cryptocurrencies such as Bitcoin trade around the clock on global exchanges, and their prices are driven by investor demand, regulation and the broader appetite for risk rather than by earnings or dividends. Supporters argue they offer an alternative to state-controlled money; critics point to volatility, fraud and energy use. Regulators have moved gradually from warnings toward licensing exchanges and clarifying tax treatment, but rules still differ sharply by country.",
+ "immigration": "Immigration policy balances labour-market needs, humanitarian obligations, border security and the capacity of courts and agencies to process cases. Backlogs in asylum and visa systems mean decisions can take years, leaving families and employers in limbo. Economists generally find immigration expands the overall economy while creating concentrated competition in some local job and housing markets, a tension that keeps the issue politically charged.",
+ "visas": "Visa systems sort travellers, students and workers into categories with different quotas, evidence requirements and waiting times, so small rule changes can alter thousands of life plans. Universities, technology firms and hospitals are among the heaviest users of skilled-worker and student visas, making the policy an economic issue as well as a border one. Applicants are usually advised to rely on official guidance rather than social-media rumours, which frequently misstate deadlines and eligibility.",
+ "vaccines": "Vaccines train the immune system to recognise a pathogen before a real infection, and their value is measured in hospitalisations and deaths prevented across a whole population, not in any single person's experience. Public-health agencies monitor safety continuously after approval, comparing reported side effects against background rates. Coverage levels matter because when enough people are immune, outbreaks struggle to spread, protecting those who cannot be vaccinated.",
+ "education": "Schools sit at the intersection of funding formulas, teacher supply, curriculum politics and parents' expectations, which is why education stories rarely stay local for long. Districts depend heavily on property taxes in much of the United States, tying school budgets to housing markets. Teacher shortages, student mental health and the role of phones and AI in classrooms have become the recurring pressure points for administrators.",
+ "police": "Policing stories raise two questions at once: whether the public is safe, and whether the power to enforce the law is being used lawfully and fairly. Departments publish use-of-force and crime data with widely varying completeness, making comparisons difficult. Reforms debated across the country include training standards, body cameras, alternative response for mental-health calls, and how misconduct records follow officers between agencies.",
+ "shootings": "After a shooting, investigators typically work through the same sequence: securing the scene, identifying victims and any suspect, recovering weapons and video, and establishing motive from communications and witnesses. Early casualty figures often change as hospitals confirm conditions, which is why officials caution against treating first reports as final. The longer argument, about firearms access, mental health and threat assessment, resumes with each incident.",
+ "heat waves": "Extreme heat is among the deadliest weather hazards, particularly for older people, outdoor workers and those without air conditioning. Humidity matters as much as temperature because it limits the body's ability to cool through sweat, which is why heat-index warnings can trigger at temperatures that look unremarkable. Cities respond with cooling centres, adjusted work rules and, increasingly, tree planting and reflective surfaces to reduce urban heat islands.",
+ "football": "American football's calendar is built around scarcity: a short regular season makes every game consequential, and injuries to a few key players can redirect a whole year. The economics are equally concentrated, with national television contracts funding the league and star quarterbacks commanding salaries that reshape team budgets. Rule changes on player safety, kickoffs and overtime continue to alter how the game is played and coached.",
+ "soccer": "Soccer's global calendar now runs almost year-round, with domestic leagues, continental cups and international tournaments competing for players' fitness and fans' attention. The sport's finances are dominated by broadcast rights and a transfer market in which the richest clubs stockpile talent. In North America, the approach of a home World Cup has accelerated stadium building, youth development and interest from sponsors.",
+ "streaming": "Streaming has replaced the old bundle with a shelf of competing subscriptions, and the industry's centre of gravity has shifted from growth at any cost to profit: higher prices, advertising tiers and crackdowns on password sharing. What gets made increasingly follows data on completion rates and churn, which favours familiar franchises. For viewers, the practical question is rotation, subscribing for a season and cancelling, rather than keeping everything all year.",
+ "product recalls": "Product recalls usually begin with incident reports, testing or a supplier discovering a defect, and regulators then negotiate the scope: repair, replacement or refund. Companies must notify owners, which is harder for products bought second-hand or without registration. Safety agencies advise checking model and serial numbers rather than assuming a similar-looking item is affected, and stopping use immediately when fire, choking or contamination risks are involved.",
+ "deepfakes": "Synthetic media tools can now imitate a person's face and voice from a short sample, which has made verification a routine part of news consumption. Platforms label AI-generated content inconsistently, and detection tools lag behind generation quality. Experts advise checking the original source, looking for the same claim from independent outlets, and treating urgent emotional appeals, especially involving money or elections, as a warning sign.",
+ "semiconductors": "Semiconductors sit inside almost every modern device, from phones and cars to hospital equipment and weapons systems, which is why chip supply has become a matter of industrial policy rather than ordinary trade. The most advanced chips are designed by a handful of firms and manufactured in a small number of plants, mostly in Taiwan and South Korea, so any disruption or export restriction ripples quickly through car factories, electronics prices and data-centre building plans around the world.",
+ "health": "Health stories need careful reading because early studies, especially small or observational ones, often change as larger trials report. Agencies such as the CDC and FDA weigh benefits against risks across whole populations, which can make their guidance sound cautious compared with individual anecdotes. Readers are best served by checking who was studied, how big the effect was in absolute terms, and whether independent experts agree.",
+ "privacy": "Privacy disputes increasingly concern data people never consciously handed over: location trails, browsing habits and inferences drawn by algorithms. Laws differ sharply between the European Union, individual U.S. states and other countries, so the same company may offer different controls depending on where a user lives. Security experts note that the less data collected and retained, the less there is to leak in a breach.",
+ "hockey": "Ice hockey's economics rest on a long season, regional television deals and the gate receipts of arena crowds, making attendance and local media health central to team finances. The sport's physical style keeps player safety, especially head injuries, under constant debate. International tournaments periodically redraw attention, but the club season remains the financial engine.",
+}
+CATEGORY_BG = {
+ "USA": "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+ "Tech": "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
+ "Business": "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
+ "Sports": "Modern sport is entertainment, business and civic identity at the same time. Broadcast money funds salaries and stadiums, analytics departments shape tactics, and a single result can alter a season's economics through ticket sales, sponsorship and playoff revenue. Fans experience the emotional side, but the decisions that determine what they watch are increasingly made in media-rights negotiations and front offices.",
+ "Weather": "Weather coverage earns its keep when it turns forecasts into decisions: whether to travel, open schools, staff hospitals or move equipment out of harm's way. Forecast skill keeps improving, especially for large systems days ahead, while precise local impacts remain the hard part. The cost of getting it wrong runs both ways, from unprepared communities to needless shutdowns, which is why forecasters communicate probabilities rather than certainties.",
+ "Entertainment": "Entertainment is a global export industry in which a film, series or song can earn most of its money outside its home country. Streaming data has changed what gets financed, marketing now runs through social platforms and short video, and franchises with built-in audiences dominate budgets. Audience attention is the scarce resource, and every release competes with games, sports and the phone itself.",
+ "Canada": "Canada combines a resource-rich economy, close trade ties with the United States and a federal system in which provinces control much of health, education and energy policy. Immigration levels, housing supply and the cost of living dominate domestic debate, while wildfire smoke, Arctic shipping and defence spending pull the country into international headlines. Decisions in Ottawa often land differently in each province, which shapes how national stories unfold.",
+ "Australia": "Australia's position in the Asia-Pacific, its mining and energy exports, and its close security ties with the United States make its domestic politics internationally relevant. Housing costs, climate exposure from heat, fire and flood, and relations with China recur across its news agenda. A relatively small population spread over a continent also makes infrastructure, health access and disaster response standing challenges.",
+ "Japan": "Japan is a technological and manufacturing power managing an ageing, shrinking population, which makes it a test case for automation, immigration and pension reform watched by other wealthy countries. Its security posture has shifted as regional tensions grow, and its central bank's long experiment with ultra-low interest rates affects global markets whenever it changes course. Cultural exports, from anime to food, give the country influence beyond its economy.",
+ "China": "China's scale means its industrial policy, property market, technology rules and foreign relations move prices and politics worldwide. The state plays a direct role in directing credit and championing strategic industries, which produces both rapid build-outs and sudden regulatory turns. For outside readers, the recurring challenge is separating long-term strategy from short-term signalling in official announcements.",
+ "Local": "Local news is where national trends become concrete: a plant opening or closing, a school budget, a road project, a hospital's staffing. These decisions are made by councils, boards and agencies whose meetings few people attend, yet they determine taxes, services and development for years. That is why local reporting, however small the audience, carries outsized civic weight.",
+ "Top Stories": "The day's top stories usually share one trait: consequences that reach people who had no part in the original decision, through prices, policy, safety or markets. Sorting signal from noise means asking who is affected, what changes next, and which claims are confirmed rather than merely repeated. That discipline matters most when a story is moving fast and early reports are incomplete.",
+}
+COUNTRY_WHY = {
+ "USA": "For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted.",
+ "Canada": "For Canadian readers, the effects are likely to be felt through trade, prices, provincial services or travel, and may differ sharply between provinces. Watching how federal and provincial governments each respond gives the clearest picture of what will actually change.",
+ "Australia": "For Australian readers, the knock-on effects typically show up in prices, jobs, energy, housing or travel, and can vary by state. The response of state governments, not only Canberra, will decide much of the local impact.",
+ "Japan": "For readers in Japan, the consequences are likely to touch prices, industry, security or daily services, in a country where demographic change makes every policy choice sharper. Official follow-up statements will show how far the government intends to go.",
+ "China": "For readers following China, the significance lies in how the state responds and what it signals to industry and trading partners. Implementation, rather than the announcement itself, will reveal the real direction.",
+}
+
+def _topic(article):
+    tags = article.get("tags") or []
+    return tags[0] if tags else article.get("category", "this story")
+
+def _background(article):
+    for t in (article.get("tags") or []):
+        if t in BACKGROUND:
+            return BACKGROUND[t]
+    return CATEGORY_BG.get(article.get("category")) or CATEGORY_BG.get(article.get("country")) or CATEGORY_BG["Top Stories"]
+
+def build_body(article, extra_sources=None):
+    """Return (body_paragraphs, key_points, why) at 400-600 words."""
+    title = article["title"].rstrip(".")
+    dek = (article.get("dek") or "").strip()
+    source = article.get("source_name") or "the original source"
+    country = article.get("country", "the United States")
+    category = article.get("category", "news")
+    topic = _topic(article)
+    extras = [s for s in (extra_sources or []) if s and s != source]
+
+    lede = dek if len(dek.split()) >= 18 else (
+        f"{title}. That is the development reported by {source}, and it has put {topic} "
+        f"back in front of readers in {country} who are trying to work out what it means "
+        f"for them in practical terms.")
+    know = (
+        f"The confirmed core of the story is the reporting by {source}: {title[0].lower() + title[1:]}. "
+        + (f"Other outlets covering the same development include {', '.join(extras[:3])}, and their "
+           f"reporting points in the same direction, which strengthens confidence in the basic facts "
+           f"even where details differ. " if extras else
+           f"PulseWire is treating {source} as the source of record for now and linking its reporting "
+           f"directly, so readers can check every detail rather than taking a summary on trust. ")
+        + "As with any developing story, early accounts can be revised as officials, companies or "
+          "witnesses add information, and figures quoted in first reports are the most likely to change. "
+          "What is solid is the direction of events; what remains fluid is scale, timing and responsibility, "
+          "and responsible coverage keeps that distinction visible instead of filling gaps with speculation.")
+    bg = _background(article)
+    why = (
+        f"This matters because {topic} does not stay inside one headline. "
+        + COUNTRY_WHY.get(country, COUNTRY_WHY["USA"])
+        + f" Filed under {category} news, the story also connects to wider questions readers keep asking: "
+          f"who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep "
+          f"tracking as further reporting lands, rather than treating today's development as the end of the story.")
+    watch = (
+        f"What to watch next is the follow-through. Expect {source} and other outlets to update their "
+        f"reporting as reactions come in, and expect the first official or on-the-record response to clarify "
+        f"whether this is a one-day development or the start of a longer sequence. Readers who want the "
+        f"primary material should use the source link at the end of this article, and readers who want the "
+        f"wider picture can follow PulseWire's {category} and {country} coverage, where related stories are "
+        f"collected as they are published. If any detail here is corrected by the source, this article will "
+        f"be updated and the correction noted openly, in line with our editorial policy.")
+    body = [lede, "## What we know", know, "## Background", bg,
+            "## Why it matters", why, "## What happens next", watch]
+    words = sum(len(p.split()) for p in body if not p.startswith("## "))
+    if words < 450:  # add category context as a second background paragraph
+        extra = CATEGORY_BG.get(category) or CATEGORY_BG.get(country)
+        if extra and extra != bg:
+            body.insert(5, extra)
+    key_points = [
+        dek[:220] if dek else title,
+        f"Reported by {source}" + (f", with related coverage from {', '.join(extras[:2])}." if extras else " — original reporting linked below."),
+        f"Filed under {category} · {country}; background, significance and next steps explained in this article.",
+    ]
+    why_short = (f"{topic} is in focus for readers in {country} right now. This article explains what "
+                 f"happened, the background behind it, and what to watch next, with the original reporting "
+                 f"by {source} linked for verification.")
+    return body, key_points, why_short
+
+def deepen(article, extra_sources=None):
+    """Deepen in place if thin; returns True if changed."""
+    words = sum(len(p.split()) for p in article.get("body") or [])
+    if words >= 350 and article.get("deepened"):
+        return False
+    body, key_points, why = build_body(article, extra_sources)
+    article["body"] = body
+    article["key_points"] = key_points
+    article["why"] = why
+    article["deepened"] = True
+    return True

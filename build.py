@@ -438,7 +438,9 @@ def build():
         paras = "".join(f"<p>{esc(p)}</p>" for p in a["body"])
         # insert in-article ad after first paragraph
         parts = a["body"]
-        body_html = f"<p>{esc(parts[0])}</p>" + ad_slot("in_article") + "".join(f"<p>{esc(p)}</p>" for p in parts[1:])
+        def para(p):
+            return f"<h2>{esc(p[3:].strip())}</h2>" if p.startswith("## ") else f"<p>{esc(p)}</p>"
+        body_html = f"<p>{esc(parts[0])}</p>" + ad_slot("in_article") + "".join(para(p) for p in parts[1:])
         keys = "".join(f"<li>{esc(k)}</li>" for k in a["key_points"])
         tags = "".join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' if slugify(t) in TAG_PAGES
                        else f'<li><a href="/search/?q={urllib.parse.quote(t)}">{esc(t)}</a></li>' for t in a["tags"])
@@ -856,7 +858,7 @@ figcaption{font-size:.83rem;color:var(--muted);margin-top:7px;line-height:1.45}
 [data-theme=dark] .story-tools button{color:#fff;border-color:#47608f}
 .story-tools button:hover{background:var(--navy);color:#fff}
 .story figure img{aspect-ratio:16/9;object-fit:cover}
-.story-body p{font-size:1.1rem;line-height:1.75;margin:0 0 18px}
+.story-body p{font-size:1.1rem;line-height:1.75;margin:0 0 18px}.story-body h2{font-size:1.35rem;margin:26px 0 10px}
 .story-body>p:first-of-type::first-letter{font-family:Georgia,serif;font-size:3.1em;font-weight:800;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--navy)}
 [data-theme=dark] .story-body>p:first-of-type::first-letter{color:#fff}
 .keypoints{background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--red);border-radius:12px;padding:16px 20px;margin:20px 0}

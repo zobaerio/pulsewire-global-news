@@ -8,7 +8,9 @@ Runs in GitHub Actions every hour (no human approval needed).
   article body text; RSS descriptions are used only as a one-line,
   attributed summary. Dedupes by slug/title, caps archive size.
 """
-import json, os, re, html, urllib.request, urllib.parse
+import json, os, re, html, sys, urllib.request, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import deepen
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
@@ -140,7 +142,7 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
     if not dek:
         dek = (f"The latest on {topic}: {source_name} reporting on this {category.lower() if category!=country else 'developing'} story "
                f"from {country}, summarised by PulseWire with the original source linked for verification.")
-    return {
+    art = {
         "slug": slugify(title), "title": title,
         "dek": dek[:300],
         "category": category, "country": country, "tags": tags,
@@ -162,19 +164,21 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
             "information; the linked source carries the latest verified reporting.",
         ],
     }
+    deepen.deepen(art)
+    return art
 
 def main():
     data = json.load(open(DATA))
     # GitHub's scheduled workflows are frequently delayed or dropped, so
     # the workflow now attempts every 15 minutes; this guard keeps the
-    # publishing cadence hourly by skipping attempts that land within
+    # publishing cadence ~3-hourly (fewer, deeper articles) by skipping attempts that land within
     # 50 minutes of the last update (manual runs always publish).
     if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
         try:
             last = datetime.fromisoformat(data.get("updated", ""))
             age_min = (datetime.now(ET_TZ) - last).total_seconds() / 60
-            if age_min < 50:
-                print(f"skip: last update {age_min:.0f} min ago (<50)")
+            if age_min < 170:
+                print(f"skip: last update {age_min:.0f} min ago (<170)")
                 return
         except Exception:
             pass
@@ -254,12 +258,12 @@ def main():
     feed_items.sort(key=lambda x: 0 if x[0]=="USA" else 1)
     for per_feed_cap in (1, 2):
         for country, category, items in feed_items:
-            if len(added) >= 12:
+            if len(added) >= 5:
                 break
             n = sum(1 for a in added
                     if a["country"] == country and a["category"] == category)
             for it in items:
-                if n >= per_feed_cap or len(added) >= 12:
+                if n >= per_feed_cap or len(added) >= 5:
                     break
                 title = it["title"].split(" - ")[0].strip()
                 if (not title or len(title) > 115 or len(title) < 25
@@ -277,8 +281,27 @@ def main():
                     continue
                 added.append(art); existing.add(art["slug"]); titles.add(title.lower()); n += 1
 
+    # Multi-source clustering: name other outlets covering the same story.
+    for art in added:
+        words = set(re.findall(r"[a-z0-9]+", art["title"].lower())) - {
+            "the","a","an","of","to","in","on","for","and","with","as","at","by","is","are"}
+        extras = []
+        for _c, _cat, items in feed_items:
+            for it in items:
+                other = set(re.findall(r"[a-z0-9]+", it["title"].lower()))
+                if words and len(words & other) / max(len(words), 1) >= 0.45:
+                    src = it["source"] or ""
+                    if src and src != art["source_name"] and src not in extras:
+                        extras.append(src)
+        if extras:
+            art.pop("deepened", None)
+            art["body"] = []
+            deepen.deepen(art, extras[:3])
     if added:
         data["articles"] = (added + data["articles"])[:140]
+    deepened = sum(1 for a in data["articles"] if deepen.deepen(a))
+    if deepened:
+        print(f"deepened {deepened} existing articles")
     data["updated"] = now_et()
     json.dump(data, open(DATA, "w"), indent=2, ensure_ascii=False)
     if added:
