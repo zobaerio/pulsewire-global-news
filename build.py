@@ -290,7 +290,7 @@ def footer():
 <nav aria-label="Popular topics"><h2>U.S. hubs</h2><ul>{hub_footer}</ul><h2>Popular topics</h2><ul class="foot-tags">{''.join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' for t,_ in POPULAR_TAGS)}</ul></nav>
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
-</div><div class="wrap foot-editions"><span>Editions:</span>{''.join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)}</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p></div></footer>
+</div><div class="wrap foot-editions"><span>Editions:</span>{''.join(f'<a href="/country/{slugify(c)}/">{esc(c)}</a>' for c in COUNTRIES)}</div><div class="wrap foot-base"><p>© 2026 {esc(SITE)}. All rights reserved. File photos are labelled and credited; they illustrate stories and are not presented as photos of the event itself.</p><p>Developed by <a href="https://zobaer-io.vercel.app" target="_blank" rel="noopener noreferrer">MD Zobaer Hasan</a></p></div></footer>
 <script src="/assets/app.js" defer></script>{social_bar()}
 </body></html>"""
 
