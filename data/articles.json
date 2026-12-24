@@ -1,58 +1,241 @@
 {
-  "updated": "2026-12-24T10:57:55-05:00",
+  "updated": "2026-12-24T16:14:44-05:00",
   "trending": [
     {
-      "term": "musician",
+      "term": "brooke rollins christmas message ruling",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "texas tornadoes",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "chantelle cameron",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "coby bryant",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "caitlin clark",
       "geo": "USA",
       "bucket": "1000+"
     },
     {
-      "term": "terence crawford middleweight title offer",
+      "term": "dijon lee jr",
       "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "errol zimmerman",
+      "geo": "Canada",
+      "bucket": "100+"
+    },
+    {
+      "term": "whats open on christmas day",
+      "geo": "Canada",
       "bucket": "500+"
     },
     {
-      "term": "nfl football today",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "songwriter",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "stephanie vaquer",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "football today",
-      "geo": "USA",
-      "bucket": "5000+"
-    },
-    {
-      "term": "law",
+      "term": "gta vi",
       "geo": "Canada",
       "bucket": "200+"
     },
     {
-      "term": "nikita kucherov",
-      "geo": "Canada",
-      "bucket": "200+"
-    },
-    {
-      "term": "lcbo christmas eve hours",
-      "geo": "Canada",
-      "bucket": "200+"
-    },
-    {
-      "term": "javier milei",
+      "term": "the debut",
       "geo": "Canada",
       "bucket": "100+"
     }
   ],
   "articles": [
+    {
+      "slug": "trump-official-stopped-from-sending-christmas-wishes-to-federal-employees",
+      "title": "Trump official stopped from sending Christmas wishes to federal employees",
+      "dek": "The latest on Trump: New York Post reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends",
+        "Trump"
+      ],
+      "published": "2026-12-24T16:14:43-05:00",
+      "source_name": "New York Post",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeEV3SFVaWV9Oak5YNVJ4S0o5MG5vOXZOdTNOX3d4QUcwUlhkZnNUWWxtenRmYnI5ME5iYmZOQlk5OG9FRTJSdm13NTUyX2xsX21vQ0xUZE5YOG5GZERydlBUQVY4NnZnck1KT1ZocVJtaGZxdnlOcHpnVXZWWDNQd0NTWVVRcDgyUG40YXphWmdqa29jc1d0Z3BHd09uT0hERjVtd2pR?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "Trump, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on Trump: New York Post reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by New York Post — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Trump is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by New York Post linked for verification.",
+      "body": [
+        "The latest on Trump: New York Post reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by New York Post: trump official stopped from sending Christmas wishes to federal employees. PulseWire is treating New York Post as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because Trump does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect New York Post and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "texas-tornado-man-survives-deadly-storm-riding-it-out-in-truck",
+      "title": "Texas tornado: Man survives deadly storm riding it out in truck",
+      "dek": "The latest on Texas: NewsNation reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Weather",
+      "country": "USA",
+      "tags": [
+        "Google Trends",
+        "Texas",
+        "storms"
+      ],
+      "published": "2026-12-24T16:14:44-05:00",
+      "source_name": "NewsNation",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDRzZUlfS3J3aTVEMGxnVDdfeDlWa2liLXFEOFlENVVET2xDdGduU3hfaVN1dkN0QUE0V1gybnF5N09hbU9aRG8yY1NnaHJCd1g1V09wbGlxejZlUVZ5elBHQk1rZVhndVBHSmJTMlNia3h0eFdLNEFwd2xRR3Y1R3dFSkMyNWZkZlHSAY8BQVVfeXFMTnpJcFFpcy1USFlfSzgxOUF5cVVkSmJUX19tSy1PdGp3YU13LWg1S3FiOTJQNjlEUmFCeWI5d21xN2twTTljZTBtZTVwZC1xLUdndC1TWXhwdzJ5UEN1VE1HaE11YzhoZ0hIVjc2WUxYRDJrT3hpTmJ6V29oenZJaHhMZ2ppZlhYcnNFYkRPZ2M?oc=5",
+      "image": "snow.jpg",
+      "alt": "Snow falling in a city.",
+      "caption": "File photo: Snow falling in a city.",
+      "credit_url": "",
+      "keywords": "Texas, storms, USA news, Weather news, PulseWire Global",
+      "key_points": [
+        "The latest on Texas: NewsNation reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by NewsNation — original reporting linked below.",
+        "Filed under Weather · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Texas is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by NewsNation linked for verification.",
+      "body": [
+        "The latest on Texas: NewsNation reporting on this weather story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by NewsNation: texas tornado: Man survives deadly storm riding it out in truck. PulseWire is treating NewsNation as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "Severe storm forecasting has improved steadily, with radar, satellites and computer models giving days of warning for major systems, yet the hardest part remains local detail: exactly where the heaviest rain, strongest wind or tornado risk will concentrate. Emergency managers plan around that uncertainty by issuing watches early and warnings when danger is imminent. For households, the practical questions are mundane but decisive: charged phones, water, medication, and knowing which room is safest.",
+        "Weather coverage earns its keep when it turns forecasts into decisions: whether to travel, open schools, staff hospitals or move equipment out of harm's way. Forecast skill keeps improving, especially for large systems days ahead, while precise local impacts remain the hard part. The cost of getting it wrong runs both ways, from unprepared communities to needless shutdowns, which is why forecasters communicate probabilities rather than certainties.",
+        "## Why it matters",
+        "This matters because Texas does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Weather news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect NewsNation and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Weather and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "chantelle-cameron-vs-mikaela-mayer-predictions-top-picks-for-today-s-super-welterweight-fi",
+      "title": "Chantelle Cameron vs Mikaela Mayer Predictions & Top Picks for Today's Super Welterweight Fight",
+      "dek": "The latest on USA: Covers.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-24T16:14:44-05:00",
+      "source_name": "Covers.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYkExRG9rTEtsWXV6WGZ4VXd6WVRMV3JNZEpQeUhHdXlFbXY1N25FV3pIRUlGOTBDOFFmVVlvNDJ4OXhuNHlXMjhqTmZteGVRSy10WUVfdDE5a3FiQmlES0dkaDBZbElyTXRlNy1PallxSDdhMXNXUDhpWEdYWkp1QklVb3RVOThUbkN0bGFCYWdyeW5QdmRKUlo0RGhleWFZUEpXQ3FKbXROaXpKM2c?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: Covers.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Covers.com — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "USA is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Covers.com linked for verification.",
+      "body": [
+        "The latest on USA: Covers.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by Covers.com: chantelle Cameron vs Mikaela Mayer Predictions & Top Picks for Today's Super Welterweight Fight. PulseWire is treating Covers.com as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because USA does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect Covers.com and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "america-is-misreading-the-ai-race-with-china",
+      "title": "America Is Misreading the AI Race with China",
+      "dek": "The latest on Tech: Foreign Policy in Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [],
+      "published": "2026-12-24T16:14:44-05:00",
+      "source_name": "Foreign Policy in Focus",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vR1FkQS1PQklrSDNvci00R203VE0zanZVSkYyUWx3OXA0RzdULVVUTEZrVUJHRTJBeDF3b2RIM09Sblg1a1RqMzFIUWREMDk4LTRQbGNWT3lBcWR5eDhobXBZZjNhcDdoSVFwLUVuTQ?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Tech: Foreign Policy in Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Foreign Policy in Focus — original reporting linked below.",
+        "Filed under Tech · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Tech is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Foreign Policy in Focus linked for verification.",
+      "body": [
+        "The latest on Tech: Foreign Policy in Focus reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by Foreign Policy in Focus: america Is Misreading the AI Race with China. PulseWire is treating Foreign Policy in Focus as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
+        "## Why it matters",
+        "This matters because Tech does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Tech news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect Foreign Policy in Focus and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Tech and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "what-slowing-population-growth-and-falling-immigration-means-for-the-u-s-economy",
+      "title": "What slowing population growth and falling immigration means for the U.S. economy",
+      "dek": "The latest on immigration: Marketplace.org reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [
+        "immigration"
+      ],
+      "published": "2026-12-24T16:14:44-05:00",
+      "source_name": "Marketplace.org",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUVI1Z2VJM0REZUJmeG9TTGJGYTM3ckxSNmY2SllMLXFlM01xckQ2cTNEOUY5RlY4ZkwxVVZybnBrU1hYWlU5TXZ4TG9wMElSSnd4cF9LV01KTnRPR3dxNEwzbVJPcmVUYXA5QlEtSkhxaVJVeVdyZlZxc2NqZWxXMFo5bnVnaF85WUlRY3Bpa0dFVlkxUC12d0lXZ0RoRmlyQWdsWDNn?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "immigration, USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on immigration: Marketplace.org reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Marketplace.org — original reporting linked below.",
+        "Filed under Business · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "immigration is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Marketplace.org linked for verification.",
+      "body": [
+        "The latest on immigration: Marketplace.org reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by Marketplace.org: what slowing population growth and falling immigration means for the U.S. economy. PulseWire is treating Marketplace.org as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "Immigration policy balances labour-market needs, humanitarian obligations, border security and the capacity of courts and agencies to process cases. Backlogs in asylum and visa systems mean decisions can take years, leaving families and employers in limbo. Economists generally find immigration expands the overall economy while creating concentrated competition in some local job and housing markets, a tension that keeps the issue politically charged.",
+        "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
+        "## Why it matters",
+        "This matters because immigration does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Business news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect Marketplace.org and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Business and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
     {
       "slug": "popular-rock-musician-dies-after-3-year-cancer-battle-taken-too-soon",
       "title": "Popular rock musician dies after 3-year cancer battle: ‘Taken too soon’",
@@ -4965,196 +5148,6 @@
         "This matters because Iran does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
         "## What happens next",
         "What to watch next is the follow-through. Expect EnergyNow.com and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "the-push-is-on-for-ai-regulations-and-oversight-who-will-it-protect-and-who-will-it-benefi",
-      "title": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit?",
-      "dek": "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "Tech",
-        "USA"
-      ],
-      "published": "2026-12-20T07:49:50-05:00",
-      "source_name": "reflector.com",
-      "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVR5VWFzRGJRV05ZRXJ6UnJyaEZJaGhMelFCRUtHOXY2bDF6RGVMYVRXSmRYeDRnSnc3WG5SNDluS2lpcTB2dXRVTDktSXRtZ2ZrTkFZaUpKX1o0ZFNFbDctQTRjQUxYYWJsNEQyQ1UwU29Pc1hRcVptLWo5bWNUME92c1Yxdm1Yb1hSZHFZUkIybktQd1FScE5Nd3ZGZHhUU2hsVTd4SWpCRGZVRGUteC0zbGY5MmRscUhqbU83ZVh5bTJZZzJiMmx4RFpfTW5VeHI4SjI2d01QNlFzUFEyaXRLYzJkR0F0OTFoOXViQkpwbDY0SG1maA?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "Tech, USA, USA news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by reflector.com — original reporting linked below.",
-        "Filed under Tech · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Tech is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by reflector.com linked for verification.",
-      "body": [
-        "The latest on Tech: reflector.com reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by reflector.com: the push is on for AI regulations and oversight. Who will it protect and who will it benefit?. PulseWire is treating reflector.com as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
-        "## Why it matters",
-        "This matters because Tech does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Tech news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect reflector.com and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Tech and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "trump-administration-bypasses-congress-to-advance-nearly-7-billion-in-arms-to-israel",
-      "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
-      "dek": "The latest on Trump: The New York Times reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "Trump",
-        "Congress",
-        "Israel",
-        "USA"
-      ],
-      "published": "2026-12-20T01:35:25-05:00",
-      "source_name": "The New York Times",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kSERGaXFCbTVGUnp4X1FHVExLVXhkdllIbUY4aFdySlQzZGttVmJsUVdSZl9paUZ1bFFON1Y3MzZnZUJkNnRiYmNwajNpU0hsNXhMZHJDZk5sOE05UXlZSUI1MVFsM3NaU0ZOQlVhb0FKTnR3UFVuY1RQZS1XYTQ?oc=5",
-      "image": "capitol.jpg",
-      "alt": "The U.S. Capitol in Washington, D.C.",
-      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
-      "credit_url": "",
-      "keywords": "Trump, Congress, Israel, USA, USA news, PulseWire Global",
-      "key_points": [
-        "The latest on Trump: The New York Times reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The New York Times — original reporting linked below.",
-        "Filed under USA · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Trump is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The New York Times linked for verification.",
-      "body": [
-        "The latest on Trump: The New York Times reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by The New York Times: trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel. PulseWire is treating The New York Times as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
-        "## Why it matters",
-        "This matters because Trump does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect The New York Times and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "goldman-sachs-now-sees-a-1-in-5-chance-of-us-recession-here-s-what-that-number-really-mean",
-      "title": "Goldman Sachs now sees a 1-in-5 chance of US recession. Here's what that number really means for jobs, sav",
-      "dek": "The latest on Business: The Economic Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "Business",
-        "USA"
-      ],
-      "published": "2026-12-20T01:35:25-05:00",
-      "source_name": "The Economic Times",
-      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMXBjSHllNlZZSXFZRUkxRmdkMERTQnBXNVFPREo4VVE2cnRKS0ZQanV1UVdXMHJ2WlZBbms3T2JEWXgxQnp1VGhzeURhblJXajZZSzF0QXJmQ1UzR2lBZ0NQSkFfaXdMS2tEeDRNOXlOcmRRc041Y3ZBeDJ6UlNqcl9fVWFwNEFxbW1HQ0lUMGtrUklTUVFoSUZXVFhBam9kbG9VcE9nb1Rhci1FbWdfSUg5T1RZS3REamdtWDRadFI2cThISFdfbXVieDZIdUF2cGdkRGNDUFl0MUJZcDREcHJEUWFrU2ZUaXNxd1A2eDFibjlZYmZtVjlhZXZkRE5QYXNrZUFLdEoxV3dJQUgzbWtMeEPSAZoCQVVfeXFMUEVNaEJEbzl0SVplZ1Zrc0F6WVhDYzZ2MVo0ZkgxZzFsbG1CbzV5a1JYZVhGV283RkwwX1hjSnppWG5MYUxyWExhaDNhbkhodTRXZEM3MVBVMlpwcFFvSGx4TE1ZN1RFVk9PM3hsQmtjWFNCeVZ1bXNoRWZLSGlycEhjd0Q4aFZTYWNZeGM3cXlOd2xaN19wRHRMZmZ5T2FhY2lZTmpZTmViV2RnVzRvU1F6WmF6TFJmeFVIZ0JrbmpNaEhjcVIwdHItSUlacjNCZVhSNXhNTHlDN05MRk1naU5vczBZTFdKNHVodXpUMXJSVUpYV1g3MEZHLWpPZzRyMmE2MmYwVTUxcjFaSkcyRGFoN2pobktySUZn?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "Business, USA, USA news, Business news, PulseWire Global",
-      "key_points": [
-        "The latest on Business: The Economic Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The Economic Times — original reporting linked below.",
-        "Filed under Business · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Business is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The Economic Times linked for verification.",
-      "body": [
-        "The latest on Business: The Economic Times reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by The Economic Times: goldman Sachs now sees a 1-in-5 chance of US recession. Here's what that number really means for jobs, sav. PulseWire is treating The Economic Times as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
-        "## Why it matters",
-        "This matters because Business does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Business news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect The Economic Times and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Business and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "the-history-of-the-women-s-world-cup-final-1999-home-glory-for-uswnt-caps-off-iconic-tourn",
-      "title": "The history of the Women’s World Cup final – 1999: Home glory for USWNT caps off iconic tournament",
-      "dek": "The latest on World Cup: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "World Cup",
-        "Sports",
-        "USA"
-      ],
-      "published": "2026-12-20T01:35:25-05:00",
-      "source_name": "The New York Times",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNy1qZkJ4NjNhVTRaTG1SRDhzcXk0T3BEcVN0UWNZbDZsVHNnUm1vaWZlSUZiRy1pR1JqTVpCNHZYNnJESC11WU1qc3dDUzRiYjcyUkR2eXZxMDJST3I1cG5fNEloWjdZRFVkLUQydWZac0dhZHRQU0poWUkycjR4WGxsQjdWbVRMWVo2ci1TTENyMGtNWHRIQXlqVG9ZZw?oc=5",
-      "image": "football.jpg",
-      "alt": "An American football stadium.",
-      "caption": "File photo: An American football stadium.",
-      "credit_url": "",
-      "keywords": "World Cup, Sports, USA, USA news, Sports news, PulseWire Global",
-      "key_points": [
-        "The latest on World Cup: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The New York Times — original reporting linked below.",
-        "Filed under Sports · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "World Cup is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The New York Times linked for verification.",
-      "body": [
-        "The latest on World Cup: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by The New York Times: the history of the Women’s World Cup final – 1999: Home glory for USWNT caps off iconic tournament. PulseWire is treating The New York Times as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Modern sport is entertainment, business and civic identity at the same time. Broadcast money funds salaries and stadiums, analytics departments shape tactics, and a single result can alter a season's economics through ticket sales, sponsorship and playoff revenue. Fans experience the emotional side, but the decisions that determine what they watch are increasingly made in media-rights negotiations and front offices.",
-        "## Why it matters",
-        "This matters because World Cup does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Sports news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect The New York Times and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Sports and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "about-350-000-albertans-may-be-affected-by-cyberattack-province-says",
-      "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-      "dek": "The latest on cybersecurity: CBC reporting on this tech story from Canada, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "Canada",
-      "tags": [
-        "cybersecurity",
-        "Tech",
-        "Canada"
-      ],
-      "published": "2026-12-20T01:35:25-05:00",
-      "source_name": "CBC",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "cybersecurity, Tech, Canada, Canada news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on cybersecurity: CBC reporting on this tech story from Canada, summarised by PulseWire with the original source linked for verification.",
-        "Reported by CBC — original reporting linked below.",
-        "Filed under Tech · Canada; background, significance and next steps explained in this article."
-      ],
-      "why": "cybersecurity is in focus for readers in Canada right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by CBC linked for verification.",
-      "body": [
-        "The latest on cybersecurity: CBC reporting on this tech story from Canada, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by CBC: about 350,000 Albertans may be affected by cyberattack, province says. PulseWire is treating CBC as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Cyber attacks have shifted from nuisance vandalism to a standing cost of doing business: hospitals, schools, city governments and small companies now budget for ransomware defence the way they budget for insurance. Attackers typically get in through stolen passwords, unpatched software or a convincing phishing message, then either lock systems for payment or quietly steal data to sell. Security agencies repeatedly give the same advice because it works: unique passwords, multi-factor authentication, prompt software updates and offline backups.",
-        "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
-        "## Why it matters",
-        "This matters because cybersecurity does not stay inside one headline. For Canadian readers, the effects are likely to be felt through trade, prices, provincial services or travel, and may differ sharply between provinces. Watching how federal and provincial governments each respond gives the clearest picture of what will actually change. Filed under Tech news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect CBC and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Tech and Canada coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
       ],
       "deepened": true
     }
