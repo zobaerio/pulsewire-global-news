@@ -1,58 +1,237 @@
 {
-  "updated": "2026-12-23T20:59:07-05:00",
+  "updated": "2026-12-24T03:42:19-05:00",
   "trending": [
     {
-      "term": "clima para amanhã",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "shai gilgeous-alexander",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "kareem abdul-jabbar",
+      "term": "consumers energy",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "milwaukee brewers",
+      "term": "blade",
       "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "kieran culkin",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "christine baranski",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "liam neeson",
-      "geo": "Canada",
       "bucket": "100+"
     },
     {
-      "term": "nba schedule",
-      "geo": "Canada",
+      "term": "perth wildcats",
+      "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "ottawa charge",
-      "geo": "Canada",
+      "term": "friday",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "remodeling",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "nicki minaj",
+      "geo": "USA",
       "bucket": "100+"
     },
     {
-      "term": "zohran mamdani",
+      "term": "bet365",
+      "geo": "Canada",
+      "bucket": "500+"
+    },
+    {
+      "term": "banks cyber attacks",
+      "geo": "Canada",
+      "bucket": "2000+"
+    },
+    {
+      "term": "one in a krillion",
       "geo": "Canada",
       "bucket": "200+"
+    },
+    {
+      "term": "dallas cowboys",
+      "geo": "Canada",
+      "bucket": "100+"
     }
   ],
   "articles": [
+    {
+      "slug": "consumers-energy-files-for-a-natural-gas-rate-hike",
+      "title": "Consumers Energy files for a natural gas rate hike",
+      "dek": "The latest on USA: WJRT ABC12 reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-24T03:42:18-05:00",
+      "source_name": "WJRT ABC12",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkc2d0JiRndnb1BfWkhhN1hEX0pFSkc3YnBKTnpOdXpFZlBUeVg1RldZMjQxTkMwVFJyYlFqZlRGWTZ1cWM1R2U3Uy1WWmlLMHlJTTVlM1BJTHY0X1N1ZXNWNmxqOFpkQ21TMzNYUUNNaVVMM2FUQnEwc200S1FwY0F3TUQyc05KSi1oNjhTQk5XZURJV2RJdHdnb1B6eVBVWGJKbFB4TExWWFFEYnpPeUI2NVF6aks4WHZhMklRQzV6UkJLb29NOXdpMUlGdw?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: WJRT ABC12 reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by WJRT ABC12 — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "USA is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by WJRT ABC12 linked for verification.",
+      "body": [
+        "The latest on USA: WJRT ABC12 reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by WJRT ABC12: consumers Energy files for a natural gas rate hike. PulseWire is treating WJRT ABC12 as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because USA does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect WJRT ABC12 and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "stanford-routs-oregon-state-50-35-in-revived-poinsettia-bowl",
+      "title": "Stanford routs Oregon State 50-35 in revived Poinsettia Bowl",
+      "dek": "The latest on USA: Toledo Blade reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-24T03:42:18-05:00",
+      "source_name": "Toledo Blade",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaUVURlE0X1AxVmk0V0dxcDN4NlB6cDR5RjlzeTNic2F3MnNRUHQ3QXYxcUlsODM5R3BUSFpldVlMTEZia3MtT3AyYmktNF8tYUZzUkw5UVZmMzJjRUNUazlJZ1FXajNuQnFLNXFpV3pmczAta21FY0lZZGl2X0kwdDlKTU1ha3BSTm1yZk00aVRXYVR3RHhMMFNPMEJzVG9rMDBFQXBjaUwzLWc4cWhBUG9PTzlsc2VwX2U2WXg4NEl5cDgxZFNTaDgySGxabzA?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: Toledo Blade reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Toledo Blade, with related coverage from NewsBreak: Local News & Alerts.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Google Trends is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Toledo Blade linked for verification.",
+      "body": [
+        "The latest on USA: Toledo Blade reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by Toledo Blade: stanford routs Oregon State 50-35 in revived Poinsettia Bowl. Other outlets covering the same development include NewsBreak: Local News & Alerts, and their reporting points in the same direction, which strengthens confidence in the basic facts even where details differ. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because Google Trends does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect Toledo Blade and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "adelaide-36ers-vs-perth-wildcats",
+      "title": "Adelaide 36ers vs Perth Wildcats",
+      "dek": "The latest on USA: NBL Australia reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Google Trends"
+      ],
+      "published": "2026-12-24T03:42:19-05:00",
+      "source_name": "NBL Australia",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzVYOWRDcG1uVXNOVTd5bUt4M0t1djBBX1Fqd0h5a21HdnRqb2xGYzJ1SC1OcWNJYk5VWmppMGdONUl1U2VoUzhvNzM3aTUzcDRJRTZwQXp1SnN1SmVDM1Bpa1NoT3N3ZG9mem9JanpvNU91R3VIOEJUbzlUWWNYNHdLTQ?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: NBL Australia reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by NBL Australia — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "USA is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by NBL Australia linked for verification.",
+      "body": [
+        "The latest on USA: NBL Australia reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by NBL Australia: adelaide 36ers vs Perth Wildcats. PulseWire is treating NBL Australia as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because USA does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect NBL Australia and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "sec-pressed-anthropic-to-comply-with-trump-s-order-renaming-ai-to-super-intelligence",
+      "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+      "dek": "The latest on Trump: The Washington Post reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Tech",
+      "country": "USA",
+      "tags": [
+        "Trump",
+        "Anthropic"
+      ],
+      "published": "2026-12-24T03:42:19-05:00",
+      "source_name": "The Washington Post",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
+      "image": "chip.jpg",
+      "alt": "A computer chip.",
+      "caption": "Illustrative photo: A computer chip.",
+      "credit_url": "",
+      "keywords": "Trump, Anthropic, USA news, Tech news, PulseWire Global",
+      "key_points": [
+        "The latest on Trump: The Washington Post reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by The Washington Post — original reporting linked below.",
+        "Filed under Tech · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Trump is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The Washington Post linked for verification.",
+      "body": [
+        "The latest on Trump: The Washington Post reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by The Washington Post: sEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence. PulseWire is treating The Washington Post as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
+        "## Why it matters",
+        "This matters because Trump does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Tech news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect The Washington Post and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Tech and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
+    {
+      "slug": "us-economic-growth-gains-momentum-what-will-the-fed-do-in-2027",
+      "title": "US economic growth gains momentum. What will the Fed do in 2027?",
+      "dek": "The latest on Business: MarketPulse reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "Business",
+      "country": "USA",
+      "tags": [],
+      "published": "2026-12-24T03:42:19-05:00",
+      "source_name": "MarketPulse",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
+      "image": "jobs.jpg",
+      "alt": "People at work in an office.",
+      "caption": "File photo: People at work in an office.",
+      "credit_url": "",
+      "keywords": "USA news, Business news, PulseWire Global",
+      "key_points": [
+        "The latest on Business: MarketPulse reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by MarketPulse — original reporting linked below.",
+        "Filed under Business · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "Business is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by MarketPulse linked for verification.",
+      "body": [
+        "The latest on Business: MarketPulse reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by MarketPulse: uS economic growth gains momentum. What will the Fed do in 2027?. PulseWire is treating MarketPulse as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
+        "## Why it matters",
+        "This matters because Business does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Business news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect MarketPulse and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Business and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
     {
       "slug": "shai-gilgeous-alexander-fills-stat-sheet-tuesday-against-pistons",
       "title": "Shai Gilgeous-Alexander fills stat sheet Tuesday against Pistons",
@@ -4983,191 +5162,6 @@
         "This matters because football does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Sports news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
         "## What happens next",
         "What to watch next is the follow-through. Expect Yahoo Sports and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Sports and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "globe-250-our-fifth-annual-guide-to-the-top-stocks-in-canada",
-      "title": "Globe 250: Our fifth annual guide to the top stocks in Canada",
-      "dek": "The latest on Business: The Globe and Mail reporting on this business story from Canada, summarised by PulseWire with the original source linked for verification.",
-      "category": "Business",
-      "country": "Canada",
-      "tags": [
-        "Business",
-        "Canada"
-      ],
-      "published": "2026-12-20T01:35:25-05:00",
-      "source_name": "The Globe and Mail",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFV4U1hkUWdsZHE1TVFqQUd2NjVxLWhVbGU0Uk0zb2poU2Z6cWxtTEJfR0dtOUN4eEpGUE5mMXJUNnNOOFFxVjhKWUlnd21wVWtiTjc3d1I2ZTBJTzdXa0ZoWnE0d2NmUHBjak9SLUQzY3lrdWE1THByRVVZMmhURmk5bmdBWGVvN0NxMUFNa3ppX1ZoT3ZwbjN6VzV4blBDYmx5eVBUT0ktLWlJVEZpaW5R?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "Business, Canada, Canada news, Business news, PulseWire Global",
-      "key_points": [
-        "The latest on Business: The Globe and Mail reporting on this business story from Canada, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The Globe and Mail — original reporting linked below.",
-        "Filed under Business · Canada; background, significance and next steps explained in this article."
-      ],
-      "why": "Business is in focus for readers in Canada right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The Globe and Mail linked for verification.",
-      "body": [
-        "The latest on Business: The Globe and Mail reporting on this business story from Canada, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by The Globe and Mail: globe 250: Our fifth annual guide to the top stocks in Canada. PulseWire is treating The Globe and Mail as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
-        "## Why it matters",
-        "This matters because Business does not stay inside one headline. For Canadian readers, the effects are likely to be felt through trade, prices, provincial services or travel, and may differ sharply between provinces. Watching how federal and provincial governments each respond gives the clearest picture of what will actually change. Filed under Business news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect The Globe and Mail and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Business and Canada coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "measles-cases-top-2-600-in-one-state-after-us-loses-elimination-status",
-      "title": "Measles Cases Top 2,600 in One State After US Loses Elimination Status",
-      "dek": "The latest on USA: Newsweek reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "USA",
-      "country": "USA",
-      "tags": [
-        "USA"
-      ],
-      "published": "2026-12-19T20:08:23-05:00",
-      "source_name": "Newsweek",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNl85TGZHYmEtMnBSalNhaFo4ZjRGWFNVTUlUbUJ2SmtrNUgtdGtCUllLb3pUYjR2b29sZ0NpcVlWaDdYV25lT2dHLUxuMnpqS2xNY3cxbXFvcS1KNGl1ajhrNG51c1F5Qzd6ZzAtMFcyZlBKY2o1UkhoR3g1RTFkSmhqR3FuOTIxSlI5c0FEWFFIcVNIaWlvNlRBd2ZscHFDanZISmNR?oc=5",
-      "image": "capitol.jpg",
-      "alt": "The U.S. Capitol in Washington, D.C.",
-      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
-      "credit_url": "",
-      "keywords": "USA, USA news, PulseWire Global",
-      "key_points": [
-        "The latest on USA: Newsweek reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by Newsweek — original reporting linked below.",
-        "Filed under USA · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "USA is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Newsweek linked for verification.",
-      "body": [
-        "The latest on USA: Newsweek reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by Newsweek: measles Cases Top 2,600 in One State After US Loses Elimination Status. PulseWire is treating Newsweek as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
-        "## Why it matters",
-        "This matters because USA does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect Newsweek and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "ai-s-turbulent-2026-rogue-agents-an-intensifying-u-s-china-tech-race-and-nvidia-s-scandal",
-      "title": "AI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal",
-      "dek": "The latest on Nvidia: Broadband Breakfast reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Tech",
-      "country": "USA",
-      "tags": [
-        "Nvidia",
-        "Tech",
-        "USA"
-      ],
-      "published": "2026-12-19T20:08:23-05:00",
-      "source_name": "Broadband Breakfast",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZVdha21Lb3RxWlJOV2xlMjItVGM3dGVwc3ppakdKU3pGQzF3cGNfSWZxV2h6NkR0WUhXMDZra3ljemNfZVg2Nmc4Y2JuNG1vWGlxQk5OZVIxQ0NtbUFpdVBydk5IUGt6clZBT2pMeWxMVlhaV2c1NC1QVDBEUG5PeTlxWXN3WWJTanRBNW41THFrYVlSNFBLX1BkNExUdjV2eDRsdlVkVVg1Qmh6NUgzbFBweEMtUldTdXRR?oc=5",
-      "image": "chip.jpg",
-      "alt": "A computer chip.",
-      "caption": "Illustrative photo: A computer chip.",
-      "credit_url": "",
-      "keywords": "Nvidia, Tech, USA, USA news, Tech news, PulseWire Global",
-      "key_points": [
-        "The latest on Nvidia: Broadband Breakfast reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by Broadband Breakfast — original reporting linked below.",
-        "Filed under Tech · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Nvidia is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Broadband Breakfast linked for verification.",
-      "body": [
-        "The latest on Nvidia: Broadband Breakfast reporting on this tech story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by Broadband Breakfast: aI’s Turbulent 2026: Rogue Agents, an Intensifying U.S.-China Tech Race and Nvidia’s Scandal. PulseWire is treating Broadband Breakfast as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Technology stories now routinely double as business, policy and consumer stories at once: a product launch can move share prices, trigger regulatory scrutiny and change what millions of people do on their phones within weeks. The industry's concentration among a few very large firms means their choices on pricing, privacy and artificial intelligence set de facto standards. Keeping track of who benefits, who pays and who decides is the useful way to read each new announcement.",
-        "## Why it matters",
-        "This matters because Nvidia does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Tech news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect Broadband Breakfast and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Tech and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "new-layoff-data-show-job-cuts-down-41-so-far-this-year",
-      "title": "New Layoff Data Show Job Cuts Down 41% So Far This Year",
-      "dek": "The latest on Business: WSJ reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Business",
-      "country": "USA",
-      "tags": [
-        "Business",
-        "USA"
-      ],
-      "published": "2026-12-19T20:08:23-05:00",
-      "source_name": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tRUQ3eGRWZVptRTlGZFB0TlFkS2dtWEZ3Tm4zeDBYeHFOQ1dyUm5nQ2J2TmtNWERob2s5TmlMQVg1aXNFaC1tSk5abVNKOHpsYXQ0bTNRT01ob3Vsb0lqUVNldDJEZWVrMzctdDlhSQ?oc=5",
-      "image": "jobs.jpg",
-      "alt": "People at work in an office.",
-      "caption": "File photo: People at work in an office.",
-      "credit_url": "",
-      "keywords": "Business, USA, USA news, Business news, PulseWire Global",
-      "key_points": [
-        "The latest on Business: WSJ reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by WSJ — original reporting linked below.",
-        "Filed under Business · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Business is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by WSJ linked for verification.",
-      "body": [
-        "The latest on Business: WSJ reporting on this business story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by WSJ: new Layoff Data Show Job Cuts Down 41% So Far This Year. PulseWire is treating WSJ as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Business news is ultimately about how money moves: through wages, prices, profits, taxes and investment. A single company's results can signal the health of a whole sector, while government data on jobs, inflation and growth sets the backdrop for interest-rate decisions that reach every borrower. The gap between headline figures and household experience is where most economic argument lives, because averages hide wide differences by region, industry and income.",
-        "## Why it matters",
-        "This matters because Business does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Business news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect WSJ and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Business and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
-      ],
-      "deepened": true
-    },
-    {
-      "slug": "texas-cruises-past-boise-state-in-playoff-opener-sets-up-rose-bowl-showdown-vs-wake-forest",
-      "title": "Texas cruises past Boise State in Playoff opener, sets up Rose Bowl showdown vs. Wake Forest",
-      "dek": "The latest on Sports: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-      "category": "Sports",
-      "country": "USA",
-      "tags": [
-        "Sports",
-        "USA"
-      ],
-      "published": "2026-12-19T20:08:23-05:00",
-      "source_name": "The New York Times",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXY5d3h5dDFXZVZxbGdMb1QzekFSN3kwZlhqTW1iMUZuMFJzWEtsd2ZMV3I4cWxWY1FrOVQwQkZhM0tXOHpzMUpyVzNjdzBfZTBIajhSaFY1a3VNNXZvZUNfZDNGTUxidGZXTHJkRGlOUk0xMGk1U1VNTjRPZGRqYW9KRW05QnZySFVaZlhEWUdQN1E?oc=5",
-      "image": "football.jpg",
-      "alt": "An American football stadium.",
-      "caption": "File photo: An American football stadium.",
-      "credit_url": "",
-      "keywords": "Sports, USA, USA news, Sports news, PulseWire Global",
-      "key_points": [
-        "The latest on Sports: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-        "Reported by The New York Times — original reporting linked below.",
-        "Filed under Sports · USA; background, significance and next steps explained in this article."
-      ],
-      "why": "Sports is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by The New York Times linked for verification.",
-      "body": [
-        "The latest on Sports: The New York Times reporting on this sports story from USA, summarised by PulseWire with the original source linked for verification.",
-        "## What we know",
-        "The confirmed core of the story is the reporting by The New York Times: texas cruises past Boise State in Playoff opener, sets up Rose Bowl showdown vs. Wake Forest. PulseWire is treating The New York Times as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
-        "## Background",
-        "Modern sport is entertainment, business and civic identity at the same time. Broadcast money funds salaries and stadiums, analytics departments shape tactics, and a single result can alter a season's economics through ticket sales, sponsorship and playoff revenue. Fans experience the emotional side, but the decisions that determine what they watch are increasingly made in media-rights negotiations and front offices.",
-        "## Why it matters",
-        "This matters because Sports does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under Sports news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
-        "## What happens next",
-        "What to watch next is the follow-through. Expect The New York Times and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's Sports and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
       ],
       "deepened": true
     }
