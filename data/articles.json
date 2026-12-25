@@ -1,58 +1,95 @@
 {
-  "updated": "2026-12-25T10:40:02-05:00",
+  "updated": "2026-12-25T15:55:51-05:00",
   "trending": [
     {
-      "term": "arabella stanton",
+      "term": "kurt russell",
       "geo": "USA",
-      "bucket": "200+"
+      "bucket": "2000+"
     },
     {
-      "term": "plymouth nh flooding",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "robert irwin",
+      "term": "aaron banks",
       "geo": "USA",
       "bucket": "1000+"
     },
     {
-      "term": "reese witherspoon",
+      "term": "goldie hawn",
       "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "clarence munyai",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "mookie betts",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "nick frost",
-      "geo": "Canada",
-      "bucket": "100+"
-    },
-    {
-      "term": "snow",
-      "geo": "Canada",
-      "bucket": "5000+"
-    },
-    {
-      "term": "russian cruise missile",
-      "geo": "Canada",
-      "bucket": "1000+"
-    },
-    {
-      "term": "trump canada auto tariffs deadline",
-      "geo": "Canada",
       "bucket": "500+"
+    },
+    {
+      "term": "nsync",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "rj harvey",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "kevin zeitler",
+      "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "falcons depth chart",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "celtics score",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "trent mcduffie",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "rockefeller center",
+      "geo": "USA",
+      "bucket": "200+"
     }
   ],
   "articles": [
+    {
+      "slug": "kurt-russell-revisits-walt-disney-mystery-while-enjoying-aspen",
+      "title": "Kurt Russell Revisits Walt Disney Mystery While Enjoying Aspen",
+      "dek": "The latest on USA: Peradaban.id reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Kurt Russell",
+        "Google Trends"
+      ],
+      "published": "2026-12-25T15:55:51-05:00",
+      "source_name": "Peradaban.id",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wOXlacHZtZzMyQndJejlkQk1WQWpZODRoNVFEam1OQWRvTUZvQTJjTE9iMWJFQ1RwZTdfUnQyWXdxblVLenp2ME1RRTlVR1VPWDM2ZW1mLXZjYk83Ni0zQ0dic0o?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "kurt russell, Kurt Russell, Google Trends, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on USA: Peradaban.id reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by Peradaban.id — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "USA is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by Peradaban.id linked for verification.",
+      "body": [
+        "The latest on USA: Peradaban.id reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by Peradaban.id: kurt Russell Revisits Walt Disney Mystery While Enjoying Aspen. PulseWire is treating Peradaban.id as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because USA does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect Peradaban.id and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
     {
       "slug": "brooke-shields-posts-christmas-eve-photo-with-2-daughters-husband-chris-henchy-absent-afte",
       "title": "Brooke Shields Posts Christmas Eve Photo with 2 Daughters, Husband Chris Henchy Absent After Hamptons Arrest",
