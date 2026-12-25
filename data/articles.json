@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25T03:01:47-05:00",
+  "updated": "2026-12-25T10:40:02-05:00",
   "trending": [
     {
-      "term": "chris henchy arrested",
+      "term": "arabella stanton",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "bobbi althoff",
-      "geo": "USA",
-      "bucket": "100+"
-    },
-    {
-      "term": "san francisco weather",
-      "geo": "USA",
-      "bucket": "100+"
-    },
-    {
-      "term": "emma watson",
+      "term": "plymouth nh flooding",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "bowl game",
-      "geo": "USA",
-      "bucket": "2000+"
-    },
-    {
-      "term": "nintendo",
+      "term": "robert irwin",
       "geo": "USA",
       "bucket": "1000+"
     },
     {
-      "term": "snow ontario",
-      "geo": "Canada",
-      "bucket": "20000+"
-    },
-    {
-      "term": "one in a krillion",
-      "geo": "Canada",
+      "term": "reese witherspoon",
+      "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "canada banks",
-      "geo": "Canada",
-      "bucket": "10000+"
+      "term": "clarence munyai",
+      "geo": "USA",
+      "bucket": "200+"
     },
     {
-      "term": "roblox",
+      "term": "mookie betts",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "nick frost",
       "geo": "Canada",
-      "bucket": "2000+"
+      "bucket": "100+"
+    },
+    {
+      "term": "snow",
+      "geo": "Canada",
+      "bucket": "5000+"
+    },
+    {
+      "term": "russian cruise missile",
+      "geo": "Canada",
+      "bucket": "1000+"
+    },
+    {
+      "term": "trump canada auto tariffs deadline",
+      "geo": "Canada",
+      "bucket": "500+"
     }
   ],
   "articles": [
