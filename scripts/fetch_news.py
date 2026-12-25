@@ -171,14 +171,15 @@ def main():
     data = json.load(open(DATA))
     # GitHub's scheduled workflows are frequently delayed or dropped, so
     # the workflow now attempts every 15 minutes; this guard keeps the
-    # publishing cadence ~3-hourly (fewer, deeper articles) by skipping attempts that land within
-    # 50 minutes of the last update (manual runs always publish).
+    # publishing cadence hourly (owner order 2026-12-26: 24 posts/day,
+    # one Google-Trends-led post every hour) by skipping attempts that
+    # land within 50 minutes of the last update (manual runs publish).
     if os.environ.get("GITHUB_EVENT_NAME") != "workflow_dispatch":
         try:
             last = datetime.fromisoformat(data.get("updated", ""))
             age_min = (datetime.now(ET_TZ) - last).total_seconds() / 60
-            if age_min < 170:
-                print(f"skip: last update {age_min:.0f} min ago (<170)")
+            if age_min < 50:
+                print(f"skip: last update {age_min:.0f} min ago (<50)")
                 return
         except Exception:
             pass
@@ -200,7 +201,7 @@ def main():
             items = parse_rss(fetch(f"https://trends.google.com/trending/rss?geo={geo}"))
         except Exception as e:
             print("trends", geo, "failed", e); continue
-        for it in items[:6]:
+        for it in items[:10]:
             if it["title"]:
                 trending.append({"term": it["title"], "geo": country,
                                  "bucket": (it["traffic"] or "").replace(",", "") or "Trending"})
@@ -215,7 +216,7 @@ def main():
             if t["term"].lower() not in seen:
                 seen.add(t["term"].lower()); dedup.append(t)
         data["trending"] = dedup[:10]
-        trending = data["trending"]
+        trending = dedup
 
     # 2) Google News headlines per country/category (max 2 new per feed,
     # 12 total, USA-weighted). Two passes — one story per feed first, then a second —
@@ -235,9 +236,13 @@ def main():
             feed_items.append((country, category, parse_rss(fetch(url))))
         except Exception as e:
             print("news", country, category, "failed", e)
-    # Trend-driven: top U.S. Google Trends terms -> matching verified news
-    for t in [x for x in trending if x["geo"]=="USA"][:3]:
-        if len(added) >= 3: break
+    # Trend-driven (owner order 2026-12-26): exactly ONE Google-Trends-led
+    # article per hourly run = 24 trend posts/day. Walk every U.S. trend
+    # term until one yields a matching verified news story whose headline
+    # or summary actually mentions the trend, so the post truly follows
+    # the trend instead of merely being tagged with it.
+    for t in [x for x in trending if x["geo"]=="USA"]:
+        if len(added) >= 1: break
         try:
             q=urllib.parse.quote(t["term"] + " when:1d")
             items=parse_rss(fetch(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"))
@@ -245,25 +250,29 @@ def main():
             print("trend news failed", e); continue
         for it in items:
             title=it["title"].split(" - ")[0].strip()
+            trend_words={w for w in re.findall(r"[a-z0-9]+", t["term"].lower()) if len(w)>2}
+            hay=(title+" "+clean(it["desc"])).lower()
             if (not title or len(title)>115 or len(title)<25
                     or any(b in title.lower() for b in bad_terms)
-                    or slugify(title) in existing or title.lower() in titles or too_similar(title)):
+                    or slugify(title) in existing or title.lower() in titles or too_similar(title)
+                    or not trend_words or not any(w in hay for w in trend_words)):
                 continue
             art=make_article(title, clean(it["desc"])[:280], classify(title,"USA"), "USA",
                              it["source"] or "Google News", it["link"], [])
-            if "Google Trends" not in art["tags"]:
-                art["tags"]=(["Google Trends"]+art["tags"])[:6]
+            trend_tag=t["term"].strip().title()
+            art["tags"]=([trend_tag,"Google Trends"]+[x for x in art["tags"] if x not in (trend_tag,"Google Trends")])[:6]
+            art["keywords"]=", ".join(dict.fromkeys([t["term"].strip(),trend_tag,"Google Trends"]+art["tags"]+[art["country"]+" news",art["category"]+" news","PulseWire Global"]))
             added.append(art); existing.add(art["slug"]); titles.add(title.lower())
             break
     feed_items.sort(key=lambda x: 0 if x[0]=="USA" else 1)
     for per_feed_cap in (1, 2):
         for country, category, items in feed_items:
-            if len(added) >= 5:
+            if len(added) >= 1:
                 break
             n = sum(1 for a in added
                     if a["country"] == country and a["category"] == category)
             for it in items:
-                if n >= per_feed_cap or len(added) >= 5:
+                if n >= per_feed_cap or len(added) >= 1:
                     break
                 title = it["title"].split(" - ")[0].strip()
                 if (not title or len(title) > 115 or len(title) < 25
@@ -298,7 +307,7 @@ def main():
             art["body"] = []
             deepen.deepen(art, extras[:3])
     if added:
-        data["articles"] = (added + data["articles"])[:140]
+        data["articles"] = (added + data["articles"])[:400]
     deepened = sum(1 for a in data["articles"] if deepen.deepen(a))
     if deepened:
         print(f"deepened {deepened} existing articles")

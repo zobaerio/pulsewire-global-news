@@ -92,7 +92,7 @@ def normalize_article(a):
     generic={"breaking news",a["category"].lower(),a["country"].lower(),"top stories","local","entertainment"}
     raw=[t.strip() for t in a.get("tags",[]) if t and t.strip().lower() not in generic]
     tags=[]
-    for t in ents+raw:
+    for t in raw+ents:  # stored tags first: Google-Trends term leads hashtags/keywords
         if t and t.lower() not in [x.lower() for x in tags]: tags.append(t)
     a["tags"]=(tags or [a["category"]])[:6]
     a["entities"]=ents
