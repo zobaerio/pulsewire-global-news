@@ -1,53 +1,53 @@
 {
-  "updated": "2026-12-26T02:11:11-05:00",
+  "updated": "2026-12-26T09:19:35-05:00",
   "trending": [
     {
-      "term": "stephen curry",
+      "term": "arch manning",
       "geo": "USA",
-      "bucket": "10000+"
+      "bucket": "1000+"
     },
     {
-      "term": "seth meyers",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "julian strawther",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "martin short",
+      "term": "xbox game pass game removals",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "anya taylor-joy",
+      "term": "johan manzambi",
       "geo": "USA",
-      "bucket": "2000+"
+      "bucket": "100+"
     },
     {
-      "term": "warriors game today",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "anderson cooper",
+      "term": "bengals game today",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "paddy pimblett",
+      "term": "world juniors 2027",
       "geo": "USA",
-      "bucket": "500+"
+      "bucket": "200+"
     },
     {
-      "term": "stephen amell",
+      "term": "retirement",
       "geo": "USA",
-      "bucket": "500+"
+      "bucket": "200+"
     },
     {
-      "term": "iren",
+      "term": "club brugge",
+      "geo": "USA",
+      "bucket": "100+"
+    },
+    {
+      "term": "marisol vista apartments",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "penn state football",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "finebaum cignetti urban meyer feud",
       "geo": "USA",
       "bucket": "200+"
     }
