@@ -1,58 +1,97 @@
 {
-  "updated": "2026-12-27T15:10:43-05:00",
+  "updated": "2026-12-27T19:00:17-05:00",
   "trending": [
     {
-      "term": "elijah sarratt",
+      "term": "christian mccaffrey",
+      "geo": "USA",
+      "bucket": "5000+"
+    },
+    {
+      "term": "olivia culpo",
       "geo": "USA",
       "bucket": "1000+"
     },
     {
-      "term": "adonai mitchell",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "tamyra mensah stock",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "marcus freeman",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "david krumholtz",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "kyle pitts",
-      "geo": "USA",
-      "bucket": "200+"
-    },
-    {
-      "term": "thunder vs rockets",
-      "geo": "USA",
-      "bucket": "10000+"
-    },
-    {
-      "term": "will howard",
-      "geo": "USA",
-      "bucket": "20000+"
-    },
-    {
-      "term": "darío osorio",
+      "term": "golden globes 2027",
       "geo": "USA",
       "bucket": "500+"
     },
     {
-      "term": "david howard thornton",
+      "term": "golden globes",
       "geo": "USA",
       "bucket": "200+"
+    },
+    {
+      "term": "george kittle",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "david boreanaz",
+      "geo": "USA",
+      "bucket": "500+"
+    },
+    {
+      "term": "gunnar helm",
+      "geo": "USA",
+      "bucket": "1000+"
+    },
+    {
+      "term": "hawks vs spurs",
+      "geo": "USA",
+      "bucket": "20000+"
+    },
+    {
+      "term": "nancy guthrie disappearance",
+      "geo": "USA",
+      "bucket": "2000+"
+    },
+    {
+      "term": "stars vs canadiens",
+      "geo": "USA",
+      "bucket": "5000+"
     }
   ],
   "articles": [
+    {
+      "slug": "can-t-miss-play-dalton-johnson-rips-football-away-from-gunnar-helm-for-pivotal-int",
+      "title": "Can't-Miss Play: Dalton Johnson RIPS football away from Gunnar Helm for pivotal INT",
+      "dek": "The latest on football: NFL.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+      "category": "USA",
+      "country": "USA",
+      "tags": [
+        "Gunnar Helm",
+        "Google Trends",
+        "football"
+      ],
+      "published": "2026-12-27T19:00:17-05:00",
+      "source_name": "NFL.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYkxkc19GNGhIalhleUdTVG45WW9VekUyRm5zRDNHd0xxei1SV3phNjV3VGRVck1PSklkNEFicDFWSFI0NTZNekJ6TzRmdGdXU1lEQ0NKSGtNVHdZZkM5Z192Qmp5ejdKN0lnN2x1ZVBxUXRkX3NNQjFVeWlyZFhWRnNMcjlqVG9LMFNqQ2FXTEc2ZlpmWnRvVUQwXzBMNHlobGJmTHNUVVZVOWNTSmc?oc=5",
+      "image": "capitol.jpg",
+      "alt": "The U.S. Capitol in Washington, D.C.",
+      "caption": "File photo: The U.S. Capitol in Washington, D.C.",
+      "credit_url": "",
+      "keywords": "gunnar helm, Gunnar Helm, Google Trends, football, USA news, PulseWire Global",
+      "key_points": [
+        "The latest on football: NFL.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "Reported by NFL.com — original reporting linked below.",
+        "Filed under USA · USA; background, significance and next steps explained in this article."
+      ],
+      "why": "football is in focus for readers in USA right now. This article explains what happened, the background behind it, and what to watch next, with the original reporting by NFL.com linked for verification.",
+      "body": [
+        "The latest on football: NFL.com reporting on this developing story from USA, summarised by PulseWire with the original source linked for verification.",
+        "## What we know",
+        "The confirmed core of the story is the reporting by NFL.com: can't-Miss Play: Dalton Johnson RIPS football away from Gunnar Helm for pivotal INT. PulseWire is treating NFL.com as the source of record for now and linking its reporting directly, so readers can check every detail rather than taking a summary on trust. As with any developing story, early accounts can be revised as officials, companies or witnesses add information, and figures quoted in first reports are the most likely to change. What is solid is the direction of events; what remains fluid is scale, timing and responsibility, and responsible coverage keeps that distinction visible instead of filling gaps with speculation.",
+        "## Background",
+        "American football's calendar is built around scarcity: a short regular season makes every game consequential, and injuries to a few key players can redirect a whole year. The economics are equally concentrated, with national television contracts funding the league and star quarterbacks commanding salaries that reshape team budgets. Rule changes on player safety, kickoffs and overtime continue to alter how the game is played and coached.",
+        "The United States story matters beyond its borders because American policy, markets and culture set conditions other countries react to, from interest rates and trade rules to technology standards. Domestic politics adds another layer: federal decisions are filtered through states, courts and Congress, so announcements in Washington often take months to become lived reality, and sometimes never do. Readers following U.S. news are really following that implementation gap as much as the headline.",
+        "## Why it matters",
+        "This matters because football does not stay inside one headline. For readers in the United States, the practical effects usually arrive through prices, jobs, public services or the rules governing everyday life, and they often differ by state. Following the follow-through, not just the announcement, is what separates being informed from being merely alerted. Filed under USA news, the story also connects to wider questions readers keep asking: who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep tracking as further reporting lands, rather than treating today's development as the end of the story.",
+        "## What happens next",
+        "What to watch next is the follow-through. Expect NFL.com and other outlets to update their reporting as reactions come in, and expect the first official or on-the-record response to clarify whether this is a one-day development or the start of a longer sequence. Readers who want the primary material should use the source link at the end of this article, and readers who want the wider picture can follow PulseWire's USA and USA coverage, where related stories are collected as they are published. If any detail here is corrected by the source, this article will be updated and the correction noted openly, in line with our editorial policy."
+      ],
+      "deepened": true
+    },
     {
       "slug": "elijah-sarratt-or-nick-kallerup-who-should-i-start-in-week-16-fantasy-football",
       "title": "Elijah Sarratt or Nick Kallerup: Who Should I Start in Week 16? Fantasy Football",
