@@ -41,7 +41,12 @@ def dt(a): return datetime.fromisoformat(a["published"])
 def fmt_date(a): return dt(a).strftime("%B %d, %Y")
 def fmt_time(a): return dt(a).strftime("%I:%M %p ET").lstrip("0")
 def art_url(a): return f"/news/{a['slug']}/"
-def img_url(a): return f"/assets/img/{a['image']}"
+def img_url(a):
+    im = a["image"]
+    return im if im.startswith(("http://", "https://")) else f"/assets/img/{im}"
+def abs_img(a):
+    u = img_url(a)
+    return u if u.startswith("http") else BASE + u
 
 # --- SEO normalization: real entity/topic tags, non-duplicate deks ---
 KNOWN_ENTITIES = ["Donald Trump","Trump","Joe Biden","Biden","Senate","Congress","Supreme Court",
@@ -224,7 +229,7 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{esc(url)}">
-<meta property="og:image" content="{esc(BASE+image)}">
+<meta property="og:image" content="{esc(image if image.startswith('http') else BASE+image)}">
 <meta property="og:image:alt" content="{esc(title)}">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -232,7 +237,7 @@ def head(title, desc, path, image="/assets/img/og-default.jpg", typ="website", e
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{esc(BASE+image)}">
+<meta name="twitter:image" content="{esc(image if image.startswith('http') else BASE+image)}">
 <meta name="twitter:image:alt" content="{esc(title)}">
 <meta name="theme-color" content="#0a1f44">
 {('<link rel="preload" as="image" fetchpriority="high" href="'+esc(preload_image)+'">') if preload_image else ''}
@@ -390,7 +395,7 @@ def build():
 
     lead = ART[0]; rest = ART[1:]
     lw,lh = dims(lead)
-    def by_cat(c): return [a for a in ART if a["category"]==c or a["country"]==c]
+    def by_cat(c): return [a for a in ART[5:] if a["category"]==c or a["country"]==c]  # lead not repeated
     world = [a for a in ART if a["country"] in ("Canada","Australia","Japan","China")]
     def hub_items(pat): return [a for a in ART if a["country"]=="USA" and re.search(pat,a["title"]+" "+" ".join(a["tags"]),re.I)]
     HUBS=[(slug,name,desc,hub_items(pat)) for slug,name,pat,desc in USA_HUBS]
@@ -449,11 +454,11 @@ def build():
         share_url = urllib.parse.quote(BASE + art_url(a), safe="")
         credit = f' <a href="{esc(a["credit_url"])}" rel="noopener">Photo source</a>.' if a.get("credit_url") else ""
         ld_article = {"@type":"NewsArticle","@id":BASE+art_url(a)+"#article","headline":a["title"],"description":a["dek"],
-            "image":[{"@type":"ImageObject","url":BASE+img_url(a),"width":w,"height":h,"caption":a["caption"]}],"datePublished":a["published"],"dateModified":a["published"],
+            "image":[{"@type":"ImageObject","url":abs_img(a),"width":w,"height":h,"caption":a["caption"]}],"datePublished":a["published"],"dateModified":a["published"],
             "author":{"@type":"Organization","@id":BASE+"/author/pulsewire-newsroom/#newsroom","name":SITE+" Newsroom","url":BASE+"/author/pulsewire-newsroom/"},"about":[{"@type":"Thing","name":t} for t in a["tags"][:4]],
             "publisher":{"@id":BASE+"/#organization"},"mainEntityOfPage":BASE+art_url(a),
             "articleSection":a["category"],"keywords":a.get("keywords",""),"inLanguage":"en-US",
-            "isAccessibleForFree":True,"citation":a["source_url"],"thumbnailUrl":BASE+img_url(a),"wordCount":sum(len(p.split()) for p in a["body"]),"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".dek",".keypoints"]}}
+            "isAccessibleForFree":True,"citation":a["source_url"],"thumbnailUrl":abs_img(a),"wordCount":sum(len(p.split()) for p in a["body"]),"speakable":{"@type":"SpeakableSpecification","cssSelector":["h1",".dek",".keypoints"]}}
         topic0 = a["tags"][0] if a["tags"] else a["category"]
         hub_links = "".join(f'<a href="/usa/{slug}/">{esc(name)}</a>' for slug,name,desc,items in HUBS
                             if a["country"]=="USA" and a in items)
@@ -603,14 +608,14 @@ def write_feeds():
         freq = "hourly" if p=="/" or p.startswith(("/news/","/category/","/country/")) else "daily"
         img = ""
         for a in ART:
-            if art_url(a)==p: img = f"<image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title><image:caption>{xesc(a['caption'])}</image:caption></image:image>"
+            if art_url(a)==p: img = f"<image:image><image:loc>{xesc(abs_img(a))}</image:loc><image:title>{xesc(a['title'])}</image:title><image:caption>{xesc(a['caption'])}</image:caption></image:image>"
         sm.append(f"<url><loc>{xesc(BASE+p)}</loc><lastmod>{lastmod(p)}</lastmod><changefreq>{freq}</changefreq><priority>{pri}</priority>{img}</url>")
     sm.append("</urlset>"); write("sitemap.xml","\n".join(sm))
     # news sitemap: articles from last 2 days (Google News rule)
     recent = [a for a in ART if dt(a) >= now - timedelta(days=2)]
     ns = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for a in recent:
-        ns.append(f"<url><loc>{xesc(BASE+art_url(a))}</loc><image:image><image:loc>{xesc(BASE+img_url(a))}</image:loc><image:title>{xesc(a['title'])}</image:title></image:image><news:news><news:publication><news:name>{xesc(SITE)}</news:name><news:language>en</news:language></news:publication><news:publication_date>{xesc(a['published'])}</news:publication_date><news:title>{xesc(a['title'])}</news:title></news:news></url>")
+        ns.append(f"<url><loc>{xesc(BASE+art_url(a))}</loc><image:image><image:loc>{xesc(abs_img(a))}</image:loc><image:title>{xesc(a['title'])}</image:title></image:image><news:news><news:publication><news:name>{xesc(SITE)}</news:name><news:language>en</news:language></news:publication><news:publication_date>{xesc(a['published'])}</news:publication_date><news:title>{xesc(a['title'])}</news:title></news:news></url>")
     ns.append("</urlset>"); write("news-sitemap.xml","\n".join(ns))
     # rss
     items=""
@@ -619,8 +624,8 @@ def write_feeds():
         items += (f"<item><title>{xesc(a['title'])}</title><link>{xesc(BASE+art_url(a))}</link>"
                   f"<guid isPermaLink='true'>{xesc(BASE+art_url(a))}</guid><description>{xesc(a['dek'])}</description>"
                   f"{cats}<dc:creator>{xesc(SITE)} Newsroom</dc:creator><pubDate>{format_datetime(dt(a))}</pubDate>"
-                  f"<media:content url='{xesc(BASE+img_url(a))}' medium='image' type='image/jpeg'/>"
-                  f"<enclosure url='{xesc(BASE+img_url(a))}' type='image/jpeg'/></item>")
+                  f"<media:content url='{xesc(abs_img(a))}' medium='image' type='image/jpeg'/>"
+                  f"<enclosure url='{xesc(abs_img(a))}' type='image/jpeg'/></item>")
     write("rss.xml", f"""<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>{xesc(SITE)}</title><link>{BASE}/</link><atom:link href="{BASE}/rss.xml" rel="self" type="application/rss+xml"/><description>{xesc(cfg['tagline'])}</description><language>en-us</language><lastBuildDate>{format_datetime(now)}</lastBuildDate><ttl>60</ttl>{items}</channel></rss>""")
     bots = ["Googlebot","Bingbot","GPTBot","ClaudeBot","PerplexityBot","OAI-SearchBot","Google-Extended","CCBot","Applebot"]
     robots = "\n".join([f"User-agent: {b}\nAllow: /" for b in bots] +

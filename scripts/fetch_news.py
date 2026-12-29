@@ -8,7 +8,7 @@ Runs in GitHub Actions every hour (no human approval needed).
   article body text; RSS descriptions are used only as a one-line,
   attributed summary. Dedupes by slug/title, caps archive size.
 """
-import json, os, re, html, sys, urllib.request, urllib.parse
+import json, os, re, html, sys, time, urllib.request, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import deepen
 import xml.etree.ElementTree as ET
@@ -128,7 +128,117 @@ def classify(title, feed_category):
         if any(w in low for w in words): return cat
     return feed_category
 
-def make_article(title, dek, category, country, source_name, source_url, tags):
+
+# --- Unique trend-matched images (owner order 2026-12-29) ---
+# The hourly workflow commits only data/articles.json, so images are stored
+# as remote URLs. Source: Wikipedia page image verified on Wikimedia
+# Commons (free licence only, credited). Never source-article photos.
+WIKI_UA = {"User-Agent": "PulseWireBot/1.0 (https://pulsewire-global-news.vercel.app; contact zobaerhasan431@gmail.com)"}
+BAD_IMG_WORDS = ("logo", "map", "diagram", "icon", "screenshot", "seal", "coat_of_arms",
+                 "flag_of", "signature", "chart", "poster", "cover_art", "album_cover")
+CAT_TOPIC = {"USA": "United States Capitol Washington", "Tech": "computer technology",
+             "Business": "stock market trading floor", "Sports": "American football stadium",
+             "Weather": "snow storm city", "Entertainment": "movie theatre cinema",
+             "Canada": "Toronto skyline", "Australia": "Sydney harbour",
+             "Japan": "Tokyo skyline", "China": "Shanghai skyline", "Local": "city street"}
+
+def _wiki_api(host, params):
+    url = f"https://{host}/w/api.php?" + urllib.parse.urlencode(params)
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers=WIKI_UA)
+            with urllib.request.urlopen(req, timeout=25) as r:
+                d = json.load(r)
+            if "error" in d:  # e.g. search too busy: brief retry
+                time.sleep(2 + attempt * 3); continue
+            return d
+        except Exception:
+            time.sleep(2 + attempt * 3)
+    return {}
+
+def _commons_verified(filenames, used):
+    """Return scored free-licensed Commons images for filenames."""
+    if not filenames: return []
+    d = _wiki_api("commons.wikimedia.org", {
+        "action": "query", "format": "json",
+        "titles": "|".join("File:" + f for f in filenames[:8]),
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1200})
+    out = []
+    for pg in d.get("query", {}).get("pages", {}).values():
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if not ii: continue
+        em = ii.get("extmetadata", {})
+        lic = (em.get("LicenseShortName", {}).get("value") or "").strip()
+        if not lic or any(x in lic.lower() for x in ("fair", "non-free", "nonfree")): continue
+        if ii.get("mime") not in ("image/jpeg", "image/png"): continue
+        w, h = ii.get("width", 0), ii.get("height", 0)
+        if w < 400 or h < 280: continue
+        name = pg.get("title", "").lower().replace(" ", "_")
+        if any(b in name for b in BAD_IMG_WORDS): continue
+        url = (ii.get("thumburl") or ii.get("url", "")).split("?")[0]
+        if not url.startswith("https://") or url in used: continue
+        artist = clean(em.get("Artist", {}).get("value", ""))[:80] or "Wikimedia Commons contributor"
+        score = (2 if w >= 1000 else 0) + (2 if w >= h else 0) + (1 if 1.2 <= w / max(h,1) <= 2.2 else 0)
+        out.append((score, {"image": url, "credit_url": ii.get("descriptionurl", ""),
+                            "caption": f"File photo via Wikimedia Commons: {artist}, {lic}. Illustrative image for this story.",
+                            "alt": ""}))
+    return [x[1] for x in sorted(out, key=lambda x: -x[0])]
+
+def commons_image_for(query, used):
+    """Unique Commons image matching query (trend/entity), or None."""
+    qwords = {w for w in re.findall(r"[a-z0-9]+", query.lower()) if len(w) > 2}
+    if not qwords: return None
+    d = _wiki_api("en.wikipedia.org", {
+        "action": "query", "format": "json", "generator": "search",
+        "gsrsearch": query, "gsrlimit": 6, "prop": "pageimages",
+        "piprop": "name", "pilimit": 6})
+    names = []
+    for pg in sorted(d.get("query", {}).get("pages", {}).values(),
+                     key=lambda x: x.get("index", 99)):
+        fn = pg.get("pageimage")
+        if not fn: continue
+        title_words = set(re.findall(r"[a-z0-9]+", pg.get("title", "").lower()))
+        fn_words = set(re.findall(r"[a-z0-9]+", fn.lower()))
+        # Strict relevance: multi-word subjects need 2+ matching words in
+        # page title or filename; single generic words never match alone.
+        generic = {"blue","the","new","top","best","live","news","star","king","rock","fire","gold"}
+        need = 2 if len(qwords) >= 2 else 1
+        if len(qwords) == 1 and (list(qwords)[0] in generic or len(list(qwords)[0]) < 4):
+            return None
+        if len(qwords & title_words) >= need or len(qwords & fn_words) >= need:
+            names.append(fn)
+    for img in _commons_verified(names, used):
+        img["alt"] = f"{query.strip().title()} — file photo"
+        return img
+    return None
+
+def find_unique_image(queries, used, category, country):
+    for q in queries:
+        if q and q.lower() not in ("google trends", "usa", "news"):
+            try:
+                img = commons_image_for(q, used)
+            except Exception as e:
+                print("image search failed", q, e); img = None
+            if img: return img
+    # Category fallback rotates subjects so fallbacks are not all one photo
+    topics = {"USA": ["United States Capitol Washington", "New York City skyline",
+                      "American flag Washington DC", "Chicago skyline", "Los Angeles skyline"],
+              "Entertainment": ["movie theatre cinema", "Hollywood sign", "concert stage lights"],
+              "Sports": ["American football stadium", "basketball arena", "baseball stadium"],
+              "Business": ["stock market trading floor", "Wall Street New York", "office buildings city"],
+              "Tech": ["computer technology", "smartphone close up", "data center servers"],
+              "Weather": ["snow storm city", "thunderstorm clouds", "rain city street"]}
+    opts = topics.get(category) or [CAT_TOPIC.get(category) or CAT_TOPIC.get(country, "")]
+    start = abs(hash((queries[0] if queries else category) or category)) % len(opts)
+    for k in range(len(opts)):
+        try:
+            img = commons_image_for(opts[(start + k) % len(opts)], used)
+        except Exception:
+            img = None
+        if img: return img
+    return None
+
+def make_article(title, dek, category, country, source_name, source_url, tags, trend_term=None, used_images=None):
     img = IMG.get(category) or IMG.get(country, "capitol.jpg")
     title = title.split(" - ")[0].strip() if " - " in title else title
     # Google News RSS descriptions often just repeat "Title Source"; a dek
@@ -139,6 +249,8 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
         dek = ""
     tags = extract_tags(title, category, country)
     topic = tags[0] if tags else category
+    short_trend = trend_term if trend_term and len(trend_term.split()) <= 3 else None
+    uniq = find_unique_image([short_trend, topic] + tags + [trend_term], used_images or set(), category, country)
     if not dek:
         dek = (f"The latest on {topic}: {source_name} reporting on this {category.lower() if category!=country else 'developing'} story "
                f"from {country}, summarised by PulseWire with the original source linked for verification.")
@@ -147,8 +259,10 @@ def make_article(title, dek, category, country, source_name, source_url, tags):
         "dek": dek[:300],
         "category": category, "country": country, "tags": tags,
         "published": now_et(), "source_name": source_name, "source_url": source_url,
-        "image": img, "alt": ALT.get(img, "News photo"),
-        "caption": CAP.get(img, "File photo."), "credit_url": "",
+        "image": uniq["image"] if uniq else img,
+        "alt": uniq["alt"] if uniq else ALT.get(img, "News photo"),
+        "caption": uniq["caption"] if uniq else CAP.get(img, "File photo."),
+        "credit_url": uniq["credit_url"] if uniq else "",
         "keywords": ", ".join(dict.fromkeys(tags + [country + " news", category + " news", "PulseWire Global"])),
         "key_points": [dek[:220],
                        f"Reported by {source_name} — the original reporting is linked at the end of this story.",
@@ -194,6 +308,7 @@ def main():
         return False
     titles = {a["title"].lower() for a in data["articles"]}
     added, trending = [], []
+    used_images = {a.get('image','') for a in data['articles'][:80]}
 
     # 1) Google Trends boards
     for geo, country in GEOS:
@@ -258,7 +373,9 @@ def main():
                     or not trend_words or not any(w in hay for w in trend_words)):
                 continue
             art=make_article(title, clean(it["desc"])[:280], classify(title,"USA"), "USA",
-                             it["source"] or "Google News", it["link"], [])
+                             it["source"] or "Google News", it["link"], [],
+                             trend_term=t["term"], used_images=used_images)
+            used_images.add(art["image"])
             trend_tag=t["term"].strip().title()
             art["tags"]=([trend_tag,"Google Trends"]+[x for x in art["tags"] if x not in (trend_tag,"Google Trends")])[:6]
             art["keywords"]=", ".join(dict.fromkeys([t["term"].strip(),trend_tag,"Google Trends"]+art["tags"]+[art["country"]+" news",art["category"]+" news","PulseWire Global"]))
@@ -285,7 +402,8 @@ def main():
                 if len(dek) > 280:
                     dek = dek[:277].rsplit(" ", 1)[0] + "…"
                 art = make_article(title, dek, classify(title, category), country, source, it["link"],
-                                   [country, category, "breaking news"])
+                                   [country, category, "breaking news"], used_images=used_images)
+                used_images.add(art["image"])
                 if art["slug"] in existing:
                     continue
                 added.append(art); existing.add(art["slug"]); titles.add(title.lower()); n += 1
