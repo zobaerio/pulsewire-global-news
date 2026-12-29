@@ -8,7 +8,7 @@ Turns a thin RSS brief into a structured 400-600 word article using only:
 Never invents quotes, numbers, or events. Headings are stored as
 paragraphs starting with "## " and rendered as <h2> by build.py.
 """
-import re
+import re, hashlib
 
 # Evergreen background: factual context a reader needs, no dated claims.
 BACKGROUND = {
@@ -81,6 +81,30 @@ def _background(article):
             return BACKGROUND[t]
     return CATEGORY_BG.get(article.get("category")) or CATEGORY_BG.get(article.get("country")) or CATEGORY_BG["Top Stories"]
 
+
+def _v(article, options):
+    """Deterministic per-article phrasing variant (uniqueness, stable rebuilds)."""
+    h=int(hashlib.md5((article.get("slug") or article["title"]).encode()).hexdigest()[:8],16)
+    return options[h % len(options)]
+
+WATCH_BY_CATEGORY={
+ "Sports":"team news, injury reports and the next fixture, since a single result rarely settles a season",
+ "Weather":"updated forecasts, official warnings and travel advice, because local impacts can change within hours",
+ "Business":"market reaction, company statements and the next official data release, which will show whether this was a blip or a trend",
+ "Tech":"company statements, regulator responses and how rivals react, since platform decisions rarely stay contained",
+ "Entertainment":"official announcements, audience response and confirmed release or tour details rather than social-media rumour",
+ "USA":"official statements, court or congressional action and state-level responses, where U.S. policy is actually implemented",
+}
+def _trend_context(article, topic, country):
+    tags=article.get("tags") or []
+    if "Google Trends" not in tags: return None
+    term=tags[0] if tags and tags[0]!="Google Trends" else topic
+    return _v(article,[
+      f"Search interest is part of this story: \u201c{term}\u201d has been rising on Google Trends in {country}, which is how this development reached PulseWire's hourly news check. Rising searches usually mean readers are looking for confirmation and context, not just a headline, so this article separates what {article.get('source_name','the source')} has actually reported from what is still unconfirmed.",
+      f"This story reached PulseWire through its hourly Google Trends check, where searches for \u201c{term}\u201d have been climbing in {country}. That search surge is a signal of public attention, not proof of any particular claim, so the reporting below sticks to what the named source has published and flags what remains to be confirmed.",
+      f"Readers have been searching for \u201c{term}\u201d in growing numbers in {country}, according to Google Trends, and that is why PulseWire picked this story up in its hourly check. Search volume shows curiosity; it does not verify facts. The verified core, the background and the open questions are set out separately below.",
+    ])
+
 def build_body(article, extra_sources=None):
     """Return (body_paragraphs, key_points, why) at 400-600 words."""
     title = article["title"].rstrip(".")
@@ -102,27 +126,45 @@ def build_body(article, extra_sources=None):
            f"even where details differ. " if extras else
            f"PulseWire is treating {source} as the source of record for now and linking its reporting "
            f"directly, so readers can check every detail rather than taking a summary on trust. ")
-        + "As with any developing story, early accounts can be revised as officials, companies or "
-          "witnesses add information, and figures quoted in first reports are the most likely to change. "
-          "What is solid is the direction of events; what remains fluid is scale, timing and responsibility, "
-          "and responsible coverage keeps that distinction visible instead of filling gaps with speculation.")
-    bg = _background(article)
+        + _v(article,[
+          "Early accounts of a developing story can be revised as officials, companies or witnesses add information, and figures in first reports are the most likely to change. The direction of events is the solid part; scale, timing and responsibility are what usually remain fluid.",
+          "First reports are rarely the final word: officials, companies and witnesses typically add detail over the following hours, and early figures are revised most often. Readers should treat the outline as confirmed and the fine detail as provisional.",
+          "As more reporting lands, some details in any first account tend to shift, especially numbers and timelines. That is normal rather than suspicious, and it is why this article links the source instead of asking readers to trust a summary.",
+          "What is established so far is the development itself; how large it is, exactly when each step happened, and who is responsible are the parts most likely to be clarified as further statements and reporting appear.",
+        ]))
+    bg = _v(article,["Some context helps here. ","The wider context matters. ","Background is essential to judging this story. ","To understand why this is news, some context: "]) + _background(article)
     why = (
-        f"This matters because {topic} does not stay inside one headline. "
+        _v(article,[f"This matters because {topic} does not stay inside one headline. ",
+                    f"The significance of {topic} reaches beyond the people named in the headline. ",
+                    f"Stories about {topic} tend to have a longer tail than the first day's coverage suggests. ",
+                    f"For most readers, {topic} matters through its knock-on effects rather than the announcement itself. "])
         + COUNTRY_WHY.get(country, COUNTRY_WHY["USA"])
-        + f" Filed under {category} news, the story also connects to wider questions readers keep asking: "
-          f"who gains, who pays, and what decision comes next. Those are the questions PulseWire will keep "
-          f"tracking as further reporting lands, rather than treating today's development as the end of the story.")
+        + _v(article,[
+          f" Filed under {category} news, it also raises the standing questions of who gains, who pays, and what decision comes next.",
+          f" In {category} terms, the open questions are who benefits, who bears the cost, and which decision follows.",
+          f" The {category} angle is the follow-through: budgets, rules or results will show whether this changes anything durable.",
+          f" Readers following {category} coverage will want to see whether institutions act on this or let it fade.",
+        ]))
+    watch_focus=WATCH_BY_CATEGORY.get(category,"official statements and further reporting from the named source")
     watch = (
-        f"What to watch next is the follow-through. Expect {source} and other outlets to update their "
+        _v(article,[f"What to watch next is {watch_focus}. ",f"The next developments to follow are {watch_focus}. ",f"Attention now turns to {watch_focus}. ",f"From here, the story hinges on {watch_focus}. "])+f"Expect {source} and other outlets to update their "
         f"reporting as reactions come in, and expect the first official or on-the-record response to clarify "
         f"whether this is a one-day development or the start of a longer sequence. Readers who want the "
         f"primary material should use the source link at the end of this article, and readers who want the "
         f"wider picture can follow PulseWire's {category} and {country} coverage, where related stories are "
         f"collected as they are published. If any detail here is corrected by the source, this article will "
         f"be updated and the correction noted openly, in line with our editorial policy.")
-    body = [lede, "## What we know", know, "## Background", bg,
-            "## Why it matters", why, "## What happens next", watch]
+    qa = (f"Why is {topic} in the news? Because {source} has reported that {title[0].lower()+title[1:]}, "
+          f"and the development affects readers in {country}. "
+          f"Is it confirmed? The core development is reported by {source} and linked at the end of this article; "
+          f"details in early reporting can still be revised. "
+          f"Where can I check? Use the source link below for the original reporting, and PulseWire's {category} "
+          f"section for related coverage as it is published.")
+    body = [lede, "## What we know", know]
+    tc=_trend_context(article, topic, country)
+    if tc: body += ["## Why people are searching for this", tc]
+    body += ["## Background", bg, "## Why it matters", why,
+             "## Questions readers are asking", qa, "## What happens next", watch]
     words = sum(len(p.split()) for p in body if not p.startswith("## "))
     if words < 450:  # add category context as a second background paragraph
         extra = CATEGORY_BG.get(category) or CATEGORY_BG.get(country)
@@ -141,11 +183,11 @@ def build_body(article, extra_sources=None):
 def deepen(article, extra_sources=None):
     """Deepen in place if thin; returns True if changed."""
     words = sum(len(p.split()) for p in article.get("body") or [])
-    if words >= 350 and article.get("deepened"):
+    if words >= 350 and article.get("deepened") == 2:
         return False
     body, key_points, why = build_body(article, extra_sources)
     article["body"] = body
     article["key_points"] = key_points
     article["why"] = why
-    article["deepened"] = True
+    article["deepened"] = 2
     return True

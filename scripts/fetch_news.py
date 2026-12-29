@@ -227,7 +227,7 @@ def main():
     bad = ("|", "via ", "Link to", "full story", "comments section", "Market Minute")
     bad_terms = ("promo code", "invite code", "bonus code", "betting",
                  "sportsbook", "prediction market", "casino", "odds boost",
-                 "sign-up bonus", "signup bonus")
+                 "sign-up bonus", "signup bonus", "prediction, odds", "picks for", "betting odds", "parlay")
     feed_items = []
     for country, category, q, hl, gl, ceid in NEWS_FEEDS:
         url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:1d")

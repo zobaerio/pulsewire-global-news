@@ -15,7 +15,7 @@
   "site_name": "PulseWire Global",
   "tagline": "The stories America is searching for \u2014 updated every hour.",
   "show_ads": false,
-  "show_adsterra": true,
+  "show_adsterra": false,
   "adsterra": {
     "social_bar": "https://bauval.org/14/260300d8688fc3440d171e0c705c0f2a",
     "native": "https://bauval.org/21/506114a7f0eea5ced001c543c50c0ff9",
