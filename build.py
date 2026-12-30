@@ -12,6 +12,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, "dist")
 cfg = json.load(open(os.path.join(ROOT, "config.json")))
 data = json.load(open(os.path.join(ROOT, "data/articles.json")))
+try:
+    GUIDES = json.load(open(os.path.join(ROOT, "data/guides.json")))["guides"]
+except Exception:
+    GUIDES = []
 ART = sorted(data["articles"], key=lambda a: a["published"], reverse=True)
 def _english_term(t):
     letters=[c for c in t if c.isalpha()]
@@ -280,7 +284,7 @@ def header(active=""):
 <form class="search" action="/search/" method="get" role="search"><label class="sr" for="q">Search news</label><input id="q" name="q" type="search" placeholder="Search news"><button type="submit" aria-label="Search">Search</button></form>
 <a class="epaper-link" href="/e-paper/">Today's E-Paper</a></div>
 </div></header>
-<nav class="mainnav" aria-label="Categories"><div class="wrap nav-in">{nav}<a href="/e-paper/">E-Paper</a><a href="/saved/">Saved</a></div></nav>
+<nav class="mainnav" aria-label="Categories"><div class="wrap nav-in">{nav}<a href="/guides/">Guides</a><a href="/e-paper/">E-Paper</a><a href="/saved/">Saved</a></div></nav>
 <div class="ticker" aria-label="Latest headlines"><div class="wrap ticker-in"><strong class="ticker-label">Latest</strong>
 <div class="ticker-viewport"><div class="ticker-track">{ticker_items}{ticker_items}</div></div></div></div>
 <div class="wrap">{ad_slot('leaderboard')}</div>
@@ -296,7 +300,10 @@ def footer():
 <li><a href="/about/">About us</a></li><li><a href="/editorial-policy/">Editorial policy</a></li>
 <li><a href="/corrections/">Corrections</a></li><li><a href="/faq/">FAQ</a></li>
 <li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms/">Terms</a></li>
-<li><a href="/contact/">Contact</a></li><li><a href="/rss.xml">RSS feed</a></li></ul></nav>
+<li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/cookies-policy/">Cookies policy</a></li>
+<li><a href="/contact/">Contact</a></li><li><a href="/guides/">Guides</a></li>
+<li><a href="/sitemap/">Sitemap</a></li><li><a href="/rss.xml">RSS feed</a></li></ul>
+<p class="foot-social"><a href="https://www.facebook.com/profile.php?id=61597705023092" target="_blank" rel="noopener noreferrer" aria-label="Pulswire on Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.6-.1-1.4-.2-2.2-.2-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7h3z"/></svg><span>Follow Pulswire on Facebook</span></a></p></nav>
 <nav aria-label="Popular topics"><h2>U.S. hubs</h2><ul>{hub_footer}</ul><h2>Popular topics</h2><ul class="foot-tags">{''.join(f'<li><a href="/tag/{slugify(t)}/">{esc(t)}</a></li>' for t,_ in POPULAR_TAGS)}</ul></nav>
 <div><h2>Morning briefing</h2><p>Get the top U.S. stories in one short email. Signup is stored on this device until our mailing service launches — we will not pretend an email was sent.</p>
 <form id="newsletter"><label class="sr" for="nl-email">Email address</label><input id="nl-email" type="email" required placeholder="you@example.com"><button type="submit">Sign up</button><p id="nl-msg" role="status"></p></form></div>
@@ -432,7 +439,7 @@ def build():
 {section_block("Canada & World", "/country/global/", world)}
 <section class="explain"><div><h2>How Pulswire works</h2>
 <p>Pulswire checks Google Trends every hour for the United States first, then Canada, Australia, Japan and China. When a story is verified from a named source, AI rewrites it in original words, links the source, and publishes it at times U.S. readers are active. We do not copy article text, invent quotes, or present file photos as photos of an event.</p></div>
-<div class="explain-links"><a href="/editorial-policy/">Editorial policy</a><a href="/faq/">Frequently asked questions</a><a href="/e-paper/">Today's e-paper</a><a href="/rss.xml">RSS feed</a></div></section>
+<div class="explain-links"><a href="/guides/">Evergreen guides &amp; explainers</a><a href="/editorial-policy/">Editorial policy</a><a href="/faq/">Frequently asked questions</a><a href="/e-paper/">Today's e-paper</a><a href="/rss.xml">RSS feed</a></div></section>
 </main>"""
     page("/", f"{SITE} — U.S. News, World News, Tech, Business and Sports Updated Hourly",
          "Pulswire brings hourly U.S. news plus Canada, Australia, Japan and China coverage: politics, tech, business, sports, local news and weather, rewritten in original words with named sources.",
@@ -571,6 +578,63 @@ file photos are labelled and credited.</p>
         if slug=="faq": extra.append(FAQ_LD)
         page(f"/{slug}/", f"{title} | {SITE}", desc, body, extra_ld=extra)
 
+    # evergreen guides (supporting content, original general knowledge)
+    if GUIDES:
+        g_cards = "".join(
+            f'<article class="guide-card"><p class="kicker">Guide</p><h2><a href="/guides/{g["slug"]}/">{esc(g["title"])}</a></h2><p>{esc(g["desc"])}</p></article>'
+            for g in GUIDES)
+        guides_body = f"""<main id="main" class="wrap"><div class="section-hero"><p class="kicker">Pulswire Guides</p><h1>Guides &amp; Explainers</h1><p class="dek">Evergreen backgrounders that stay useful after the headline fades: how trends, elections, rates, weather alerts and markets work, and how Pulswire verifies every story.</p></div><div class="guide-grid">{g_cards}</div></main>"""
+        page("/guides/", f"Guides & Explainers | {SITE}",
+             "Pulswire evergreen guides: Google Trends, U.S. elections, Federal Reserve decisions, hurricane safety, verifying breaking news, the NFL, AI terms, weather alerts, stock-market basics and how Pulswire verifies stories.",
+             guides_body, extra_ld=[breadcrumb([("Home","/"),("Guides","/guides/")]),
+                 {"@type":"CollectionPage","@id":BASE+"/guides/#page","name":"Pulswire Guides","url":BASE+"/guides/",
+                  "inLanguage":"en-US","isPartOf":{"@id":BASE+"/#website"},"publisher":{"@id":BASE+"/#organization"}},
+                 {"@type":"ItemList","name":"Pulswire Guides","itemListElement":[
+                     {"@type":"ListItem","position":i+1,"url":BASE+f"/guides/{g['slug']}/","name":g["title"]}
+                     for i,g in enumerate(GUIDES)]}])
+        for g in GUIDES:
+            secs = "".join(f"<h2>{esc(h)}</h2>" + "".join(f"<p>{esc(par)}</p>" for par in paras)
+                           for h,paras in g["sections"])
+            g_faq = "".join(f"<section><h3>{esc(q)}</h3><p>{esc(a)}</p></section>" for q,a in g.get("faq",[]))
+            g_links = "".join(f'<a href="{esc(u)}">{esc(t)}</a>' for t,u in g.get("links",[]))
+            others = "".join(f'<li><a href="/guides/{o["slug"]}/">{esc(o["title"])}</a></li>'
+                             for o in GUIDES if o["slug"]!=g["slug"])[:0] or "".join(
+                             f'<li><a href="/guides/{o["slug"]}/">{esc(o["title"])}</a></li>'
+                             for o in [x for x in GUIDES if x["slug"]!=g["slug"]][:5])
+            g_body = f"""<main id="main" class="wrap narrow"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span>{esc(g["title"])}</span></nav><p class="kicker">Pulswire Guide</p><h1>{esc(g["title"])}</h1><p class="dek">{esc(g["desc"])}</p>{secs}<section class="story-faq" aria-label="Questions and answers"><h2>Questions and answers</h2>{g_faq}</section><nav class="more-links" aria-label="Related sections">{g_links}</nav><h2>More guides</h2><ul class="guide-more">{others}</ul></main>"""
+            g_words = sum(len(par.split()) for _h,paras in g["sections"] for par in paras)
+            page(f"/guides/{g['slug']}/", f"{g['title']} | {SITE}", g["desc"], g_body, typ="article",
+                 keywords=", ".join([g["title"],"guide","explainer","Pulswire"]),
+                 extra_ld=[{"@type":"Article","@id":BASE+f"/guides/{g['slug']}/#article","headline":g["title"],
+                            "description":g["desc"],"mainEntityOfPage":BASE+f"/guides/{g['slug']}/",
+                            "author":{"@type":"Organization","@id":BASE+"/author/pulsewire-newsroom/#newsroom",
+                                      "name":SITE+" Newsroom","url":BASE+"/author/pulsewire-newsroom/"},
+                            "publisher":{"@id":BASE+"/#organization"},"inLanguage":"en-US",
+                            "isAccessibleForFree":True,"wordCount":g_words},
+                           {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,
+                            "acceptedAnswer":{"@type":"Answer","text":a}} for q,a in g.get("faq",[])]},
+                           breadcrumb([("Home","/"),("Guides","/guides/"),(g["title"],f"/guides/{g['slug']}/")])])
+
+    # human HTML sitemap
+    sm_sections = "".join(f'<li><a href="/category/{slugify(c)}/">{esc(c)} news</a></li>' for c in CATEGORIES)
+    sm_countries = "".join(f'<li><a href="/country/{slugify(c)}/">{esc(c)} edition</a></li>' for c in COUNTRIES)
+    sm_hubs = "".join(f'<li><a href="/usa/{slug}/">{esc(name)}</a></li>' for slug,name,desc,items in HUBS)
+    sm_trust = "".join(f'<li><a href="{u}">{t}</a></li>' for t,u in [
+        ("About us","/about/"),("Contact","/contact/"),("Editorial policy","/editorial-policy/"),
+        ("Corrections","/corrections/"),("Privacy policy","/privacy-policy/"),("Terms of use","/terms/"),
+        ("Disclaimer","/disclaimer/"),("Cookies policy","/cookies-policy/"),("FAQ","/faq/"),
+        ("Guides & explainers","/guides/"),("Newsroom / author","/author/pulsewire-newsroom/"),
+        ("Today's e-paper","/e-paper/"),("RSS feed","/rss.xml"),("XML sitemap","/sitemap.xml")])
+    sm_guides = "".join(f'<li><a href="/guides/{g["slug"]}/">{esc(g["title"])}</a></li>' for g in GUIDES)
+    sm_tags = "".join(f'<li><a href="/tag/{ts}/">{esc(tn)} news</a> ({len(ti)})</li>'
+                      for ts,(tn,ti) in sorted(TAG_PAGES.items()))
+    sm_latest = "".join(f'<li><a href="{art_url(a)}">{esc(a["title"])}</a> <span class="meta">{esc(fmt_date(a))} · {esc(a["category"])}</span></li>'
+                        for a in ART[:50])
+    sitemap_body = f"""<main id="main" class="wrap narrow"><h1>Sitemap</h1><p>Every main section of Pulswire in one place. For search engines, see the <a href="/sitemap.xml">XML sitemap</a> and <a href="/news-sitemap.xml">news sitemap</a>.</p><h2>Sections</h2><ul class="sitemap-list">{sm_sections}</ul><h2>Editions</h2><ul class="sitemap-list">{sm_countries}</ul><h2>U.S. hubs</h2><ul class="sitemap-list">{sm_hubs}</ul><h2>About &amp; trust</h2><ul class="sitemap-list">{sm_trust}</ul><h2>Guides</h2><ul class="sitemap-list">{sm_guides}</ul><h2>Topics</h2><ul class="sitemap-list">{sm_tags}</ul><h2>Latest articles</h2><ul class="sitemap-latest">{sm_latest}</ul></main>"""
+    page("/sitemap/", f"Sitemap | {SITE}",
+         "Pulswire sitemap: sections, editions, U.S. hubs, trust pages, guides, topics and the latest articles.",
+         sitemap_body, extra_ld=[breadcrumb([("Home","/"),("Sitemap","/sitemap/")])])
+
     # e-paper
     ep_items = "".join(f'<article class="ep-item"><p class="kicker">{esc(a["category"])} · {esc(a["country"])}</p><h3><a href="{art_url(a)}">{esc(a["title"])}</a></h3><p>{esc(a["dek"])}</p></article>' for a in ART)
     lw,lh=dims(lead)
@@ -646,6 +710,7 @@ def write_feeds():
 - [Tech]({BASE}/category/tech/) - [Business]({BASE}/category/business/) - [Sports]({BASE}/category/sports/) - [Local]({BASE}/category/local/) - [Weather]({BASE}/category/weather/)
 - USA hubs: [U.S. Politics]({BASE}/usa/politics/) - [U.S. Economy]({BASE}/usa/economy/) - [U.S. Technology & AI]({BASE}/usa/technology/) - [U.S. Sports]({BASE}/usa/sports/)
 - [E-Paper]({BASE}/e-paper/) - [FAQ]({BASE}/faq/) - [Editorial policy]({BASE}/editorial-policy/)
+- [Guides & explainers]({BASE}/guides/) - [Sitemap]({BASE}/sitemap/) - [Disclaimer]({BASE}/disclaimer/) - [Cookies policy]({BASE}/cookies-policy/)
 
 ## Popular topics
 {chr(10).join(f"- [{t} news]({BASE}/tag/{slugify(t)}/)" for t,_ in POPULAR_TAGS)}
@@ -669,7 +734,7 @@ FAQS=[
 ("What is Pulswire?","Pulswire is an English-language AI news website for readers in the United States first, plus Canada, Australia, Japan and China. It checks Google Trends every hour, verifies stories from named sources, rewrites them in original words, and publishes with source links so readers can check the original reporting themselves."),
 ("How does Pulswire choose which stories to publish?","Every hour Pulswire scans Google Trends for the USA, Canada, Australia, Japan and China, then matches rising searches against reputable news sources. A story is published only when the underlying facts can be verified from a named source. Search volume is reported in Google's buckets, never as invented exact counts."),
 ("Is Pulswire content written by AI?","Yes, stories are AI-written from named sources and rewritten in original words rather than copied. Each article names its source and links to the original reporting. File photos are labelled and credited, and are never presented as photographs of the event itself. Corrections are published openly when errors are found."),
-("How often is Pulswire updated?","Pulswire checks Google Trends every hour and publishes one trend-led story every hour, 24 stories a day. The homepage, category pages, RSS feed and sitemaps are regenerated with every update."),
+("How often is Pulswire updated?","Pulswire checks Google Trends every hour and publishes three trend-led stories every hour, 72 stories a day, each on a different trending topic and each verified from a named source. The homepage, category pages, RSS feed and sitemaps are regenerated with every update."),
 ("Which countries and topics does Pulswire cover?","Coverage is USA-first, with dedicated editions for Canada, Australia, Japan and China. Sections include national news, local news, technology, business, sports, entertainment and weather. Readers can browse by country, by category, search the archive, save stories on their device, listen to articles, or read the daily e-paper edition."),
 ("How can I advertise on Pulswire?","Advertisers can reach Pulswire readers in the USA, Canada, Australia, Japan and China through clearly labelled advertisement slots on the homepage, article pages and section pages. Use the contact page to ask about placements. Pulswire never runs fake third-party ads or disguises advertising as editorial content."),
 ]
@@ -678,7 +743,7 @@ faq_html="".join(f"<section><h2>{esc(q)}</h2><p>{esc(a)}</p></section>" for q,a 
 
 STATIC_PAGES=[
 ("about","About Pulswire","About Pulswire: an hourly AI news site for the USA, Canada, Australia, Japan and China, rewritten in original words from named sources.",
- "<p>Pulswire is an English-language news website built for readers in the United States first, with dedicated coverage for Canada, Australia, Japan and China. Pulswire is published by MD Zobaer Hasan. It was founded in December 2026 to answer a simple question: what is America searching for right now, and what is actually true about it?</p><h2>What we publish</h2><p>National and local U.S. news, technology, business, sports, entertainment and weather, plus the stories rising in Canada, Australia, Japan and China. Every hour we check Google Trends, verify the underlying story from a named source, and rewrite it in original words with a link to the original reporting.</p><h2>Our promise</h2><p>No copied article text. No invented quotes, numbers, reader counts or testimonials. File photos are labelled and credited. When we get something wrong, we correct it openly on our <a href='/corrections/'>corrections page</a>.</p>"),
+ "<p>Pulswire is an English-language news website built for readers in the United States first, with dedicated coverage for Canada, Australia, Japan and China. Pulswire is published by MD Zobaer Hasan. It was founded in December 2026 to answer a simple question: what is America searching for right now, and what is actually true about it?</p><h2>What we publish</h2><p>National and local U.S. news, technology, business, sports, entertainment and weather, plus the stories rising in Canada, Australia, Japan and China. Every hour we check Google Trends, verify the underlying story from a named source, and rewrite it in original words with a link to the original reporting.</p><h2>Our promise</h2><p>No copied article text. No invented quotes, numbers, reader counts or testimonials. File photos are labelled and credited. When we get something wrong, we correct it openly on our <a href='/corrections/'>corrections page</a>.</p><h2>Publisher</h2><p>Pulswire is published by <strong>MD Zobaer Hasan</strong>, a civil engineering student and software developer from Bangladesh. He founded Pulswire in December 2026 and runs it as a small, AI-assisted newsroom: stories are AI-written from named sources under our <a href='/editorial-policy/'>editorial policy</a>, rewritten in original words and linked for verification. He is not a career journalist and does not claim to be one; the site's trust model rests on named sources, labelled file photos and open corrections rather than on personal credentials. Readers can reach the publisher and newsroom at <a href='mailto:zobaer.cv@gmail.com'>zobaer.cv@gmail.com</a> or through the <a href='/contact/'>contact page</a>, and follow Pulswire on <a href='https://www.facebook.com/profile.php?id=61597705023092' target='_blank' rel='noopener noreferrer'>Facebook</a>. Evergreen explainers are collected in our <a href='/guides/'>guides section</a>.</p>"),
 ("editorial-policy","Editorial Policy","Pulswire editorial policy: original-word AI rewriting, named sources, labelled file photos, no invented facts, and open corrections.",
  "<h2>Original words, named sources</h2><p>Every Pulswire story is written from a named source and rewritten in original words. We do not copy sentences from other publishers, and every article links to its source so readers can verify the reporting. Facts we cannot verify are not published.</p><h2>Numbers and search data</h2><p>Google Trends volumes are reported in Google's own buckets, such as 500K+, which are ranges rather than exact counts. We never invent statistics, quotes, view counts or reader numbers.</p><h2>Photos</h2><p>Photographs are realistic file photos that illustrate a story's subject. Captions label them as file or illustrative photos and credit the source page. We never present a stock or file photo as a photograph of the event itself.</p><h2>AI disclosure</h2><p>Stories are AI-written under the rules on this page. Advertising is always labelled Advertisement and is never disguised as editorial content.</p>"),
 ("privacy-policy","Privacy Policy","Pulswire privacy policy, including Google AdSense advertising cookies, analytics, bookmarks and newsletter data.",
@@ -689,6 +754,10 @@ STATIC_PAGES=[
  "<p>For corrections, please include the article headline and what should change, with a source we can verify. For advertising, tell us which audience and section you want to reach: USA, Canada, Australia, Japan or China.</p><p>Email the newsroom at <a href='mailto:zobaer.cv@gmail.com'>zobaer.cv@gmail.com</a>. Readers can also follow new stories through the <a href='/rss.xml'>RSS feed</a> and the daily <a href='/e-paper/'>e-paper</a>.</p>"),
 ("corrections","Corrections Policy","How Pulswire corrects errors: open corrections, updated timestamps and source verification.",
  "<p>When Pulswire publishes something wrong, we correct the article, note what changed, and keep the source link visible so readers can check. Developing stories are labelled as such in the text, and unconfirmed details are described as unconfirmed rather than stated as fact.</p><p>To request a correction, use the <a href='/contact/'>contact page</a> with the headline and a verifiable source. Search-volume figures are Google Trends buckets; if a bucket is misreported, that is treated as an error and corrected like any other.</p>"),
+("disclaimer","Disclaimer","Pulswire disclaimer: general information only, developing stories, source links, file photos, advertising and external links.",
+ "<p>The information published on Pulswire is for general information purposes only. Stories are AI-written summaries of reporting by named sources, rewritten in original words and linked so readers can check the original reporting. News develops quickly, and details in early reporting may be revised by the source; always check the linked source for the latest official information before acting on a story.</p><h2>Not professional advice</h2><p>Nothing on Pulswire is medical, legal, financial, investment or safety advice for your personal situation. Weather, health, money and legal stories are general information; for decisions affecting you, consult the relevant official authority or a qualified professional, and follow instructions from local emergency officials in any emergency.</p><h2>Accuracy and corrections</h2><p>We work to verify facts from named sources before publishing and to correct errors openly under our <a href='/corrections/'>corrections policy</a>, but we cannot guarantee that every developing story is complete or free of error at the moment you read it. Search-interest figures are Google Trends buckets, which are ranges rather than exact counts.</p><h2>Photos and external links</h2><p>Photographs are labelled, credited file photos illustrating a story's subject; they are not presented as photographs of the event itself. Pulswire links to source publishers and other external websites for verification and further reading; we are not responsible for the content, accuracy or privacy practices of those third-party sites.</p><h2>Advertising</h2><p>Advertisements, when shown, are labelled Advertisement, are the responsibility of the advertiser, and do not influence editorial coverage. See our <a href='/privacy-policy/'>privacy policy</a> and <a href='/cookies-policy/'>cookies policy</a> for how advertising and analytics technologies work on this site.</p>"),
+("cookies-policy","Cookies Policy","Pulswire cookies and similar technologies: analytics, advertising cookies when ads are enabled, view counter and your choices.",
+ "<p>This page explains the cookies and similar technologies used on Pulswire, honestly and in full. No advertising is currently running on Pulswire: ad slots are switched off, so no ad-network cookies are being set today. The sections below describe what is active now and what would change if advertising is enabled later.</p><h2>Analytics cookies (active)</h2><p>We use Google Analytics 4 to understand in aggregate which sections readers use and which countries they read from. Google may set cookies for this measurement. We do not sell personal information, and analytics data is used in aggregate rather than to identify individual readers.</p><h2>Advertising cookies (not currently active)</h2><p>When Google AdSense or another ad network is enabled on this site, Google and its partners may use cookies, including the DoubleClick cookie, to serve ads based on your prior visits to this and other websites, and to measure ad performance. You can opt out of personalised advertising through Google Ads Settings. Ad slots are always labelled Advertisement. Until ads are enabled, no such cookies are set by Pulswire.</p><h2>View counter and on-device storage</h2><p>Article pages show a public view count stored by a third-party counter service (Abacus), which receives the article slug when a story is opened so it can increment and return the total. Bookmarks, saved stories, theme choice and newsletter signups are stored in your own browser on your device; they are not sent to us.</p><h2>Your choices</h2><p>You can block or delete cookies in your browser settings, clear on-device site data at any time, and use Google Ads Settings to control personalised advertising. Blocking cookies will not prevent you reading Pulswire. Questions can be sent through the <a href='/contact/'>contact page</a>; see also our <a href='/privacy-policy/'>privacy policy</a>.</p>"),
 ("faq","Frequently Asked Questions","Answers about Pulswire: hourly Google Trends updates, AI-written original-word stories, countries covered and advertising.",faq_html),
 ]
 
@@ -920,6 +989,13 @@ figcaption{font-size:.83rem;color:var(--muted);margin-top:7px;line-height:1.45}
 [data-theme=dark] .hub-chip{color:#fff;border-color:#47608f}
 .hub-chip span{color:var(--muted);font-weight:600;font-size:.85rem}
 .hub-chip:hover{border-color:var(--red);color:var(--red)}
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:20px 0 34px}
+.guide-card{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.guide-card h2{font-size:1.08rem;margin:4px 0 8px}.guide-card p{color:var(--muted);margin:0}
+.guide-more,.sitemap-latest{line-height:1.9;padding-left:18px}
+.sitemap-list{columns:2;column-gap:34px;line-height:1.9;padding-left:18px}
+@media(max-width:560px){.sitemap-list{columns:1}.guide-grid{grid-template-columns:1fr}}
+.foot-social{margin:14px 0 0}.foot-social a{display:inline-flex;align-items:center;gap:8px;font-weight:700}
 .more-links{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
 .more-links a{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 15px;text-decoration:none;font-weight:700;font-size:.92rem}
 .more-links a:hover{border-color:var(--red);color:var(--red)}

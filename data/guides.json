@@ -1,0 +1,672 @@
+{
+ "guides": [
+  {
+   "slug": "how-to-read-google-trends",
+   "title": "How to Read Google Trends Without Being Misled",
+   "desc": "What Google Trends numbers really mean: relative interest, search buckets, breakout terms, regions and time ranges, explained for news readers.",
+   "links": [
+    [
+     "Top Stories",
+     "/category/top-stories/"
+    ],
+    [
+     "USA news",
+     "/category/usa/"
+    ],
+    [
+     "FAQ",
+     "/faq/"
+    ]
+   ],
+   "sections": [
+    [
+     "What Google Trends actually measures",
+     [
+      "Google Trends does not count how many people searched for something in absolute terms. It measures relative search interest: how often a term was searched compared with all other searches in a chosen place and period. The highest point in the period is set to 100, and every other point is scaled against it. A score of 50 therefore means half the peak relative interest, not fifty searches, fifty thousand searches, or half the population. This single fact explains most misunderstandings. Two charts can both peak at 100 while representing wildly different real-world volumes, because each chart is normalised to its own maximum. Comparing terms inside one chart is meaningful; comparing peak scores across separate charts is not."
+     ]
+    ],
+    [
+     "Search buckets and rising terms",
+     [
+      "Alongside the index, Google also reports trending searches with volume buckets such as 10K+ or 500K+. A bucket is a range, not an exact count, and it should always be read that way. When Pulswire reports a bucket, it reports Google's range rather than inventing a precise figure. Rising or breakout labels describe growth rate, not size: a term can be marked breakout because it grew by more than a very large percentage from a tiny base. A breakout term may still be small in absolute terms, while a steady, enormous topic may show modest growth because it was already popular yesterday. Size and speed are different signals, and good trend reading keeps them separate."
+     ]
+    ],
+    [
+     "Place, time and comparison traps",
+     [
+      "Every Trends result depends on three choices: geography, time window and the exact term. A story can dominate searches in one state and barely register nationally, which is why regional breakdowns matter for local news. Time windows change the story too: a 24-hour view shows spikes, a 30-day view shows whether interest lasted, and a five-year view reveals seasonal patterns such as flu, elections or sports finals. Wording matters as well. People search names, nicknames, misspellings and questions, so one event can split its interest across many related terms. Checking related queries, which Google lists beside the main chart, often shows what readers actually want to know: a score, a cause, a time, or whether a rumour is true."
+     ]
+    ],
+    [
+     "Why a search spike is not proof",
+     [
+      "A surge in searches proves attention, not truth. Spikes follow real events, but they also follow rumours, jokes, television mentions, celebrity posts and simple confusion about a word. A name can trend because of a death hoax as easily as because of an award. That is why responsible newsrooms treat Trends as a tip sheet: it tells editors what readers are asking about, and then reporting from named sources establishes what actually happened. Readers can apply the same discipline. When a term is trending, ask who is reporting the underlying claim, whether independent outlets agree, and whether any primary source, such as an official statement, a court filing or a direct recording, supports it."
+     ]
+    ],
+    [
+     "How Pulswire uses trends",
+     [
+      "Pulswire checks Google Trends every hour for the United States first, then Canada, Australia, Japan and China, and publishes three trend-led stories an hour when the underlying facts can be verified from a named source. Search interest decides what to look at; it never decides what is true. Every article names and links its source, describes search volume only in Google's own buckets, and separates confirmed facts from what is not yet known. Readers who understand that distinction can enjoy the speed of trend-led news without mistaking curiosity for confirmation."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does a Trends score of 100 mean 100,000 searches?",
+     "No. It means the peak relative interest in the selected place and period. Google does not publish the exact count behind the index."
+    ],
+    [
+     "Why does a topic trend in one state but not nationally?",
+     "Search interest is regional. Local teams, weather, schools and officials can drive intense local searching that is diluted in national data."
+    ]
+   ]
+  },
+  {
+   "slug": "how-us-elections-work",
+   "title": "How U.S. Elections Work: A Plain-English Guide",
+   "desc": "Registration, ballots, primaries, the Electoral College, Congress and certification: how American elections actually run, step by step.",
+   "links": [
+    [
+     "U.S. Politics hub",
+     "/usa/politics/"
+    ],
+    [
+     "USA news",
+     "/category/usa/"
+    ],
+    [
+     "Editorial policy",
+     "/editorial-policy/"
+    ]
+   ],
+   "sections": [
+    [
+     "Elections are run by states, not Washington",
+     [
+      "There is no single national election authority in the United States. States, and within them counties and cities, run registration, ballot design, polling places and counting under their own laws. That is why deadlines, identification rules, early-voting periods and mail-ballot procedures differ across the country. Federal law sets broad guardrails, such as the national election date and protections against discrimination, but the machinery is local. When you read that a rule has changed for voters, the first question is always: in which state? A change in one state tells you nothing automatic about its neighbour."
+     ]
+    ],
+    [
+     "Primaries, then the general election",
+     [
+      "Before the November general election, parties usually choose their candidates in primary elections or caucuses held state by state through the first half of the year. Primaries can be open, closed or somewhere between, depending on state law and party rules. The presidential nomination is formally settled at party conventions in the summer, although the outcome is normally clear long before. Down-ballot races follow the same pattern: primaries narrow the field, then the general election decides between the parties' nominees, plus independents who qualify for the ballot. Many local offices, from school boards to judges, appear on the same ballot and often affect daily life more directly than national races."
+     ]
+    ],
+    [
+     "The Electoral College, briefly",
+     [
+      "Americans do not elect the president by national popular vote. Each state appoints electors equal to its number of senators plus representatives, and those electors cast the deciding votes. Most states award all their electors to the candidate who wins that state's popular vote; Maine and Nebraska split some electors by congressional district. A candidate needs 270 of the 538 electoral votes. This is why campaigns concentrate on competitive states, and why a candidate can win the presidency while losing the national popular vote. Congress, by contrast, is elected directly: all 435 House seats every two years, and roughly a third of the 100 Senate seats in each cycle."
+     ]
+    ],
+    [
+     "Counting, certification and courts",
+     [
+      "Counting does not end when polls close. Mail ballots may be counted for days where state law allows them to arrive after election day, and close races trigger recounts or audits under state rules. Results shown on election night are projections by news organisations based on counted votes and statistical models, not official outcomes. Counties certify their results, states certify theirs, and for the presidency the electoral votes are counted by Congress in January. Disputes go to courts, which is why election litigation focuses on procedure: deadlines, ballot design, signature matching and who has standing to sue. Understanding that sequence makes election-night coverage far less confusing."
+     ]
+    ],
+    [
+     "How to follow an election like a pro",
+     [
+      "Three habits help. First, distinguish counted votes from projections, and projections from certified results. Second, watch the margin and the remaining ballots, not just who is ahead: a lead built on early-counted areas can shrink as other counties report. Third, check claims against state election officials, who publish the rules and the counts, rather than against viral posts. Pulswire's U.S. Politics hub collects verified election coverage with named sources, so readers can follow the process without mistaking a screenshot for a result."
+     ]
+    ],
+    [
+     "Key terms you will hear",
+     [
+      "A few terms recur in every cycle. Incumbent means the current office-holder. A swing state is one either party could plausibly win, so campaigns spend heavily there. Down-ballot describes the races below the top of the ballot, from Congress to local offices. Gerrymandering is drawing district boundaries to advantage one party, a frequent subject of court challenges. Turnout is the share of eligible voters who actually vote, and it often decides close races more than persuasion does. Knowing these words turns dense election coverage into a story you can follow with confidence."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why do results take days in some states?",
+     "Because state law may allow mail ballots to be counted after election day, and verification steps such as signature checks take time. Slow counting is usually a sign of procedure, not wrongdoing."
+    ],
+    [
+     "What does it mean when a network calls a race?",
+     "It is a projection based on counted votes and statistical analysis. The official result comes only after certification."
+    ]
+   ]
+  },
+  {
+   "slug": "understanding-federal-reserve-rate-decisions",
+   "title": "Understanding Federal Reserve Rate Decisions",
+   "desc": "What the Fed's interest-rate decision means for mortgages, savings, jobs and markets, and how to read the statement and press conference.",
+   "links": [
+    [
+     "U.S. Economy hub",
+     "/usa/economy/"
+    ],
+    [
+     "Business news",
+     "/category/business/"
+    ],
+    [
+     "Disclaimer",
+     "/disclaimer/"
+    ]
+   ],
+   "sections": [
+    [
+     "What the Federal Reserve actually controls",
+     [
+      "The Federal Reserve is the central bank of the United States. Its best-known tool is the federal funds rate, the overnight interest rate banks charge each other, which the Fed steers within a target range. That rate does not directly set your mortgage or credit-card rate, but it anchors the whole structure of borrowing costs: banks price loans off it, bond markets react to it, and expectations about its future path move longer-term rates. The Fed has two goals set by Congress, stable prices and maximum employment, and nearly every argument about its decisions is really an argument about the balance between those two."
+     ]
+    ],
+    [
+     "Why rates rise, and why they fall",
+     [
+      "The Fed raises rates mainly to cool inflation. More expensive borrowing discourages spending and investment, which eases pressure on prices, but also risks slowing hiring. It cuts rates when growth or employment looks fragile, or when inflation has fallen enough that policy no longer needs to restrain the economy. Decisions are made by the Federal Open Market Committee at scheduled meetings through the year, based on data about prices, jobs, wages and growth. Because the data arrive with lags and get revised, the Fed often describes itself as data-dependent, which frustrates anyone wanting a fixed timetable but reflects genuine uncertainty."
+     ]
+    ],
+    [
+     "Reading the statement and the press conference",
+     [
+      "Each decision comes with a short statement, and several times a year with economic projections, including the famous dot plot of officials' rate expectations. The statement's wording changes are small but deliberate: markets parse phrases about inflation progress, labour-market balance and the likely path of policy. The chair's press conference then adds tone, which can move markets as much as the decision itself. A useful reader's trick is to separate three things: what the Fed did, what it said about the future, and what investors had already expected. Markets usually react to the surprise, the gap between the decision and expectations, rather than to the decision alone."
+     ]
+    ],
+    [
+     "What it means for households",
+     [
+      "For savers, higher policy rates generally mean better returns on savings accounts and money-market funds. For borrowers, they mean dearer credit cards, car loans and adjustable-rate mortgages, while fixed mortgage rates follow long-term bond yields and inflation expectations, so they can fall even before the Fed cuts. Businesses feel the change through loan costs and customer demand; governments feel it through the interest bill on their debt. None of this is instant. Monetary policy works with lags often described as long and variable, which is why the Fed tries to move before problems fully arrive rather than after."
+     ]
+    ],
+    [
+     "Common misreadings to avoid",
+     [
+      "A rate cut is not automatically good news for markets: if the Fed is cutting because the economy is weakening fast, shares can fall on the same day. A rate rise is not automatically bad news either, if it signals confidence in growth. Headlines that treat every decision as a verdict on the president also mislead, because the Fed is designed to be independent of the White House, however loudly politicians comment. The careful approach is to ask what the decision says about inflation and jobs, and how it compares with what was expected. This guide is general education, not financial advice; personal decisions deserve advice tailored to your situation."
+     ]
+    ],
+    [
+     "Key terms you will hear",
+     [
+      "Hawkish describes officials favouring higher rates to fight inflation; dovish describes those favouring lower rates to support growth. Tightening means policy is becoming more restrictive, easing the reverse. The terminal rate is where officials expect rates to peak in a cycle, and the neutral rate is the theoretical level that neither stimulates nor restrains the economy. Forward guidance is the Fed's communication about its likely future path, which markets treat as a policy tool in itself because expectations move borrowing costs before any decision is taken."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Does the Fed set mortgage rates?",
+     "No. Fixed mortgage rates mainly follow long-term bond yields and inflation expectations, though Fed policy influences both."
+    ],
+    [
+     "How often does the Fed decide?",
+     "The Federal Open Market Committee meets on a regular schedule through the year, with additional action possible in emergencies."
+    ]
+   ]
+  },
+  {
+   "slug": "hurricane-season-safety-basics",
+   "title": "Hurricane Season Safety Basics for U.S. Households",
+   "desc": "Storm surge, evacuation zones, watches versus warnings, and a practical household checklist for hurricane season in the United States.",
+   "links": [
+    [
+     "Weather news",
+     "/category/weather/"
+    ],
+    [
+     "USA news",
+     "/category/usa/"
+    ],
+    [
+     "Disclaimer",
+     "/disclaimer/"
+    ]
+   ],
+   "sections": [
+    [
+     "The three hazards, and the deadliest one",
+     [
+      "A hurricane threatens in three ways at once: wind, rain-driven inland flooding, and storm surge, the wall of seawater pushed onto the coast. Surge has historically caused the most deaths, which surprises people who focus on the wind category. The category scale measures wind speed only; it says nothing directly about rainfall or surge. A slow-moving, lower-category storm can flood far more than a fast, stronger one. That is why official guidance emphasises water and location, not just the headline category, and why two storms with the same category can demand very different responses from the same town."
+     ]
+    ],
+    [
+     "Watches, warnings and evacuation zones",
+     [
+      "A hurricane watch means conditions are possible in the area, typically issued well ahead so households can prepare. A warning means conditions are expected, and preparation should be finishing, not starting. Coastal communities also publish evacuation zones based on surge risk: if officials order your zone to evacuate, that order is about water, and it applies even if your house feels sturdy against wind. Know your zone before the season, know where you would go, and plan for pets, medication and documents. Leaving early, while roads are clear and fuel is available, is consistently safer than leaving at the last moment."
+     ]
+    ],
+    [
+     "A practical household checklist",
+     [
+      "The basics are unglamorous and decisive. Keep drinking water and shelf-stable food for several days, a battery or hand-crank radio, charged power banks, flashlights, essential medication, cash in small notes, and copies of key documents in a waterproof folder or secure digital storage. Fill vehicles with fuel ahead of a storm, secure or bring in outdoor furniture, and know how to turn off utilities if officials advise it. Charge phones, download offline maps, and agree a family contact plan in case local networks fail. None of this requires panic buying; it requires doing ordinary things a few days early."
+     ]
+    ],
+    [
+     "During and after the storm",
+     [
+      "During the storm, stay indoors away from windows, and never drive or walk through floodwater: a small depth of moving water can knock a person down or stall and sweep a car, and floodwater hides debris, chemicals and downed lines. Treat every downed power line as live. Afterward, wait for official all-clear messages before returning to evacuated areas, photograph damage for insurance before cleaning up where it is safe to do so, and beware of scams that flourish after disasters, from fake charities to unlicensed repair crews demanding cash up front. Official local sources and the National Weather Service remain the reference points."
+     ]
+    ],
+    [
+     "Reading hurricane coverage well",
+     [
+      "Forecast cones show the probable path of the storm's centre, not the size of the storm: impacts extend well outside the cone, and the cone widens with time because uncertainty grows. Landfall point matters less than the broader wind, rain and surge footprint. When you read hurricane news, look for the watch and warning areas, the surge forecast for your zone, and the timing of tropical-storm-force winds, which is when preparation must be done. This guide is general information, not a substitute for instructions from your local emergency management officials, whose orders should always take priority."
+     ]
+    ],
+    [
+     "Insurance and documents",
+     [
+      "Storm preparation includes paperwork. Standard home insurance usually excludes flood damage, which is covered by separate flood insurance, a gap many owners discover too late. Photograph rooms and valuable items before the season, store policy details and identification copies securely, and know your insurer's claim contact before you need it. Renters need their own contents cover, since a landlord's policy does not protect a tenant's belongings. None of this is exciting, and all of it is far easier to arrange on a calm day than in the week a storm approaches the coast."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is the category the most important number?",
+     "No. Category measures wind only. Storm surge and rainfall flooding often cause the greatest danger, so follow surge and flood guidance for your zone."
+    ],
+    [
+     "When should I evacuate?",
+     "When officials order your evacuation zone to leave, and ideally early, before roads flood or winds arrive."
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-verify-breaking-news",
+   "title": "How to Verify Breaking News Before You Share It",
+   "desc": "A practical checklist for checking breaking-news claims: sources, primary documents, images, timestamps and the tricks misinformation uses.",
+   "links": [
+    [
+     "Top Stories",
+     "/category/top-stories/"
+    ],
+    [
+     "Editorial policy",
+     "/editorial-policy/"
+    ],
+    [
+     "Corrections",
+     "/corrections/"
+    ]
+   ],
+   "sections": [
+    [
+     "Start with who is speaking",
+     [
+      "The first question about any breaking claim is not whether it sounds plausible, but who is actually saying it. A named official, a court filing, a company statement and a reporter on the scene carry different weight from an anonymous account repeating a screenshot. Look for attribution in the story itself: phrases such as police said, according to court documents, or the agency confirmed tell you where the information came from and therefore how it can be checked. If a post has no source at all, treat it as a rumour looking for believers, however confident its tone. Confidence is cheap online; accountability is the scarce commodity."
+     ]
+    ],
+    [
+     "Look for independent confirmation",
+     [
+      "One source can be wrong, mistaken or misled. Two independent sources, meaning outlets or witnesses who did not simply copy each other, are far stronger. The trap is circular reporting: ten posts repeating one original claim look like confirmation but are only repetition. Check whether the second report adds its own reporting, its own named sources or its own documents. Established news organisations also correct themselves in public, which is a feature, not a weakness: a visible corrections policy tells you the outlet expects to be held to account. Pulswire links the original reporting on every story for exactly this reason, so readers can perform this check themselves."
+     ]
+    ],
+    [
+     "Interrogate images and video",
+     [
+      "Images are the most shared and least checked part of breaking news. Old photos from earlier events are routinely recaptioned during new ones, and cropped video can reverse the meaning of a scene. Simple checks help: search for the image to see whether it appeared before with a different caption, look for details that date it, such as weather, clothing, signage or vehicle plates, and be suspicious of dramatic footage with no location or time attached. File photos used by honest outlets are labelled as file or illustrative images with credits; a photo presented as the event itself, with no credit, deserves extra scrutiny."
+     ]
+    ],
+    [
+     "Watch the clock and the wording",
+     [
+      "Timestamps matter. A genuine update carries a time, and developing stories change: early casualty figures, suspect descriptions and damage estimates are routinely revised as hospitals, officials and reporters confirm details. A post with no time, or an old post recirculating as new, is a classic misinformation pattern. Wording matters too. Headlines that ask a question, use words such as reportedly without naming who reported it, or promise what the media will not tell you are usually selling emotion rather than information. The more a post wants you angry or afraid before you have checked anything, the more checking it needs."
+     ]
+    ],
+    [
+     "A thirty-second checklist",
+     [
+      "Before sharing, run five checks. Who is the original source, and are they named? Has any independent outlet confirmed it with its own reporting? Is there a primary document, statement or recording? Do the image and timestamp match this event, or an earlier one? And would you still share it if it turned out to be wrong with your name attached? If the answers are weak, waiting costs little: real news will still be true in an hour, with better detail. That patience is the difference between informing your friends and laundering a rumour."
+     ]
+    ],
+    [
+     "When the claim is about health or money",
+     [
+      "Extra care applies where acting on a false claim causes direct harm. Medical rumours can stop people taking prescribed treatment or push them toward unproven remedies; financial rumours can trigger panic selling or feed investment scams that borrow the urgency of breaking news. In both cases, slow down and go to primary authorities: health agencies and your own clinician for medical questions, regulators and the company or bank itself for financial ones. Urgency is the scammer's favourite tool, and genuine institutions rarely demand instant, secret action."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why do early reports get numbers wrong?",
+     "First figures come from incomplete information: hospitals still counting, officials estimating, witnesses guessing. Responsible outlets update and correct as confirmed numbers replace early ones."
+    ],
+    [
+     "Is a blue tick or big follower count proof?",
+     "No. Reach is not reporting. Check for named sources, primary documents and independent confirmation instead."
+    ]
+   ]
+  },
+  {
+   "slug": "nfl-season-explainer",
+   "title": "The NFL Season Explained: From Kickoff to the Super Bowl",
+   "desc": "How the NFL season works: divisions, the regular season, playoffs, the Super Bowl, the draft and free agency, explained for new fans.",
+   "links": [
+    [
+     "Sports news",
+     "/category/sports/"
+    ],
+    [
+     "U.S. Sports hub",
+     "/usa/sports/"
+    ],
+    [
+     "USA news",
+     "/category/usa/"
+    ]
+   ],
+   "sections": [
+    [
+     "The shape of the season",
+     [
+      "The National Football League season is built around scarcity. After preseason games in the summer, each team plays a regular season in the autumn and early winter, far fewer games than in baseball or basketball, which makes every result consequential. Teams are organised into two conferences, the American Football Conference and the National Football Conference, each divided into four divisions. Most of a team's schedule is set by rotation and divisional matchups, so rivals meet twice a year and old grudges renew on a reliable cycle. A single injury to a star quarterback can redirect a whole season, which is part of the league's drama."
+     ]
+    ],
+    [
+     "How the playoffs work",
+     [
+      "Division winners qualify for the playoffs automatically, joined by wild-card teams with the best remaining records in each conference. The postseason is single-elimination: win and advance, lose and go home. Seeding rewards the best records with home games and, for the top seed in each conference, a first-round bye. The conference championship games decide who reaches the Super Bowl, the league's title game, played at a neutral site and watched by an enormous television audience. Because one game decides everything, playoff football is famously volatile: the best team over the season does not always lift the trophy."
+     ]
+    ],
+    [
+     "Why the economics shape the sport",
+     [
+      "The NFL's money comes overwhelmingly from national television contracts shared across teams, which keeps small-market franchises competitive and funds a salary cap that limits player spending. The cap forces hard choices: a star quarterback's contract consumes a large share, so teams build around young players on cheaper rookie deals and let expensive veterans leave. That churn is why rosters change so much each year, and why front-office skill matters as much as coaching. Stadiums, sponsorship and gambling partnerships add revenue, but television remains the engine, which is why kickoff times are arranged for broadcast windows."
+     ]
+    ],
+    [
+     "The offseason: draft and free agency",
+     [
+      "The season's end begins a second competition. In free agency, out-of-contract players sign with new teams, often for headline-making sums. In the college draft, teams select amateur players in reverse order of the previous season's standings, a system designed to help weak teams rebuild; the first overall pick is usually a quarterback or a pass rusher, the two most valuable positions. Trades, training camps and roster cuts follow through the summer. Fans who follow the offseason understand the autumn better, because most storylines, from a rebuilt offensive line to a new coach, are set months before kickoff."
+     ]
+    ],
+    [
+     "How to follow it without drowning",
+     [
+      "New fans do best by picking one team and learning its division rivals, since those games carry the most history and consequence. Watch the standings with tiebreakers in mind late in the season, when playoff seeding turns on head-to-head results and conference records. Injury reports, published through the week, explain many surprising results. And remember that single-game outcomes are noisy: turnovers and weather swing results, so judging a team takes several weeks. Pulswire's sports coverage collects the verified headlines with named sources, from injury news to playoff races, as the season unfolds."
+     ]
+    ],
+    [
+     "Key terms you will hear",
+     [
+      "A bye week is a scheduled week off. The red zone is the area inside the opponent's twenty-yard line, where scoring chances rise sharply. A turnover, an interception or lost fumble, is the single statistic that most often explains an upset. Cap space is the room a team has under the salary cap to sign players. Strength of schedule measures how hard a team's opponents are, which matters when comparing records across divisions. With those five terms, most broadcasts and headlines become considerably clearer."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Why are there so few games compared with other sports?",
+     "Football's physical toll limits how often teams can play, and the short schedule makes each game valuable for fans and broadcasters alike."
+    ],
+    [
+     "What is a wild-card team?",
+     "A playoff qualifier that did not win its division but earned a place through its win-loss record."
+    ]
+   ]
+  },
+  {
+   "slug": "ai-terms-glossary",
+   "title": "AI Terms Glossary: The Words Behind the Headlines",
+   "desc": "Plain-English definitions of the artificial-intelligence terms in the news: models, tokens, training, inference, agents, hallucinations and more.",
+   "links": [
+    [
+     "Tech news",
+     "/category/tech/"
+    ],
+    [
+     "U.S. Technology & AI hub",
+     "/usa/technology/"
+    ],
+    [
+     "Business news",
+     "/category/business/"
+    ]
+   ],
+   "sections": [
+    [
+     "Models, training and inference",
+     [
+      "A model is the trained system that produces answers, images or decisions. Training is the expensive process of teaching it from data, adjusting billions of internal settings called parameters until its predictions improve. Inference is the everyday act of using the finished model to answer a question, and it is where most of the long-run cost and energy use now sits, because millions of people ask questions every day. When a company announces a new model, the meaningful questions are what it was trained on, how it was evaluated, what it costs to run, and where it fails, not just how large it is."
+     ]
+    ],
+    [
+     "Tokens, context and prompts",
+     [
+      "Language models read and write in tokens, chunks of text roughly the size of a short word or part of a word. Pricing, speed and limits are usually quoted per token. The context window is how much text the model can consider at once, including your prompt and the conversation so far; a larger window lets it work with longer documents but does not guarantee it uses them well. A prompt is simply the instruction you give. Clear prompts that specify the task, the audience and the format reliably beat vague ones, which is less a trick than ordinary good communication applied to a machine."
+     ]
+    ],
+    [
+     "Hallucinations and grounding",
+     [
+      "A hallucination is a confident, fluent statement that is simply wrong: an invented citation, a false date, a person who does not exist. It happens because language models predict plausible text rather than checking facts. Grounding is the family of techniques used to tie answers to real sources, such as retrieving documents and citing them, so claims can be verified. For readers, the rule is unchanged from any other source: important claims need a checkable origin. An AI answer with working citations to primary sources is a starting point for verification; an AI answer with no sources is a draft, not evidence."
+     ]
+    ],
+    [
+     "Agents, benchmarks and open weights",
+     [
+      "An agent is a system that does not just answer but acts: browsing, running code, calling other software and completing multi-step tasks, ideally with human approval for consequential steps. Benchmarks are standardised tests used to compare models, useful but gameable, since a model can be tuned to the test; real-world performance on your own tasks matters more. Open weights means the trained model's parameters are released for others to run and modify, which spreads capability and scrutiny at the same time. Closed models keep those parameters private and are accessed through the maker's service."
+     ]
+    ],
+    [
+     "Chips, data centres and the physical side",
+     [
+      "Behind every AI headline sits physical infrastructure: specialised chips, overwhelmingly graphics processors, packed into data centres that need land, power and cooling. That is why AI news so often becomes energy news, chip-export news and construction news. Training a frontier model is a major industrial project, and running it for the public is a continuous one. When you read about a new AI capability, it is worth asking who supplies the computing power, what it costs, and what rules govern the data, because those constraints shape what the technology can actually do for ordinary users."
+     ]
+    ],
+    [
+     "Multimodal, fine-tuning and retrieval",
+     [
+      "Multimodal models work across text, images, audio and video rather than text alone, which is why they can describe a photograph or read a chart. Fine-tuning further trains a general model on narrower data to specialise it, for example for medical or legal language. Retrieval-augmented generation, often shortened to RAG, fetches relevant documents and gives them to the model before it answers, improving grounding and making citations possible. Each technique trades cost, speed and reliability differently, and none removes the need to check important claims against sources."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What is a parameter?",
+     "One of the internal numerical settings adjusted during training. Parameter count hints at capacity but does not by itself prove quality."
+    ],
+    [
+     "Can AI answers be trusted?",
+     "Treat them as drafts. Trust comes from checkable sources and independent confirmation, the same standard as any other claim."
+    ]
+   ]
+  },
+  {
+   "slug": "us-weather-alerts-explained",
+   "title": "U.S. Weather Alerts Explained: Watch, Warning and Advisory",
+   "desc": "What National Weather Service watches, warnings and advisories mean, how alerts reach your phone, and what each one asks you to do.",
+   "links": [
+    [
+     "Weather news",
+     "/category/weather/"
+    ],
+    [
+     "USA news",
+     "/category/usa/"
+    ],
+    [
+     "Hurricane safety guide",
+     "/guides/hurricane-season-safety-basics/"
+    ]
+   ],
+   "sections": [
+    [
+     "Watch versus warning: the core distinction",
+     [
+      "The most useful weather vocabulary in the United States is the difference between a watch and a warning. A watch means conditions are favourable for dangerous weather in and near the watch area: be prepared, monitor updates, and have a plan. A warning means the dangerous weather is occurring or imminent, based on radar, spotters or instruments: take action now. The same logic applies across hazards, from tornadoes and severe thunderstorms to floods, winter storms and hurricanes. An advisory sits below both, flagging conditions that are inconvenient or hazardous if ignored, such as dense fog, heat or minor flooding."
+     ]
+    ],
+    [
+     "Who issues alerts, and how they reach you",
+     [
+      "Alerts are issued by the National Weather Service through local forecast offices that know their terrain, rivers and coastlines. They reach the public through television and radio, weather apps, NOAA Weather Radio, and Wireless Emergency Alerts sent to mobile phones in the threatened area for the most serious warnings. Wireless alerts do not need an app or a subscription, and they are geographically targeted, which is why a phone can buzz for a warning in your county while a neighbouring county stays quiet. Keeping those alerts enabled, and knowing which county you are in when travelling, are small habits with outsized value."
+     ]
+    ],
+    [
+     "Tornado, flood and winter specifics",
+     [
+      "A tornado warning means a tornado has been sighted or indicated by radar: move to an interior room on the lowest floor, away from windows, and protect your head. A flash flood warning means flooding is happening or imminent: never drive through water, and move to higher ground. Winter storm warnings cover heavy snow, ice or blizzard conditions that make travel dangerous or impossible, while wind chill and heat advisories flag temperature extremes that threaten health, especially for older people, children and outdoor workers. In each case the alert text itself contains the expected timing, the areas affected and the recommended action, and reading that text beats reading only the headline."
+     ]
+    ],
+    [
+     "Why alerts sometimes feel wrong",
+     [
+      "Forecasting is probabilistic. A warning polygon covers an area where the hazard is expected, not a guarantee that every street will be hit, and a storm can weaken or turn after the warning is issued. That is the system working as designed: warnings are issued to protect the places that will be hit, accepting that some places inside the polygon will be spared. The dangerous response is alert fatigue, ignoring the next warning because the last one missed your house. Forecast skill for large systems days ahead is now strong; precise local impacts remain the hard part, which is exactly why watches come early and warnings come when action is needed."
+     ]
+    ],
+    [
+     "A household alert routine",
+     [
+      "A simple routine covers most situations. Keep phone emergency alerts on, follow your local forecast office, and know your county and, on the coast, your evacuation zone. Decide in advance where your household shelters for tornadoes, where you would go if flooding threatened, and how you would stay warm or cool during a power outage. Charge devices when a watch is issued, not when the warning arrives. Pulswire's weather coverage reports verified developments with named sources, but for immediate safety decisions, the National Weather Service alert for your exact location is always the authority to follow."
+     ]
+    ],
+    [
+     "Heat, cold and air quality alerts",
+     [
+      "Not every alert involves a storm. Excessive heat warnings flag dangerous combinations of temperature and humidity, when cooling centres, hydration and checking on neighbours matter. Wind chill warnings cover cold that can cause frostbite on exposed skin in minutes. Air quality alerts, often during wildfire smoke, advise sensitive groups to limit outdoor exertion and everyone to consider masks and indoor filtration. These slower hazards cause serious harm precisely because they lack drama, so the alert text and its recommended actions deserve the same respect as a tornado warning."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What should I do when a watch is issued?",
+     "Prepare: charge devices, check your plan, monitor updates, and be ready to act quickly if a warning follows."
+    ],
+    [
+     "Why did my phone alert for a storm that missed me?",
+     "Warnings cover areas, not individual addresses. Being inside the warned area and spared is normal, and the next warning still deserves action."
+    ]
+   ]
+  },
+  {
+   "slug": "stock-market-basics",
+   "title": "Stock Market Basics for News Readers",
+   "desc": "Indexes, earnings, dividends, bulls and bears: how to read stock-market news without hype, and why markets move on expectations.",
+   "links": [
+    [
+     "Business news",
+     "/category/business/"
+    ],
+    [
+     "U.S. Economy hub",
+     "/usa/economy/"
+    ],
+    [
+     "Disclaimer",
+     "/disclaimer/"
+    ]
+   ],
+   "sections": [
+    [
+     "What a share actually is",
+     [
+      "A share is a small ownership stake in a company. Its price is whatever buyers and sellers agree on at a given moment, which reflects expectations about the company's future profits, not just its present condition. That is why a company can report strong results and see its share price fall: if investors expected even stronger results, the news is a disappointment relative to the price. Markets trade on the gap between reality and expectation. Understanding that single idea makes most market headlines intelligible, including the ones that look paradoxical at first glance."
+     ]
+    ],
+    [
+     "Indexes: the market's headline numbers",
+     [
+      "Indexes summarise groups of companies. The S&P 500 tracks five hundred large U.S. companies and is the usual shorthand for the American market. The Dow Jones Industrial Average tracks thirty well-known firms and is price-weighted, an older method that makes it less representative. The Nasdaq Composite is heavy in technology companies, so it swings more with that sector. When a headline says the market rose, it usually means one of these indexes rose; individual shares may have moved very differently. A broad index rising on a day when most shares fall is possible if a few giant companies dominate the weighting."
+     ]
+    ],
+    [
+     "Earnings, dividends and guidance",
+     [
+      "Each quarter, listed companies report earnings: revenue, profit and usually guidance, their outlook for coming periods. Investors compare all three with forecasts. Dividends are cash payments some companies make to shareholders; buybacks are another way companies return cash, by repurchasing their own shares. Neither is automatically good or bad: what matters is whether the company has better uses for the money, such as investment that earns high returns. Debt, cash flow and competitive position complete the picture, which is why serious analysis reads the whole report rather than the headline profit figure alone."
+     ]
+    ],
+    [
+     "Why markets move on news",
+     [
+      "Prices move when news changes expectations about profits, interest rates or risk. A central-bank decision moves markets because it changes borrowing costs and the value placed on future earnings. A jobs or inflation report moves them because it changes what the central bank is likely to do next. Geopolitics moves them when it threatens supply chains, energy or trade. Day to day, much movement is noise: positioning, automated trading and mood. Long term, earnings growth does the heavy lifting. Headlines that assign one cause to one day's move should be read as a plausible story, not a proven mechanism."
+     ]
+    ],
+    [
+     "Reading market news safely",
+     [
+      "A few habits protect readers. Distinguish a percentage move from a points move, since points mean different things at different index levels. Ask whether a move is broad or driven by a few giants. Treat tips, guarantees and urgent buy-now language as advertising or worse; legitimate investing has no guaranteed returns, and anyone promising them is selling something. Remember that retirement accounts and pensions mean market swings affect people who never trade. This guide is general education, not financial advice, and personal investment decisions deserve advice matched to your goals, timeline and tolerance for loss."
+     ]
+    ],
+    [
+     "Key terms you will hear",
+     [
+      "Volatility measures how much prices swing, not whether they rise or fall. Liquidity is how easily an asset can be bought or sold without moving its price. Market capitalisation is share price multiplied by shares outstanding, the standard measure of a company's size. A correction is a fall of roughly ten percent from a recent high. Diversification, spreading money across different assets, is the basic defence against any single company's or sector's bad year, and it is the idea behind most retirement funds."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "What does bull and bear market mean?",
+     "A bull market is a sustained rise, conventionally twenty percent or more from a low; a bear market is a sustained fall of similar size. The labels describe trends, not single days."
+    ],
+    [
+     "Why did shares fall on good results?",
+     "Because the price already reflected even better expectations. Markets react to the surprise, not the absolute quality of the news."
+    ]
+   ]
+  },
+  {
+   "slug": "how-pulswire-verifies-stories",
+   "title": "How Pulswire Verifies Stories: Our Method in Full",
+   "desc": "How Pulswire finds, verifies and writes hourly trend-led news: named sources, original words, labelled photos, corrections and what we never do.",
+   "links": [
+    [
+     "Editorial policy",
+     "/editorial-policy/"
+    ],
+    [
+     "About Pulswire",
+     "/about/"
+    ],
+    [
+     "Corrections",
+     "/corrections/"
+    ],
+    [
+     "FAQ",
+     "/faq/"
+    ]
+   ],
+   "sections": [
+    [
+     "Finding stories: trends as a tip sheet",
+     [
+      "Pulswire begins with a question readers are already asking. Every hour we check Google Trends for the United States first, then Canada, Australia, Japan and China, and publish three trend-led stories an hour when verification succeeds. Search interest tells us where curiosity is; it never tells us what is true. A trending term can reflect a real event, a rumour, a television moment or simple confusion, so the trend is only the starting point. The story must then be found in reporting by a named source before anything is published. If it cannot be verified, it does not run, however many people are searching for it."
+     ]
+    ],
+    [
+     "Verification: named sources or nothing",
+     [
+      "Every Pulswire article is built on a named source, linked at the end of the story so readers can compare our summary with the original reporting. Where several outlets cover the same development, we say so, because independent agreement strengthens confidence in the basic facts. Facts we cannot verify are not published, and details that are still developing are described as developing. Search volumes are reported only in Google's own buckets, which are ranges, never converted into invented exact counts. We do not invent quotes, numbers, reader counts, testimonials or events, and we do not present repetition across social media as confirmation."
+     ]
+    ],
+    [
+     "Writing: original words, useful structure",
+     [
+      "Stories are AI-written under the rules in our editorial policy and rewritten in original words; we do not copy sentences from other publishers. Each article is structured to be genuinely useful rather than thin: what we know, why people are searching for it, the background, why it matters, what is confirmed and what is not yet, questions readers are asking, how we verified it, what happens next and how to follow it. That structure exists so a reader who arrives from a search result leaves understanding the story, its context and its open questions, with the source link ready for anyone who wants the primary material."
+     ]
+    ],
+    [
+     "Photos, advertising and honesty about both",
+     [
+      "Photographs on Pulswire are realistic file photos that illustrate a story's subject. Captions label them as file or illustrative photos and credit the source, because implying that a stock image shows the event itself would mislead readers. Advertising, when enabled, is always labelled Advertisement and never disguised as editorial content, and it does not influence coverage. View counts shown on articles are real counts from our counter service, never inflated or invented. These may sound like small rules, but together they are the difference between a site that respects readers and one that merely harvests their clicks."
+     ]
+    ],
+    [
+     "Corrections and accountability",
+     [
+      "When we get something wrong, we correct the article, note what changed and keep the source link visible, under our corrections policy. Readers can request a correction through the contact page with the headline and a verifiable source. Pulswire is published by MD Zobaer Hasan, a civil engineering student and developer from Bangladesh, who founded the site in December 2026. We are a small, AI-assisted newsroom and we say so plainly. Our promise is narrower and stronger than pretending to be a large traditional newsroom: named sources, original words, labelled photos, open corrections, and nothing invented."
+     ]
+    ],
+    [
+     "What we never do",
+     [
+      "Some lines are absolute. We never buy fake traffic, fake followers or fake engagement, and we never inflate view counts. We never copy another publisher's article text, present a file photo as the event, invent a quote to make a story livelier, or disguise advertising as news. We never publish a trending claim that no named source supports, even when publishing it would be popular. A small newsroom's only durable asset is that readers can check its work and find it honest, so those rules are not marketing; they are the business model."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Is Pulswire written by AI?",
+     "Yes, stories are AI-written from named sources under our editorial policy, rewritten in original words and linked for verification."
+    ],
+    [
+     "How do I report an error?",
+     "Use the contact page with the article headline and a verifiable source. Corrections are made openly and noted on the article."
+    ]
+   ]
+  }
+ ]
+}

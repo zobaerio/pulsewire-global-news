@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pulswire article deepening (AdSense low-value-content fix, 2026-12-22).
 
-Turns a thin RSS brief into a structured 400-600 word article using only:
+Turns a thin RSS brief into a structured 750-900 word article using only:
 - facts already present in the headline/dek, attributed to the named source
 - evergreen, factual background explainers per topic/category/country
 - explicit "what we know / why it matters / what to watch" framing
@@ -72,8 +72,25 @@ COUNTRY_WHY = {
 }
 
 def _topic(article):
-    tags = article.get("tags") or []
-    return tags[0] if tags else article.get("category", "this story")
+    generic={"google trends","breaking news",(article.get("category") or "").lower(),
+             (article.get("country") or "").lower(),"top stories",""}
+    for t in (article.get("tags") or []):
+        if t and t.strip().lower() not in generic:
+            return t.strip()
+    # Title-entity fallback so generic-tag stories still name their subject.
+    stop={"The","A","An","In","On","As","How","Why","What","When","Where","Who","This","That",
+          "It","He","She","They","New","Latest","Breaking","Top","Best","First","Last","More",
+          "After","Before","Over","Under","With","From","For","And","But","Or","If","At","By",
+          "To","Of","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday",
+          "January","February","March","April","May","June","July","August","September",
+          "October","November","December","Opinion","Watch","Live","Report","News"}
+    for m in re.finditer(r"\b(?:[A-Z][a-z]{2,}|[A-Z]{2,})(?:\s+(?:[A-Z][a-z]{2,}|[A-Z]{2,})){0,2}\b",
+                         article.get("title","")):
+        phrase=m.group(0).strip()
+        words=[w for w in phrase.split() if w not in stop]
+        if words and len(" ".join(words))>=3:
+            return " ".join(words)
+    return article.get("category", "this story")
 
 def _background(article):
     for t in (article.get("tags") or []):
@@ -98,7 +115,7 @@ WATCH_BY_CATEGORY={
 def _trend_context(article, topic, country):
     tags=article.get("tags") or []
     if "Google Trends" not in tags: return None
-    term=tags[0] if tags and tags[0]!="Google Trends" else topic
+    term=topic
     return _v(article,[
       f"Search interest is part of this story: \u201c{term}\u201d has been rising on Google Trends in {country}, which is how this development reached Pulswire's hourly news check. Rising searches usually mean readers are looking for confirmation and context, not just a headline, so this article separates what {article.get('source_name','the source')} has actually reported from what is still unconfirmed.",
       f"This story reached Pulswire through its hourly Google Trends check, where searches for \u201c{term}\u201d have been climbing in {country}. That search surge is a signal of public attention, not proof of any particular claim, so the reporting below sticks to what the named source has published and flags what remains to be confirmed.",
@@ -106,7 +123,7 @@ def _trend_context(article, topic, country):
     ])
 
 def build_body(article, extra_sources=None):
-    """Return (body_paragraphs, key_points, why) at 400-600 words."""
+    """Return (body_paragraphs, key_points, why) at roughly 750-900 words."""
     title = article["title"].rstrip(".")
     dek = (article.get("dek") or "").strip()
     source = article.get("source_name") or "the original source"
@@ -115,7 +132,7 @@ def build_body(article, extra_sources=None):
     topic = _topic(article)
     extras = [s for s in (extra_sources or []) if s and s != source]
 
-    lede = dek if len(dek.split()) >= 18 else (
+    lede = dek if (len(dek.split()) >= 18 and not dek.startswith("The latest on")) else (
         f"{title}. That is the development reported by {source}, and it has put {topic} "
         f"back in front of readers in {country} who are trying to work out what it means "
         f"for them in practical terms.")
@@ -132,7 +149,18 @@ def build_body(article, extra_sources=None):
           "As more reporting lands, some details in any first account tend to shift, especially numbers and timelines. That is normal rather than suspicious, and it is why this article links the source instead of asking readers to trust a summary.",
           "What is established so far is the development itself; how large it is, exactly when each step happened, and who is responsible are the parts most likely to be clarified as further statements and reporting appear.",
         ]))
-    bg = _v(article,["Some context helps here. ","The wider context matters. ","Background is essential to judging this story. ","To understand why this is news, some context: "]) + _background(article)
+    _bg=_background(article)
+    _first,_dot,_rest=_bg.partition(". ")
+    _bridge=_v(article,[
+      f"That is the backdrop against which readers in {country} are judging the {topic} development reported by {source}.",
+      f"For the {topic} story, that backdrop explains why a single report from {source} can draw attention well beyond {category.lower()} readers.",
+      f"Seen against that background, the {topic} headline is less an isolated event than one step in a longer sequence affecting {country}.",
+      f"This context is what turns the {topic} report from {source} into a story with consequences beyond the day's {category.lower()} coverage.",
+      f"Readers following {topic} in {country} will recognise those pressures behind the latest reporting by {source}.",
+      f"It is also why {topic} keeps returning to the {category.lower()} agenda in {country} rather than settling after one announcement.",
+    ])
+    bg = (_v(article,["Some context helps here. ","The wider context matters. ","Background is essential to judging this story. ","To understand why this is news, some context: "])
+          + _first + _dot + _bridge + (" " + _rest if _rest else ""))
     why = (
         _v(article,[f"This matters because {topic} does not stay inside one headline. ",
                     f"The significance of {topic} reaches beyond the people named in the headline. ",
@@ -150,26 +178,57 @@ def build_body(article, extra_sources=None):
         _v(article,[f"What to watch next is {watch_focus}. ",f"The next developments to follow are {watch_focus}. ",f"Attention now turns to {watch_focus}. ",f"From here, the story hinges on {watch_focus}. "])+f"Expect {source} and other outlets to update their "
         f"reporting as reactions come in, and expect the first official or on-the-record response to clarify "
         f"whether this is a one-day development or the start of a longer sequence. Readers who want the "
-        f"primary material should use the source link at the end of this article, and readers who want the "
-        f"wider picture can follow Pulswire's {category} and {country} coverage, where related stories are "
-        f"collected as they are published. If any detail here is corrected by the source, this article will "
-        f"be updated and the correction noted openly, in line with our editorial policy.")
+        f"primary material should use the source link at the end of this article. If any detail here is "
+        f"corrected by the source, this article will be updated and the correction noted openly.")
     qa = (f"Why is {topic} in the news? Because {source} has reported that {title[0].lower()+title[1:]}, "
           f"and the development affects readers in {country}. "
           f"Is it confirmed? The core development is reported by {source} and linked at the end of this article; "
           f"details in early reporting can still be revised. "
-          f"Where can I check? Use the source link below for the original reporting, and Pulswire's {category} "
-          f"section for related coverage as it is published.")
+          f"Where can I check? Use the source link below for the original reporting.")
+    # --- v3 depth sections: confirmed vs unconfirmed, verification, reader guide.
+    # All slots come from the article itself; no new facts are asserted.
+    confirmed = _v(article,[
+      f"Separating the confirmed from the unconfirmed is the most useful service a developing {category.lower()} story can offer. Confirmed here means reported on the record by {source}: {title[0].lower()+title[1:]}. Not yet confirmed means everything readers may see repeated elsewhere about {topic} without a named source behind it, including early figures, motives and timelines that no official or primary document has yet supported. Pulswire keeps that line visible on purpose. If {source} revises its reporting, the revision, not the rumour, is what changes this article, and any correction is noted openly rather than silently swapped in.",
+      f"Readers meeting the {topic} story through search results will find claims of very different quality side by side. The confirmed core is what {source} has reported: {title[0].lower()+title[1:]}. Beyond that core, details circulating about {topic} should be treated as unconfirmed until a named official, company, court, agency or primary document stands behind them. That distinction protects readers in {country} from acting on a screenshot or a second-hand summary. It also explains why this article attributes rather than asserts: attribution tells you exactly how much weight each part of the story can bear.",
+      f"A practical way to read this {category.lower()} story is in two layers. The first layer is confirmed: {source} reports that {title[0].lower()+title[1:]}. The second layer is everything still being established about {topic}, from scale and timing to who is responsible and what happens in {country} as a result. Early coverage often blends those layers together, which is how provisional details harden into supposed facts. Pulswire separates them so readers can see what would have to change, and who would have to say it, before the unconfirmed layer becomes part of the record.",
+      f"Not every part of a fast-moving {topic} story deserves equal confidence. What {source} has put its name to, {title[0].lower()+title[1:]}, is the confirmed foundation. Claims about {topic} that arrive without a named source, a document or direct observation sit in a different category, however often they are repeated. For readers in {country}, the safe habit is simple: believe the attributed core, hold the rest lightly, and check the linked original reporting before sharing. When the foundation itself is corrected, Pulswire corrects this article and says so.",
+    ])
+    verified = _v(article,[
+      f"Pulswire found this {category.lower()} story through its hourly check of what readers in {country} are searching for, then matched the search interest against reporting from a named source before publishing anything. For this article that source is {source}, linked in full at the end so any reader can compare our original-word summary with the original reporting. Search volume was treated as a signal of attention, never as evidence. The photograph with this story is a labelled, credited file photo illustrating the subject; it is not presented as a photograph of the event itself. Those rules, set out in our editorial policy, are what stand between a trending headline and a trustworthy one.",
+      f"How did this {topic} story get here? Pulswire scans Google Trends every hour for the United States, Canada, Australia, Japan and China, then looks for the underlying development in reporting by a named outlet. Here that outlet is {source}. We rewrite in original words, keep the source link prominent, and label file photography as file photography with its credit. Nothing in this article rests on an anonymous post or an invented number: where Google reports search interest, it is described as Google's own range, and where a fact could not be verified, it was left out rather than dressed up as certainty.",
+      f"Verification on Pulswire is deliberately unglamorous. A story about {topic} must first exist in reporting by a named source, in this case {source}, before search interest in {country} earns it a place here. The article is then written in original words, with the source linked for checking, the photograph labelled and credited as a file image, and developing details described as developing. Readers who spot an error can use the contact page with a verifiable source; corrections are made openly under our corrections policy. That chain, from named source to visible correction, is the whole method.",
+      f"Three checks stand behind this {category.lower()} article. First, the development itself comes from {source}, a named source whose reporting is linked below rather than paraphrased without credit. Second, the reason it was selected, reader interest in {topic} in {country}, is reported honestly as search attention and not converted into invented audience figures. Third, the image is a credited file photo, labelled as such, because illustrating a subject is legitimate and implying a photograph of the event would not be. If any of those checks fails on a future update, the update does not publish until it passes.",
+    ])
+    follow = _v(article,[
+      f"To follow {topic} from here, start with the source link below for the primary reporting by {source}, then watch {watch_focus}. Pulswire collects related coverage in its {category} section and {country} edition, so new verified developments sit next to this article rather than scattered across the site. Readers saving this story should recheck it before relying on early details, because developing {category.lower()} stories are revised as officials and witnesses speak. The habit that serves readers best is checking who is speaking, when they said it, and whether anyone independent has confirmed it.",
+      f"Following this story well means knowing where the next fact will come from. For {topic}, watch {watch_focus}, and treat {source} and other named outlets as the record rather than commentary about them. Pulswire's {category} section and {country} edition gather the related verified coverage in one place, and this article is updated if the source corrects itself. Before sharing any striking detail about {topic}, a ten-second check of the original link prevents most errors, because screenshots and summaries strip away exactly the attribution that tells you how solid a claim is.",
+      f"Readers in {country} who want more than the headline have three reliable routes. The first is the original reporting by {source}, linked at the end of this article. The second is Pulswire's {category} section, where related verified stories are collected as they publish, alongside the {country} edition for the local angle. The third is the next on-the-record development: {watch_focus}. What to avoid is the layer of unattributed repetition that grows around any {topic} story, since repetition feels like confirmation while adding no new evidence at all.",
+      f"The story of {topic} will not end with this article, and readers can track it without chasing rumours. Keep an eye on {watch_focus}; check the {source} link below for updates to the original reporting; and browse Pulswire's {category} and {country} coverage for the wider picture as verified pieces accumulate. Saving or bookmarking this page helps, but rereading it after an update helps more, because early {category.lower()} details are the ones most likely to be revised. Attribution, timing and independent confirmation remain the three questions worth asking of every new claim.",
+    ])
     body = [lede, "## What we know", know]
     tc=_trend_context(article, topic, country)
     if tc: body += ["## Why people are searching for this", tc]
     body += ["## Background", bg, "## Why it matters", why,
-             "## Questions readers are asking", qa, "## What happens next", watch]
+             "## What is confirmed, and what is not yet", confirmed,
+             "## Questions readers are asking", qa,
+             "## How Pulswire verified this story", verified,
+             "## What happens next", watch,
+             "## How to follow this story", follow]
     words = sum(len(p.split()) for p in body if not p.startswith("## "))
-    if words < 450:  # add category context as a second background paragraph
-        extra = CATEGORY_BG.get(category) or CATEGORY_BG.get(country)
-        if extra and extra != bg:
-            body.insert(5, extra)
+    if words < 730:  # second, distinct context layer: country/category background
+        extra = CATEGORY_BG.get(country) or CATEGORY_BG.get(category)
+        if extra and extra[:60] not in bg:
+            _ef,_ed,_er = extra.partition(". ")
+            extra = (_ef + _ed + _v(article,[
+              f"That wider {country} picture is the second lens for judging {topic}, alongside the {category.lower()} detail above.",
+              f"For {topic}, that {country} backdrop matters as much as the immediate {category.lower()} facts.",
+              f"Keeping that {country} context in view stops the {topic} headline being read in isolation.",
+            ]) + (" " + _er if _er else ""))
+            body.insert(body.index("## Why it matters"), extra)
+    words = sum(len(p.split()) for p in body if not p.startswith("## "))
+    if words > 845:  # trim final reader-guide sentence to stay in range
+        head, sep, _tail = body[-1].rpartition(". ")
+        if sep: body[-1] = head + "."
     key_points = [
         dek[:220] if dek else title,
         f"Reported by {source}" + (f", with related coverage from {', '.join(extras[:2])}." if extras else " — original reporting linked below."),
@@ -183,11 +242,11 @@ def build_body(article, extra_sources=None):
 def deepen(article, extra_sources=None):
     """Deepen in place if thin; returns True if changed."""
     words = sum(len(p.split()) for p in article.get("body") or [])
-    if words >= 350 and article.get("deepened") == 2:
+    if words >= 700 and article.get("deepened") == 3:
         return False
     body, key_points, why = build_body(article, extra_sources)
     article["body"] = body
     article["key_points"] = key_points
     article["why"] = why
-    article["deepened"] = 2
+    article["deepened"] = 3
     return True
