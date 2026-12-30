@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""PulseWire hourly auto-news: Google Trends RSS + Google News RSS.
+"""Pulswire hourly auto-news: Google Trends RSS + Google News RSS.
 
 Runs in GitHub Actions every hour (no human approval needed).
 - Reads Google Trends trending searches for US/CA/AU/JP/CN.
 - For the strongest new trends + top headlines per country, adds a short
-  original-word PulseWire brief with named source + link. Never copies
+  original-word Pulswire brief with named source + link. Never copies
   article body text; RSS descriptions are used only as a one-line,
   attributed summary. Dedupes by slug/title, caps archive size.
 """
@@ -16,7 +16,7 @@ from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data/articles.json")
-UA = {"User-Agent": "Mozilla/5.0 (compatible; PulseWireBot/1.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; PulswireBot/1.0)"}
 ET_TZ = timezone(timedelta(hours=-5))
 
 GEOS = [("US", "USA"), ("CA", "Canada"), ("AU", "Australia"), ("JP", "Japan"), ("CN", "China")]
@@ -133,7 +133,7 @@ def classify(title, feed_category):
 # The hourly workflow commits only data/articles.json, so images are stored
 # as remote URLs. Source: Wikipedia page image verified on Wikimedia
 # Commons (free licence only, credited). Never source-article photos.
-WIKI_UA = {"User-Agent": "PulseWireBot/1.0 (https://pulsewire-global-news.vercel.app; contact zobaerhasan431@gmail.com)"}
+WIKI_UA = {"User-Agent": "PulswireBot/1.0 (https://pulsewire-global-news.vercel.app; contact zobaerhasan431@gmail.com)"}
 BAD_IMG_WORDS = ("logo", "map", "diagram", "icon", "screenshot", "seal", "coat_of_arms",
                  "flag_of", "signature", "chart", "poster", "cover_art", "album_cover")
 CAT_TOPIC = {"USA": "United States Capitol Washington", "Tech": "computer technology",
@@ -251,9 +251,14 @@ def make_article(title, dek, category, country, source_name, source_url, tags, t
     topic = tags[0] if tags else category
     short_trend = trend_term if trend_term and len(trend_term.split()) <= 3 else None
     uniq = find_unique_image([short_trend, topic] + tags + [trend_term], used_images or set(), category, country)
+    if not uniq and used_images and img in used_images:
+        # never repeat the same local fallback photo in recent articles
+        for cand in dict.fromkeys(IMG.values()):
+            if cand not in used_images:
+                img = cand; break
     if not dek:
         dek = (f"The latest on {topic}: {source_name} reporting on this {category.lower() if category!=country else 'developing'} story "
-               f"from {country}, summarised by PulseWire with the original source linked for verification.")
+               f"from {country}, summarised by Pulswire with the original source linked for verification.")
     art = {
         "slug": slugify(title), "title": title,
         "dek": dek[:300],
@@ -263,15 +268,15 @@ def make_article(title, dek, category, country, source_name, source_url, tags, t
         "alt": uniq["alt"] if uniq else ALT.get(img, "News photo"),
         "caption": uniq["caption"] if uniq else CAP.get(img, "File photo."),
         "credit_url": uniq["credit_url"] if uniq else "",
-        "keywords": ", ".join(dict.fromkeys(tags + [country + " news", category + " news", "PulseWire Global"])),
+        "keywords": ", ".join(dict.fromkeys(tags + [country + " news", category + " news", "Pulswire"])),
         "key_points": [dek[:220],
                        f"Reported by {source_name} — the original reporting is linked at the end of this story.",
                        f"Filed under {category} · {country} news, updated hourly as the story develops."],
-        "why": f"{topic} is in focus for readers in {country} right now. PulseWire links the "
+        "why": f"{topic} is in focus for readers in {country} right now. Pulswire links the "
                f"original reporting by {source_name} so every detail can be checked at the source.",
         "body": [
             dek,
-            f"The report comes from {source_name}. PulseWire Global checks Google Trends every hour "
+            f"The report comes from {source_name}. Pulswire checks Google Trends every hour "
             f"for the United States, Canada, Australia, Japan and China, and publishes verified, "
             f"developing stories in original words with a link to the source.",
             "This is a developing story. Details may change as officials and reporters confirm more "
@@ -301,7 +306,7 @@ def main():
     def too_similar(title):
         words=set(re.findall(r"[a-z0-9]+", title.lower()))
         if len(words)<4: return False
-        for a in data["articles"][:60]:
+        for a in added + data["articles"][:60]:
             other=set(re.findall(r"[a-z0-9]+", a["title"].lower()))
             if other and len(words & other)/max(len(words),len(other))>=0.8:
                 return True
@@ -351,13 +356,19 @@ def main():
             feed_items.append((country, category, parse_rss(fetch(url))))
         except Exception as e:
             print("news", country, category, "failed", e)
-    # Trend-driven (owner order 2026-12-26): exactly ONE Google-Trends-led
-    # article per hourly run = 24 trend posts/day. Walk every U.S. trend
-    # term until one yields a matching verified news story whose headline
-    # or summary actually mentions the trend, so the post truly follows
-    # the trend instead of merely being tagged with it.
-    for t in [x for x in trending if x["geo"]=="USA"]:
-        if len(added) >= 1: break
+    # Trend-driven (owner order 2026-12-31): THREE Google-Trends-led
+    # articles per hourly run = 72 trend posts/day, each a DIFFERENT
+    # trend term (USA first, then Canada/Australia/Japan English trends
+    # if USA terms are exhausted). Each story's headline or summary must
+    # actually mention its trend, so posts truly follow the trend
+    # instead of merely being tagged with it. Quality guardrails stay:
+    # gambling/promo/adult/deceptive filters, named source + link,
+    # unique licensed image, no invented facts (AdSense review live).
+    trend_order=[x for x in trending if x["geo"]=="USA"]+[x for x in trending if x["geo"]!="USA"]
+    used_terms=set()
+    for t in trend_order:
+        if len(added) >= 3: break
+        if t["term"].lower() in used_terms: continue
         try:
             q=urllib.parse.quote(t["term"] + " when:1d")
             items=parse_rss(fetch(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"))
@@ -372,24 +383,25 @@ def main():
                     or slugify(title) in existing or title.lower() in titles or too_similar(title)
                     or not trend_words or not any(w in hay for w in trend_words)):
                 continue
-            art=make_article(title, clean(it["desc"])[:280], classify(title,"USA"), "USA",
+            art=make_article(title, clean(it["desc"])[:280], classify(title,t["geo"]), t["geo"],
                              it["source"] or "Google News", it["link"], [],
                              trend_term=t["term"], used_images=used_images)
             used_images.add(art["image"])
             trend_tag=t["term"].strip().title()
             art["tags"]=([trend_tag,"Google Trends"]+[x for x in art["tags"] if x not in (trend_tag,"Google Trends")])[:6]
-            art["keywords"]=", ".join(dict.fromkeys([t["term"].strip(),trend_tag,"Google Trends"]+art["tags"]+[art["country"]+" news",art["category"]+" news","PulseWire Global"]))
+            art["keywords"]=", ".join(dict.fromkeys([t["term"].strip(),trend_tag,"Google Trends"]+art["tags"]+[art["country"]+" news",art["category"]+" news","Pulswire"]))
             added.append(art); existing.add(art["slug"]); titles.add(title.lower())
+            used_terms.add(t["term"].lower())
             break
     feed_items.sort(key=lambda x: 0 if x[0]=="USA" else 1)
     for per_feed_cap in (1, 2):
         for country, category, items in feed_items:
-            if len(added) >= 1:
+            if len(added) >= 3:
                 break
             n = sum(1 for a in added
                     if a["country"] == country and a["category"] == category)
             for it in items:
-                if n >= per_feed_cap or len(added) >= 1:
+                if n >= per_feed_cap or len(added) >= 3:
                     break
                 title = it["title"].split(" - ")[0].strip()
                 if (not title or len(title) > 115 or len(title) < 25
@@ -425,7 +437,7 @@ def main():
             art["body"] = []
             deepen.deepen(art, extras[:3])
     if added:
-        data["articles"] = (added + data["articles"])[:400]
+        data["articles"] = (added + data["articles"])[:600]
     deepened = sum(1 for a in data["articles"] if deepen.deepen(a))
     if deepened:
         print(f"deepened {deepened} existing articles")

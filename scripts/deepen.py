@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""PulseWire article deepening (AdSense low-value-content fix, 2026-12-22).
+"""Pulswire article deepening (AdSense low-value-content fix, 2026-12-22).
 
 Turns a thin RSS brief into a structured 400-600 word article using only:
 - facts already present in the headline/dek, attributed to the named source
@@ -100,9 +100,9 @@ def _trend_context(article, topic, country):
     if "Google Trends" not in tags: return None
     term=tags[0] if tags and tags[0]!="Google Trends" else topic
     return _v(article,[
-      f"Search interest is part of this story: \u201c{term}\u201d has been rising on Google Trends in {country}, which is how this development reached PulseWire's hourly news check. Rising searches usually mean readers are looking for confirmation and context, not just a headline, so this article separates what {article.get('source_name','the source')} has actually reported from what is still unconfirmed.",
-      f"This story reached PulseWire through its hourly Google Trends check, where searches for \u201c{term}\u201d have been climbing in {country}. That search surge is a signal of public attention, not proof of any particular claim, so the reporting below sticks to what the named source has published and flags what remains to be confirmed.",
-      f"Readers have been searching for \u201c{term}\u201d in growing numbers in {country}, according to Google Trends, and that is why PulseWire picked this story up in its hourly check. Search volume shows curiosity; it does not verify facts. The verified core, the background and the open questions are set out separately below.",
+      f"Search interest is part of this story: \u201c{term}\u201d has been rising on Google Trends in {country}, which is how this development reached Pulswire's hourly news check. Rising searches usually mean readers are looking for confirmation and context, not just a headline, so this article separates what {article.get('source_name','the source')} has actually reported from what is still unconfirmed.",
+      f"This story reached Pulswire through its hourly Google Trends check, where searches for \u201c{term}\u201d have been climbing in {country}. That search surge is a signal of public attention, not proof of any particular claim, so the reporting below sticks to what the named source has published and flags what remains to be confirmed.",
+      f"Readers have been searching for \u201c{term}\u201d in growing numbers in {country}, according to Google Trends, and that is why Pulswire picked this story up in its hourly check. Search volume shows curiosity; it does not verify facts. The verified core, the background and the open questions are set out separately below.",
     ])
 
 def build_body(article, extra_sources=None):
@@ -124,7 +124,7 @@ def build_body(article, extra_sources=None):
         + (f"Other outlets covering the same development include {', '.join(extras[:3])}, and their "
            f"reporting points in the same direction, which strengthens confidence in the basic facts "
            f"even where details differ. " if extras else
-           f"PulseWire is treating {source} as the source of record for now and linking its reporting "
+           f"Pulswire is treating {source} as the source of record for now and linking its reporting "
            f"directly, so readers can check every detail rather than taking a summary on trust. ")
         + _v(article,[
           "Early accounts of a developing story can be revised as officials, companies or witnesses add information, and figures in first reports are the most likely to change. The direction of events is the solid part; scale, timing and responsibility are what usually remain fluid.",
@@ -151,14 +151,14 @@ def build_body(article, extra_sources=None):
         f"reporting as reactions come in, and expect the first official or on-the-record response to clarify "
         f"whether this is a one-day development or the start of a longer sequence. Readers who want the "
         f"primary material should use the source link at the end of this article, and readers who want the "
-        f"wider picture can follow PulseWire's {category} and {country} coverage, where related stories are "
+        f"wider picture can follow Pulswire's {category} and {country} coverage, where related stories are "
         f"collected as they are published. If any detail here is corrected by the source, this article will "
         f"be updated and the correction noted openly, in line with our editorial policy.")
     qa = (f"Why is {topic} in the news? Because {source} has reported that {title[0].lower()+title[1:]}, "
           f"and the development affects readers in {country}. "
           f"Is it confirmed? The core development is reported by {source} and linked at the end of this article; "
           f"details in early reporting can still be revised. "
-          f"Where can I check? Use the source link below for the original reporting, and PulseWire's {category} "
+          f"Where can I check? Use the source link below for the original reporting, and Pulswire's {category} "
           f"section for related coverage as it is published.")
     body = [lede, "## What we know", know]
     tc=_trend_context(article, topic, country)
