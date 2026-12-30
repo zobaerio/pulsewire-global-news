@@ -319,7 +319,7 @@ def rel_time(a):
     return fmt_date(a)
 
 def meta_line(a):
-    return f'<p class="meta"><span class="meta-time">{esc(rel_time(a))}</span> · {esc(fmt_time(a))} · Source: {esc(a["source_name"])}</p>'
+    return f'<p class="meta"><span class="meta-time">{esc(rel_time(a))}</span> · {esc(fmt_time(a))} · Source: {esc(a["source_name"])} <span class="views" data-view-slug="{esc(a['slug'][:80])}" hidden><svg class="eye-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg><span class="views-n"></span></span></p>'
 
 def small_card(a):
     return f"""<article class="small-card"><a class="small-thumb" href="{art_url(a)}"><img src="{img_url(a)}" alt="{esc(a['alt'])}" width="96" height="72" loading="lazy" decoding="async"></a>
@@ -481,7 +481,7 @@ def build():
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/category/{slugify(a['category'])}/">{esc(a['category'])}</a> › <span>{esc(a['country'])}</span></nav>
 <p class="kicker">{esc(a['category'])} · {esc(a['country'])} news</p>
 <h1>{esc(a['title'])}</h1><p class="dek">{esc(a['dek'])}</p>
-<div class="byline-row"><span class="byline-avatar" aria-hidden="true">PW</span><p class="byline">By <a href="/author/pulsewire-newsroom/"><strong>{esc(SITE)} Newsroom</strong></a><br><time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time> · {esc(rel_time(a))}</p></div>
+<div class="byline-row"><span class="byline-avatar" aria-hidden="true">PW</span><p class="byline">By <a href="/author/pulsewire-newsroom/"><strong>{esc(SITE)} Newsroom</strong></a><br><time datetime="{esc(a['published'])}">{fmt_date(a)}, {fmt_time(a)}</time> · {esc(rel_time(a))}</p><span class="views views-pill" data-view-hit="{esc(a['slug'][:80])}" hidden><svg class="eye-ic" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg><span class="views-n"></span>&nbsp;views</span></div>
 <div class="story-tools"><button type="button" id="listen-btn">Listen to this story</button>
 <button type="button" id="bookmark-btn" data-slug="{esc(a['slug'])}" data-title="{esc(a['title'])}">Save story</button>
 <button type="button" id="share-btn" data-title="{esc(a['title'])}" data-text="{esc(' '.join(hash_list))}">Share</button>
@@ -682,7 +682,7 @@ STATIC_PAGES=[
 ("editorial-policy","Editorial Policy","Pulswire editorial policy: original-word AI rewriting, named sources, labelled file photos, no invented facts, and open corrections.",
  "<h2>Original words, named sources</h2><p>Every Pulswire story is written from a named source and rewritten in original words. We do not copy sentences from other publishers, and every article links to its source so readers can verify the reporting. Facts we cannot verify are not published.</p><h2>Numbers and search data</h2><p>Google Trends volumes are reported in Google's own buckets, such as 500K+, which are ranges rather than exact counts. We never invent statistics, quotes, view counts or reader numbers.</p><h2>Photos</h2><p>Photographs are realistic file photos that illustrate a story's subject. Captions label them as file or illustrative photos and credit the source page. We never present a stock or file photo as a photograph of the event itself.</p><h2>AI disclosure</h2><p>Stories are AI-written under the rules on this page. Advertising is always labelled Advertisement and is never disguised as editorial content.</p>"),
 ("privacy-policy","Privacy Policy","Pulswire privacy policy, including Google AdSense advertising cookies, analytics, bookmarks and newsletter data.",
- "<h2>What we collect</h2><p>Pulswire is a static news website. Bookmarks and newsletter signups are stored in your own browser on your device until our mailing service launches; they are not sent to us. We do not ask for accounts or passwords.</p><h2>Advertising and cookies</h2><p>When Google AdSense is enabled on this site, Google and its partners may use cookies, including the DoubleClick cookie, to serve ads based on your prior visits to this and other websites. You can opt out of personalised advertising through Google Ads Settings, and control cookies in your browser settings. Ad slots are always labelled Advertisement.</p><h2>Analytics</h2><p>We use Google Analytics 4 to understand in aggregate which sections readers use and which countries they read from. Google may set cookies for this measurement. We do not sell personal information.</p><h2>Third-party advertising</h2><p>When third-party ad networks are enabled, they may set cookies to measure and personalise advertising. Ad slots are labelled Advertisement, and advertising never influences editorial coverage.</p><h2>Your choices</h2><p>You can clear bookmarks and signup data at any time by clearing your browser site data. Questions can be sent through the <a href='/contact/'>contact page</a>.</p>"),
+ "<h2>What we collect</h2><p>Pulswire is a static news website. Bookmarks and newsletter signups are stored in your own browser on your device until our mailing service launches; they are not sent to us. We do not ask for accounts or passwords.</p><h2>Advertising and cookies</h2><p>When Google AdSense is enabled on this site, Google and its partners may use cookies, including the DoubleClick cookie, to serve ads based on your prior visits to this and other websites. You can opt out of personalised advertising through Google Ads Settings, and control cookies in your browser settings. Ad slots are always labelled Advertisement.</p><h2>Analytics</h2><p>We use Google Analytics 4 to understand in aggregate which sections readers use and which countries they read from. Google may set cookies for this measurement. We do not sell personal information.</p><h2>Third-party advertising</h2><p>When third-party ad networks are enabled, they may set cookies to measure and personalise advertising. Ad slots are labelled Advertisement, and advertising never influences editorial coverage.</p><h2>View counts</h2><p>Article pages show a public view count. Counts are stored by a third-party counter service (Abacus, abacus.jasoncameron.dev), which receives the article address slug when a story is opened so it can increment and return the total. The counter stores only the aggregate number of views per article; we do not sell personal information, and view counts are never inflated or invented.</p><h2>Your choices</h2><p>You can clear bookmarks and signup data at any time by clearing your browser site data. Questions can be sent through the <a href='/contact/'>contact page</a>.</p>"),
 ("terms","Terms of Use","Pulswire terms of use for readers, including content ownership, source links and advertising.",
  "<p>By reading Pulswire you agree to these terms. Articles are original-word summaries written from named sources; the underlying reporting belongs to those sources, which we link on every story. You may share links to our articles freely. Do not republish full article text as your own.</p><p>News changes quickly. We work to verify facts before publishing and correct errors openly, but we cannot guarantee that every developing story is complete at the moment you read it. Always check the linked source for the latest official information, especially for safety, health and financial decisions.</p><p>Advertisements are labelled and are the responsibility of the advertiser. Pulswire is not responsible for third-party websites reached through source or advertisement links.</p>"),
 ("contact","Contact Pulswire","Contact Pulswire for news tips, corrections and advertising enquiries.",
@@ -1019,6 +1019,24 @@ figure{margin:10px 0}figcaption{font-size:.78rem;margin-top:5px}
 .section-hero{padding:16px 15px}.section-hero h1{font-size:1.5rem}
 .listing-lead h2{font-size:1.3rem}.dek{font-size:.95rem}
 }
+
+/* professional polish 2026-12-31 */
+.views{display:inline-flex;align-items:center;gap:4px;color:var(--muted);font-weight:600;white-space:nowrap}
+.views .eye-ic{flex:none;opacity:.85}
+.views-pill{margin-left:auto;border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:.84rem;background:var(--surface,#fff);color:var(--ink)}
+.card{transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(10,25,60,.14)}
+.card-img{overflow:hidden}.card-img img{transition:transform .35s ease}.card:hover .card-img img{transform:scale(1.04)}
+.small-card,.list-item{transition:background .15s ease;border-radius:10px}
+.small-card:hover,.list-item:hover{background:rgba(127,127,127,.07)}
+.section-head h2::after{content:"";display:block;width:44px;height:3px;background:var(--red);margin-top:5px;border-radius:2px}
+.trend-num{text-shadow:0 1px 0 rgba(0,0,0,.06)}
+.story-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.story-tools button,.share-link{transition:border-color .15s ease,color .15s ease,background .15s ease}
+.story-tools button:hover{border-color:var(--red);color:var(--red)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.tags a{transition:border-color .15s ease,color .15s ease}
+@media(max-width:560px){.views-pill{margin-left:0}.byline-row{flex-wrap:wrap}}
 @media print{.topbar,.mainnav,.ticker,.ad,.site-footer,.story-tools,.masthead-right{display:none}}
 """
 
@@ -1060,6 +1078,25 @@ var input=document.getElementById('q2');if(input)input.value=q;
 var idx=JSON.parse(document.getElementById('search-index').textContent);
 var hits=idx.filter(function(a){return !q||(a.t+' '+a.d+' '+a.c+' '+a.k).toLowerCase().indexOf(q)>-1;});
 sr.innerHTML=hits.length?hits.map(function(a){return '<article class="card" style="margin:12px 0"><div class="card-body"><p class="kicker">'+a.c+'</p><h3><a href="'+a.u+'">'+a.t+'</a></h3><p>'+a.d+'</p></div></article>';}).join(''):'<p>No stories matched. Try a topic like Congress, Netflix, weather or Canada.</p>';}
+
+/* Real view counter (Abacus): article hits once per session; cards read only. */
+function fmtViews(n){if(n>=1e6)return (n/1e6).toFixed(1).replace(/[.]0$/,'')+'M';if(n>=1e3)return (n/1e3).toFixed(1).replace(/[.]0$/,'')+'K';return String(n);}
+function showViews(el,v){var n=el.querySelector('.views-n');if(n&&typeof v==='number'){n.textContent=fmtViews(v);el.hidden=false;}}
+var hitEl=document.querySelector('[data-view-hit]');
+if(hitEl){var hslug=hitEl.getAttribute('data-view-hit');var seen=false;
+try{seen=sessionStorage.getItem('pw-viewed-'+hslug)==='1';}catch(e){}
+fetch('https://abacus.jasoncameron.dev/'+(seen?'get':'hit')+'/pulswire-zobaerio/'+encodeURIComponent(hslug))
+.then(function(r){return r.json();}).then(function(d){showViews(hitEl,d.value);
+try{sessionStorage.setItem('pw-viewed-'+hslug,'1');}catch(e){}}).catch(function(){});}
+var viewEls=Array.from(document.querySelectorAll('[data-view-slug]'));
+if(viewEls.length){var queue=viewEls.slice(),active=0;
+function pump(){while(active<4&&queue.length){(function(el){active++;
+fetch('https://abacus.jasoncameron.dev/get/pulswire-zobaerio/'+encodeURIComponent(el.getAttribute('data-view-slug')))
+.then(function(r){return r.json();}).then(function(d){showViews(el,d.value);})
+.catch(function(){}).then(function(){active--;pump();});})(queue.shift());}}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){
+if(en.isIntersecting){io.unobserve(en.target);queue.push(en.target);pump();}});},{rootMargin:'200px'});
+queue=[];viewEls.forEach(function(el){io.observe(el);});}else{pump();}}
 })();
 """
 
