@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-29T21:47:14-05:00",
+  "updated": "2026-12-30T05:00:05-05:00",
   "trending": [
     {
-      "term": "jon bernthal",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "charles david costanza",
-      "geo": "USA",
-      "bucket": "1000+"
-    },
-    {
-      "term": "baba miller",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "lidom",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "cooper flagg age",
+      "term": "princess kate",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "rose parade 2027",
+      "term": "brisbane bullets",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "maple leafs vs ducks",
+      "term": "defense rankings week 17",
       "geo": "USA",
-      "bucket": "500+"
+      "bucket": "100+"
     },
     {
-      "term": "dakorien moore",
-      "geo": "USA",
-      "bucket": "500+"
-    },
-    {
-      "term": "ucla basketball",
+      "term": "ronda rousey",
       "geo": "USA",
       "bucket": "200+"
     },
     {
-      "term": "stick season 2",
+      "term": "blueface",
+      "geo": "USA",
+      "bucket": "100+"
+    },
+    {
+      "term": "lol",
+      "geo": "USA",
+      "bucket": "100+"
+    },
+    {
+      "term": "nicki minaj",
       "geo": "USA",
       "bucket": "200+"
+    },
+    {
+      "term": "sfo",
+      "geo": "USA",
+      "bucket": "100+"
+    },
+    {
+      "term": "miles teller",
+      "geo": "USA",
+      "bucket": "200+"
+    },
+    {
+      "term": "jennifer lawrence",
+      "geo": "Canada",
+      "bucket": "100+"
     }
   ],
   "articles": [
